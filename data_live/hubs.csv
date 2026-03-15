@@ -1,0 +1,3 @@
+hub_id,nombre,ciudad,direccion,whatsapp,activo,tipo_hub,zona_operativa,capacidad_m3,ocupacion_actual_m3,responsable,nivel_seguridad,qr_hub,notas
+HUB-SCL-01,Hub Principal Santiago,SANTIAGO,Pendiente confirmar dirección final,+1 809 XXX XXXX,SI,principal,CORE,60,0,Pendiente,MEDIA,HUB|HUB-SCL-01,"Hub piloto para almacenamiento, picking y salida última milla. Modelo mínimo recomendado: XS operativo basado en cuarto 4x3 m con estaciones modulares + racks + staging ligero."
+HUB-STO-01,Hub Principal Santo Domingo,SANTO DOMINGO,Pendiente confirmar dirección final,+1 809 XXX XXXX,SI,principal,METRO,75,0,Pendiente,MEDIA,HUB|HUB-STO-01,"Hub base para corredor metropolitano y apoyo a fulfillment, dispatch y última milla."

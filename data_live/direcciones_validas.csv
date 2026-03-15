@@ -1,0 +1,657 @@
+clave_direccion,ciudad,sector,subsector,codigo_con_region,zona_operativa,hub_sugerido,nombre_oficial,tipo,valido,alias_normalizado
+SANTIAGO|Alto de Cedro|,SANTIAGO,Alto de Cedro,,12501020203100,NORTE,HUB-SCL-01,Alto de Cedro,BARRIO/PARAJE,OK,alto de cedro
+SANTIAGO|Alto Gordo|,SANTIAGO,Alto Gordo,,12501020202400,NORTE,HUB-SCL-01,Alto Gordo,BARRIO/PARAJE,OK,alto gordo
+SANTIAGO|Altos de Rafey|,SANTIAGO,Altos de Rafey,,12501010105100,NORTE,HUB-SCL-01,Altos de Rafey,BARRIO/PARAJE,OK,altos de rafey
+SANTIAGO|Altos de Rafey|Altos de Rafey,SANTIAGO,Altos de Rafey,Altos de Rafey,12501010105101,NORTE,HUB-SCL-01,Altos de Rafey,SUBBARRIO,OK,altos de rafey
+SANTIAGO|Altos de Rafey|Altos de Rafey I,SANTIAGO,Altos de Rafey,Altos de Rafey I,12501010105106,NORTE,HUB-SCL-01,Altos de Rafey I,SUBBARRIO,OK,altos de rafey i
+SANTIAGO|Altos de Rafey|Altos de Rafey II,SANTIAGO,Altos de Rafey,Altos de Rafey II,12501010105107,NORTE,HUB-SCL-01,Altos de Rafey II,SUBBARRIO,OK,altos de rafey ii
+SANTIAGO|Altos de Rafey|Hoyo de Lima,SANTIAGO,Altos de Rafey,Hoyo de Lima,12501010105105,NORTE,HUB-SCL-01,Hoyo de Lima,SUBBARRIO,OK,hoyo de lima
+SANTIAGO|Altos de Rafey|Rafey,SANTIAGO,Altos de Rafey,Rafey,12501010105102,NORTE,HUB-SCL-01,Rafey,SUBBARRIO,OK,rafey
+SANTIAGO|Altos de Rafey|Rincón de Oro,SANTIAGO,Altos de Rafey,Rincón de Oro,12501010105103,NORTE,HUB-SCL-01,Rincón de Oro,SUBBARRIO,OK,rincon de oro
+SANTIAGO|Altos de Rafey|Urbanización Paraíso del Yaqué,SANTIAGO,Altos de Rafey,Urbanización Paraíso del Yaqué,12501010105104,NORTE,HUB-SCL-01,Urbanización Paraíso del Yaqué,SUBBARRIO,OK,urbanizacion paraiso del yaque
+SANTIAGO|Altos de Vireya|,SANTIAGO,Altos de Vireya,,12501010100500,CENTRO,HUB-SCL-01,Altos de Vireya,BARRIO/PARAJE,OK,altos de vireya
+SANTIAGO|Altos de Vireya|Altos de Vireya,SANTIAGO,Altos de Vireya,Altos de Vireya,12501010100501,CENTRO,HUB-SCL-01,Altos de Vireya,SUBBARRIO,OK,altos de vireya
+SANTIAGO|Altos de Vireya|América Palma,SANTIAGO,Altos de Vireya,América Palma,12501010100508,CENTRO,HUB-SCL-01,América Palma,SUBBARRIO,OK,america palma
+SANTIAGO|Altos de Vireya|Cuesta Colorada,SANTIAGO,Altos de Vireya,Cuesta Colorada,12501010100502,CENTRO,HUB-SCL-01,Cuesta Colorada,SUBBARRIO,OK,cuesta colorada
+SANTIAGO|Altos de Vireya|Ensanche Ramos,SANTIAGO,Altos de Vireya,Ensanche Ramos,12501010100503,CENTRO,HUB-SCL-01,Ensanche Ramos,SUBBARRIO,OK,ensanche ramos
+SANTIAGO|Altos de Vireya|Ingco,SANTIAGO,Altos de Vireya,Ingco,12501010100506,CENTRO,HUB-SCL-01,Ingco,SUBBARRIO,OK,ingco
+SANTIAGO|Altos de Vireya|Las Américas,SANTIAGO,Altos de Vireya,Las Américas,12501010100504,CENTRO,HUB-SCL-01,Las Américas,SUBBARRIO,OK,las americas
+SANTIAGO|Altos de Vireya|Urbanización Ingco,SANTIAGO,Altos de Vireya,Urbanización Ingco,12501010100507,CENTRO,HUB-SCL-01,Urbanización Ingco,SUBBARRIO,OK,urbanizacion ingco
+SANTIAGO|Altos de Vireya|Urbanización Las Palmas,SANTIAGO,Altos de Vireya,Urbanización Las Palmas,12501010100505,CENTRO,HUB-SCL-01,Urbanización Las Palmas,SUBBARRIO,OK,urbanizacion las palmas
+SANTIAGO|Arboleda|,SANTIAGO,Arboleda,,12501010104200,CENTRO,HUB-SCL-01,Arboleda,BARRIO/PARAJE,OK,arboleda
+SANTIAGO|Arboleda|Arboleda,SANTIAGO,Arboleda,Arboleda,12501010104201,CENTRO,HUB-SCL-01,Arboleda,SUBBARRIO,OK,arboleda
+SANTIAGO|Área Monumental|,SANTIAGO,Área Monumental,,12501010105800,CENTRO,HUB-SCL-01,Área Monumental,BARRIO/PARAJE,OK,area monumental
+SANTIAGO|Área Monumental|Área Monumental,SANTIAGO,Área Monumental,Área Monumental,12501010105801,CENTRO,HUB-SCL-01,Área Monumental,SUBBARRIO,OK,area monumental
+SANTIAGO|Arroyo Ancho|,SANTIAGO,Arroyo Ancho,,12501020201700,NORTE,HUB-SCL-01,Arroyo Ancho,BARRIO/PARAJE,OK,arroyo ancho
+SANTIAGO|Arroyo Hondo Abajo|,SANTIAGO,Arroyo Hondo Abajo,,12501010103700,SUR,HUB-SCL-01,Arroyo Hondo Abajo,BARRIO/PARAJE,OK,arroyo hondo abajo
+SANTIAGO|Arroyo Hondo Abajo|Arroyo Hondo Abajo,SANTIAGO,Arroyo Hondo Abajo,Arroyo Hondo Abajo,12501010103701,SUR,HUB-SCL-01,Arroyo Hondo Abajo,SUBBARRIO,OK,arroyo hondo abajo
+SANTIAGO|Arroyo Hondo Abajo|Sector Rivera del Valle,SANTIAGO,Arroyo Hondo Abajo,Sector Rivera del Valle,12501010103704,SUR,HUB-SCL-01,Sector Rivera del Valle,SUBBARRIO,OK,sector rivera del valle
+SANTIAGO|Arroyo Hondo Abajo|Valle Verde I,SANTIAGO,Arroyo Hondo Abajo,Valle Verde I,12501010103702,SUR,HUB-SCL-01,Valle Verde I,SUBBARRIO,OK,valle verde i
+SANTIAGO|Arroyo Hondo Abajo|Valle Verde II,SANTIAGO,Arroyo Hondo Abajo,Valle Verde II,12501010103703,SUR,HUB-SCL-01,Valle Verde II,SUBBARRIO,OK,valle verde ii
+SANTIAGO|Arroyo Hondo Arriba|,SANTIAGO,Arroyo Hondo Arriba,,12501010103900,SUR,HUB-SCL-01,Arroyo Hondo Arriba,BARRIO/PARAJE,OK,arroyo hondo arriba
+SANTIAGO|Arroyo Hondo Arriba|Arroyo Hondo Arriba,SANTIAGO,Arroyo Hondo Arriba,Arroyo Hondo Arriba,12501010103901,SUR,HUB-SCL-01,Arroyo Hondo Arriba,SUBBARRIO,OK,arroyo hondo arriba
+SANTIAGO|Arroyo Hondo Arriba|Construcción Urbanización Vista Monumental,SANTIAGO,Arroyo Hondo Arriba,Construcción Urbanización Vista Monumental,12501010103908,SUR,HUB-SCL-01,Construcción Urbanización Vista Monumental,SUBBARRIO,OK,construccion urbanizacion vista monumental
+SANTIAGO|Arroyo Hondo Arriba|La Flor,SANTIAGO,Arroyo Hondo Arriba,La Flor,12501010103907,SUR,HUB-SCL-01,La Flor,SUBBARRIO,OK,la flor
+SANTIAGO|Arroyo Hondo Arriba|Los Girasoles,SANTIAGO,Arroyo Hondo Arriba,Los Girasoles,12501010103902,SUR,HUB-SCL-01,Los Girasoles,SUBBARRIO,OK,los girasoles
+SANTIAGO|Arroyo Hondo Arriba|Residencial Los Rosales,SANTIAGO,Arroyo Hondo Arriba,Residencial Los Rosales,12501010103906,SUR,HUB-SCL-01,Residencial Los Rosales,SUBBARRIO,OK,residencial los rosales
+SANTIAGO|Arroyo Hondo Arriba|Residencial Villa de los Imperios,SANTIAGO,Arroyo Hondo Arriba,Residencial Villa de los Imperios,12501010103905,SUR,HUB-SCL-01,Residencial Villa de los Imperios,SUBBARRIO,OK,residencial villa de los imperios
+SANTIAGO|Arroyo Hondo Arriba|Villa Magisterial,SANTIAGO,Arroyo Hondo Arriba,Villa Magisterial,12501010103903,SUR,HUB-SCL-01,Villa Magisterial,SUBBARRIO,OK,villa magisterial
+SANTIAGO|Arroyo Hondo Arriba|Vista Linda,SANTIAGO,Arroyo Hondo Arriba,Vista Linda,12501010103904,SUR,HUB-SCL-01,Vista Linda,SUBBARRIO,OK,vista linda
+SANTIAGO|Arroyo Prieto|,SANTIAGO,Arroyo Prieto,,12501020201100,NORTE,HUB-SCL-01,Arroyo Prieto,BARRIO/PARAJE,OK,arroyo prieto
+SANTIAGO|Auqueyes|,SANTIAGO,Auqueyes,,12501060200200,OESTE,HUB-SCL-01,Auqueyes,BARRIO/PARAJE,OK,auqueyes
+SANTIAGO|Baitoa Clara|,SANTIAGO,Baitoa Clara,,12501050200200,ESTE,HUB-SCL-01,Baitoa Clara,BARRIO/PARAJE,OK,baitoa clara
+SANTIAGO|Baracoa|,SANTIAGO,Baracoa,,12501010100900,CENTRO,HUB-SCL-01,Baracoa,BARRIO/PARAJE,OK,baracoa
+SANTIAGO|Baracoa|Baracoa,SANTIAGO,Baracoa,Baracoa,12501010100901,CENTRO,HUB-SCL-01,Baracoa,SUBBARRIO,OK,baracoa
+SANTIAGO|Baracoa|Ensanche Dolores,SANTIAGO,Baracoa,Ensanche Dolores,12501010100903,CENTRO,HUB-SCL-01,Ensanche Dolores,SUBBARRIO,OK,ensanche dolores
+SANTIAGO|Baracoa|Ensanche Román,SANTIAGO,Baracoa,Ensanche Román,12501010100902,CENTRO,HUB-SCL-01,Ensanche Román,SUBBARRIO,OK,ensanche roman
+SANTIAGO|Baracoa|Ensanche Román II,SANTIAGO,Baracoa,Ensanche Román II,12501010100904,CENTRO,HUB-SCL-01,Ensanche Román II,SUBBARRIO,OK,ensanche roman ii
+SANTIAGO|Barceló|,SANTIAGO,Barceló,,12501070400200,OESTE,HUB-SCL-01,Barceló,BARRIO/PARAJE,OK,barcelo
+SANTIAGO|Bella Vista|,SANTIAGO,Bella Vista,,12501010101100,CENTRO,HUB-SCL-01,Bella Vista,BARRIO/PARAJE,OK,bella vista
+SANTIAGO|Bella Vista|Alto Cerro,SANTIAGO,Bella Vista,Alto Cerro,12501010101114,CENTRO,HUB-SCL-01,Alto Cerro,SUBBARRIO,OK,alto cerro
+SANTIAGO|Bella Vista|Bella Vista,SANTIAGO,Bella Vista,Bella Vista,12501010101101,CENTRO,HUB-SCL-01,Bella Vista,SUBBARRIO,OK,bella vista
+SANTIAGO|Bella Vista|Cerro Alto,SANTIAGO,Bella Vista,Cerro Alto,12501010101106,CENTRO,HUB-SCL-01,Cerro Alto,SUBBARRIO,OK,cerro alto
+SANTIAGO|Bella Vista|Cerro Alto II,SANTIAGO,Bella Vista,Cerro Alto II,12501010101109,CENTRO,HUB-SCL-01,Cerro Alto II,SUBBARRIO,OK,cerro alto ii
+SANTIAGO|Bella Vista|Cerro de Papatín,SANTIAGO,Bella Vista,Cerro de Papatín,12501010101107,CENTRO,HUB-SCL-01,Cerro de Papatín,SUBBARRIO,OK,cerro de papatin
+SANTIAGO|Bella Vista|Cerro de Tuna,SANTIAGO,Bella Vista,Cerro de Tuna,12501010101111,CENTRO,HUB-SCL-01,Cerro de Tuna,SUBBARRIO,OK,cerro de tuna
+SANTIAGO|Bella Vista|Cerros de Bella Vista,SANTIAGO,Bella Vista,Cerros de Bella Vista,12501010101105,CENTRO,HUB-SCL-01,Cerros de Bella Vista,SUBBARRIO,OK,cerros de bella vista
+SANTIAGO|Bella Vista|El Esfuerzo,SANTIAGO,Bella Vista,El Esfuerzo,12501010101116,CENTRO,HUB-SCL-01,El Esfuerzo,SUBBARRIO,OK,el esfuerzo
+SANTIAGO|Bella Vista|El Hoyo de la Cacata,SANTIAGO,Bella Vista,El Hoyo de la Cacata,12501010101110,CENTRO,HUB-SCL-01,El Hoyo de la Cacata,SUBBARRIO,OK,el hoyo de la cacata
+SANTIAGO|Bella Vista|La Altagracia,SANTIAGO,Bella Vista,La Altagracia,12501010101115,CENTRO,HUB-SCL-01,La Altagracia,SUBBARRIO,OK,la altagracia
+SANTIAGO|Bella Vista|Loma de La Tayota,SANTIAGO,Bella Vista,Loma de La Tayota,12501010101112,CENTRO,HUB-SCL-01,Loma de La Tayota,SUBBARRIO,OK,loma de la tayota
+SANTIAGO|Bella Vista|Mirador del Yaque,SANTIAGO,Bella Vista,Mirador del Yaque,12501010101102,CENTRO,HUB-SCL-01,Mirador del Yaque,SUBBARRIO,OK,mirador del yaque
+SANTIAGO|Bella Vista|Pastor Arriba,SANTIAGO,Bella Vista,Pastor Arriba,12501010101113,CENTRO,HUB-SCL-01,Pastor Arriba,SUBBARRIO,OK,pastor arriba
+SANTIAGO|Bella Vista|Piña de Oro,SANTIAGO,Bella Vista,Piña de Oro,12501010101103,CENTRO,HUB-SCL-01,Piña de Oro,SUBBARRIO,OK,pina de oro
+SANTIAGO|Bella Vista|Reparto Peralta,SANTIAGO,Bella Vista,Reparto Peralta,12501010101117,CENTRO,HUB-SCL-01,Reparto Peralta,SUBBARRIO,OK,reparto peralta
+SANTIAGO|Bella Vista|Reparto Primavera,SANTIAGO,Bella Vista,Reparto Primavera,12501010101104,CENTRO,HUB-SCL-01,Reparto Primavera,SUBBARRIO,OK,reparto primavera
+SANTIAGO|Bella Vista|Vista Hermosa,SANTIAGO,Bella Vista,Vista Hermosa,12501010101108,CENTRO,HUB-SCL-01,Vista Hermosa,SUBBARRIO,OK,vista hermosa
+SANTIAGO|Bellaco|,SANTIAGO,Bellaco,,12501010801200,NORTE,HUB-SCL-01,Bellaco,BARRIO/PARAJE,OK,bellaco
+SANTIAGO|Buena Vista|,SANTIAGO,Buena Vista,,12501010104800,CENTRO,HUB-SCL-01,Buena Vista,BARRIO/PARAJE,OK,buena vista
+SANTIAGO|Buena Vista|Buena Vista,SANTIAGO,Buena Vista,Buena Vista,12501010104801,CENTRO,HUB-SCL-01,Buena Vista,SUBBARRIO,OK,buena vista
+SANTIAGO|Buena Vista|Miraflores,SANTIAGO,Buena Vista,Miraflores,12501010104804,CENTRO,HUB-SCL-01,Miraflores,SUBBARRIO,OK,miraflores
+SANTIAGO|Buena Vista|Prolongación Padre Las Casas,SANTIAGO,Buena Vista,Prolongación Padre Las Casas,12501010104803,CENTRO,HUB-SCL-01,Prolongación Padre Las Casas,SUBBARRIO,OK,prolongacion padre las casas
+SANTIAGO|Buena Vista|San Martin,SANTIAGO,Buena Vista,San Martin,12501010104807,CENTRO,HUB-SCL-01,San Martin,SUBBARRIO,OK,san martin
+SANTIAGO|Buena Vista|Urbanización Padre Las Casas,SANTIAGO,Buena Vista,Urbanización Padre Las Casas,12501010104805,CENTRO,HUB-SCL-01,Urbanización Padre Las Casas,SUBBARRIO,OK,urbanizacion padre las casas
+SANTIAGO|Buena Vista|Villa Buena Vista,SANTIAGO,Buena Vista,Villa Buena Vista,12501010104802,CENTRO,HUB-SCL-01,Villa Buena Vista,SUBBARRIO,OK,villa buena vista
+SANTIAGO|Buenos Aires|,SANTIAGO,Buenos Aires,,12501010102200,CENTRO,HUB-SCL-01,Buenos Aires,BARRIO/PARAJE,OK,buenos aires
+SANTIAGO|Buenos Aires|Buenos Aires,SANTIAGO,Buenos Aires,Buenos Aires,12501010102201,CENTRO,HUB-SCL-01,Buenos Aires,SUBBARRIO,OK,buenos aires
+SANTIAGO|Buenos Aires|Camboya,SANTIAGO,Buenos Aires,Camboya,12501010102202,CENTRO,HUB-SCL-01,Camboya,SUBBARRIO,OK,camboya
+SANTIAGO|Callejón de los Sánchez|,SANTIAGO,Callejón de los Sánchez,,12501010200200,OESTE,HUB-SCL-01,Callejón de los Sánchez,BARRIO/PARAJE,OK,callejon de los sanchez
+SANTIAGO|Canela Abajo|,SANTIAGO,Canela Abajo,,12501050100100,ESTE,HUB-SCL-01,Canela Abajo,BARRIO/PARAJE,OK,canela abajo
+SANTIAGO|Canela Abajo|Canela Abajo,SANTIAGO,Canela Abajo,Canela Abajo,12501050100101,ESTE,HUB-SCL-01,Canela Abajo,SUBBARRIO,OK,canela abajo
+SANTIAGO|Canela Arriba o Centro del Pueblo|,SANTIAGO,Canela Arriba o Centro del Pueblo,,12501050100300,ESTE,HUB-SCL-01,Canela Arriba o Centro del Pueblo,BARRIO/PARAJE,OK,canela arriba o centro del pueblo
+SANTIAGO|Canela Arriba o Centro del Pueblo|Canela Arriba o Centro del Pueblo,SANTIAGO,Canela Arriba o Centro del Pueblo,Canela Arriba o Centro del Pueblo,12501050100301,ESTE,HUB-SCL-01,Canela Arriba o Centro del Pueblo,SUBBARRIO,OK,canela arriba o centro del pueblo
+SANTIAGO|Capilla|,SANTIAGO,Capilla,,12501050200800,ESTE,HUB-SCL-01,Capilla,BARRIO/PARAJE,OK,capilla
+SANTIAGO|Cayas Quemadas|,SANTIAGO,Cayas Quemadas,,12501020200700,NORTE,HUB-SCL-01,Cayas Quemadas,BARRIO/PARAJE,OK,cayas quemadas
+SANTIAGO|Centro de la Ciudad|,SANTIAGO,Centro de la Ciudad,,12501010101600,CENTRO,HUB-SCL-01,Centro de la Ciudad,BARRIO/PARAJE,OK,centro de la ciudad
+SANTIAGO|Centro de la Ciudad|Centro de la Ciudad,SANTIAGO,Centro de la Ciudad,Centro de la Ciudad,12501010101601,CENTRO,HUB-SCL-01,Centro de la Ciudad,SUBBARRIO,OK,centro de la ciudad
+SANTIAGO|Centro de la Ciudad|Centro Historico,SANTIAGO,Centro de la Ciudad,Centro Historico,12501010101603,CENTRO,HUB-SCL-01,Centro Historico,SUBBARRIO,OK,centro historico
+SANTIAGO|Centro de la Ciudad|Los Pepines,SANTIAGO,Centro de la Ciudad,Los Pepines,12501010101602,CENTRO,HUB-SCL-01,Los Pepines,SUBBARRIO,OK,los pepines
+SANTIAGO|Centro del Pueblo|,SANTIAGO,Centro del Pueblo,,12501020100200,NORTE,HUB-SCL-01,Centro del Pueblo,BARRIO/PARAJE,OK,centro del pueblo
+SANTIAGO|Centro del Pueblo|Centro del Pueblo,SANTIAGO,Centro del Pueblo,Centro del Pueblo,12501020100201,NORTE,HUB-SCL-01,Centro del Pueblo,SUBBARRIO,OK,centro del pueblo
+SANTIAGO|Cienfuegos Central|,SANTIAGO,Cienfuegos Central,,12501080100100,OESTE,HUB-SCL-01,Cienfuegos Central,BARRIO/PARAJE,OK,cienfuegos central
+SANTIAGO|Cienfuegos Central|Alto Bonito,SANTIAGO,Cienfuegos Central,Alto Bonito,12501080100122,OESTE,HUB-SCL-01,Alto Bonito,SUBBARRIO,OK,alto bonito
+SANTIAGO|Cienfuegos Central|Bendición del Norte,SANTIAGO,Cienfuegos Central,Bendición del Norte,12501080100136,OESTE,HUB-SCL-01,Bendición del Norte,SUBBARRIO,OK,bendicion del norte
+SANTIAGO|Cienfuegos Central|Brisas del Canal,SANTIAGO,Cienfuegos Central,Brisas del Canal,12501080100104,OESTE,HUB-SCL-01,Brisas del Canal,SUBBARRIO,OK,brisas del canal
+SANTIAGO|Cienfuegos Central|Brisas del Canal II,SANTIAGO,Cienfuegos Central,Brisas del Canal II,12501080100141,OESTE,HUB-SCL-01,Brisas del Canal II,SUBBARRIO,OK,brisas del canal ii
+SANTIAGO|Cienfuegos Central|Cerros de San Lorenzo,SANTIAGO,Cienfuegos Central,Cerros de San Lorenzo,12501080100118,OESTE,HUB-SCL-01,Cerros de San Lorenzo,SUBBARRIO,OK,cerros de san lorenzo
+SANTIAGO|Cienfuegos Central|Cienfuegos Central,SANTIAGO,Cienfuegos Central,Cienfuegos Central,12501080100101,OESTE,HUB-SCL-01,Cienfuegos Central,SUBBARRIO,OK,cienfuegos central
+SANTIAGO|Cienfuegos Central|Ciudad de Dios,SANTIAGO,Cienfuegos Central,Ciudad de Dios,12501080100133,OESTE,HUB-SCL-01,Ciudad de Dios,SUBBARRIO,OK,ciudad de dios
+SANTIAGO|Cienfuegos Central|Ciudad Satélite I,SANTIAGO,Cienfuegos Central,Ciudad Satélite I,12501080100106,OESTE,HUB-SCL-01,Ciudad Satélite I,SUBBARRIO,OK,ciudad satelite i
+SANTIAGO|Cienfuegos Central|Ciudad Satélite II (Los Multi de ciudad Satelite),SANTIAGO,Cienfuegos Central,Ciudad Satélite II (Los Multi de ciudad Satelite),12501080100134,OESTE,HUB-SCL-01,Ciudad Satélite II (Los Multi de ciudad Satelite),SUBBARRIO,OK,ciudad satelite ii los multi de ciudad satelite
+SANTIAGO|Cienfuegos Central|Colinas de La Libertad,SANTIAGO,Cienfuegos Central,Colinas de La Libertad,12501080100139,OESTE,HUB-SCL-01,Colinas de La Libertad,SUBBARRIO,OK,colinas de la libertad
+SANTIAGO|Cienfuegos Central|Duarte I,SANTIAGO,Cienfuegos Central,Duarte I,12501080100102,OESTE,HUB-SCL-01,Duarte I,SUBBARRIO,OK,duarte i
+SANTIAGO|Cienfuegos Central|Duarte II,SANTIAGO,Cienfuegos Central,Duarte II,12501080100129,OESTE,HUB-SCL-01,Duarte II,SUBBARRIO,OK,duarte ii
+SANTIAGO|Cienfuegos Central|Duarte III,SANTIAGO,Cienfuegos Central,Duarte III,12501080100128,OESTE,HUB-SCL-01,Duarte III,SUBBARRIO,OK,duarte iii
+SANTIAGO|Cienfuegos Central|El Fondo de la Botella (Fondo de Botella),SANTIAGO,Cienfuegos Central,El Fondo de la Botella (Fondo de Botella),12501080100109,OESTE,HUB-SCL-01,El Fondo de la Botella (Fondo de Botella),SUBBARRIO,OK,el fondo de la botella fondo de botella
+SANTIAGO|Cienfuegos Central|El Hoyo,SANTIAGO,Cienfuegos Central,El Hoyo,12501080100146,OESTE,HUB-SCL-01,El Hoyo,SUBBARRIO,OK,el hoyo
+SANTIAGO|Cienfuegos Central|El Nazareno,SANTIAGO,Cienfuegos Central,El Nazareno,12501080100145,OESTE,HUB-SCL-01,El Nazareno,SUBBARRIO,OK,el nazareno
+SANTIAGO|Cienfuegos Central|El Semillero I,SANTIAGO,Cienfuegos Central,El Semillero I,12501080100107,OESTE,HUB-SCL-01,El Semillero I,SUBBARRIO,OK,el semillero i
+SANTIAGO|Cienfuegos Central|El Semillero II,SANTIAGO,Cienfuegos Central,El Semillero II,12501080100142,OESTE,HUB-SCL-01,El Semillero II,SUBBARRIO,OK,el semillero ii
+SANTIAGO|Cienfuegos Central|Ensanche Alegría,SANTIAGO,Cienfuegos Central,Ensanche Alegría,12501080100152,OESTE,HUB-SCL-01,Ensanche Alegría,SUBBARRIO,OK,ensanche alegria
+SANTIAGO|Cienfuegos Central|Ensanche José Manuel,SANTIAGO,Cienfuegos Central,Ensanche José Manuel,12501080100108,OESTE,HUB-SCL-01,Ensanche José Manuel,SUBBARRIO,OK,ensanche jose manuel
+SANTIAGO|Cienfuegos Central|Ensanche La Fe,SANTIAGO,Cienfuegos Central,Ensanche La Fe,12501080100105,OESTE,HUB-SCL-01,Ensanche La Fe,SUBBARRIO,OK,ensanche la fe
+SANTIAGO|Cienfuegos Central|Ensanche San Lorenzo,SANTIAGO,Cienfuegos Central,Ensanche San Lorenzo,12501080100155,OESTE,HUB-SCL-01,Ensanche San Lorenzo,SUBBARRIO,OK,ensanche san lorenzo
+SANTIAGO|Cienfuegos Central|Ingenio Abajo,SANTIAGO,Cienfuegos Central,Ingenio Abajo,12501080100140,OESTE,HUB-SCL-01,Ingenio Abajo,SUBBARRIO,OK,ingenio abajo
+SANTIAGO|Cienfuegos Central|Ingenio Arriba,SANTIAGO,Cienfuegos Central,Ingenio Arriba,12501080100110,OESTE,HUB-SCL-01,Ingenio Arriba,SUBBARRIO,OK,ingenio arriba
+SANTIAGO|Cienfuegos Central|La Bendición,SANTIAGO,Cienfuegos Central,La Bendición,12501080100137,OESTE,HUB-SCL-01,La Bendición,SUBBARRIO,OK,la bendicion
+SANTIAGO|Cienfuegos Central|La Gloria,SANTIAGO,Cienfuegos Central,La Gloria,12501080100111,OESTE,HUB-SCL-01,La Gloria,SUBBARRIO,OK,la gloria
+SANTIAGO|Cienfuegos Central|La Gloria de Cienfuegos (Centro),SANTIAGO,Cienfuegos Central,La Gloria de Cienfuegos (Centro),12501080100132,OESTE,HUB-SCL-01,La Gloria de Cienfuegos (Centro),SUBBARRIO,OK,la gloria de cienfuegos centro
+SANTIAGO|Cienfuegos Central|La Javilla,SANTIAGO,Cienfuegos Central,La Javilla,12501080100125,OESTE,HUB-SCL-01,La Javilla,SUBBARRIO,OK,la javilla
+SANTIAGO|Cienfuegos Central|La Mosca,SANTIAGO,Cienfuegos Central,La Mosca,12501080100112,OESTE,HUB-SCL-01,La Mosca,SUBBARRIO,OK,la mosca
+SANTIAGO|Cienfuegos Central|La Paz,SANTIAGO,Cienfuegos Central,La Paz,12501080100124,OESTE,HUB-SCL-01,La Paz,SUBBARRIO,OK,la paz
+SANTIAGO|Cienfuegos Central|La Piña,SANTIAGO,Cienfuegos Central,La Piña,12501080100113,OESTE,HUB-SCL-01,La Piña,SUBBARRIO,OK,la pina
+SANTIAGO|Cienfuegos Central|La Pulga,SANTIAGO,Cienfuegos Central,La Pulga,12501080100114,OESTE,HUB-SCL-01,La Pulga,SUBBARRIO,OK,la pulga
+SANTIAGO|Cienfuegos Central|La Tablita,SANTIAGO,Cienfuegos Central,La Tablita,12501080100147,OESTE,HUB-SCL-01,La Tablita,SUBBARRIO,OK,la tablita
+SANTIAGO|Cienfuegos Central|Las Colinas (Las Colinas de Cienfuegos),SANTIAGO,Cienfuegos Central,Las Colinas (Las Colinas de Cienfuegos),12501080100121,OESTE,HUB-SCL-01,Las Colinas (Las Colinas de Cienfuegos),SUBBARRIO,OK,las colinas las colinas de cienfuegos
+SANTIAGO|Cienfuegos Central|Llanos del Ingenio,SANTIAGO,Cienfuegos Central,Llanos del Ingenio,12501080100115,OESTE,HUB-SCL-01,Llanos del Ingenio,SUBBARRIO,OK,llanos del ingenio
+SANTIAGO|Cienfuegos Central|Los Rieles,SANTIAGO,Cienfuegos Central,Los Rieles,12501080100103,OESTE,HUB-SCL-01,Los Rieles,SUBBARRIO,OK,los rieles
+SANTIAGO|Cienfuegos Central|Monte Bonito,SANTIAGO,Cienfuegos Central,Monte Bonito,12501080100116,OESTE,HUB-SCL-01,Monte Bonito,SUBBARRIO,OK,monte bonito
+SANTIAGO|Cienfuegos Central|Nuevo Milenio (Villa Gloria),SANTIAGO,Cienfuegos Central,Nuevo Milenio (Villa Gloria),12501080100131,OESTE,HUB-SCL-01,Nuevo Milenio (Villa Gloria),SUBBARRIO,OK,nuevo milenio villa gloria
+SANTIAGO|Cienfuegos Central|Pinar del Rio,SANTIAGO,Cienfuegos Central,Pinar del Rio,12501080100127,OESTE,HUB-SCL-01,Pinar del Rio,SUBBARRIO,OK,pinar del rio
+SANTIAGO|Cienfuegos Central|Reparto Villa Fe,SANTIAGO,Cienfuegos Central,Reparto Villa Fe,12501080100148,OESTE,HUB-SCL-01,Reparto Villa Fe,SUBBARRIO,OK,reparto villa fe
+SANTIAGO|Cienfuegos Central|San Antonio,SANTIAGO,Cienfuegos Central,San Antonio,12501080100117,OESTE,HUB-SCL-01,San Antonio,SUBBARRIO,OK,san antonio
+SANTIAGO|Cienfuegos Central|San Lorenzo,SANTIAGO,Cienfuegos Central,San Lorenzo,12501080100123,OESTE,HUB-SCL-01,San Lorenzo,SUBBARRIO,OK,san lorenzo
+SANTIAGO|Cienfuegos Central|San Lorenzo II,SANTIAGO,Cienfuegos Central,San Lorenzo II,12501080100138,OESTE,HUB-SCL-01,San Lorenzo II,SUBBARRIO,OK,san lorenzo ii
+SANTIAGO|Cienfuegos Central|Santa Lucía,SANTIAGO,Cienfuegos Central,Santa Lucía,12501080100144,OESTE,HUB-SCL-01,Santa Lucía,SUBBARRIO,OK,santa lucia
+SANTIAGO|Cienfuegos Central|Sector Macario Sánchez,SANTIAGO,Cienfuegos Central,Sector Macario Sánchez,12501080100126,OESTE,HUB-SCL-01,Sector Macario Sánchez,SUBBARRIO,OK,sector macario sanchez
+SANTIAGO|Cienfuegos Central|Sector Ocho,SANTIAGO,Cienfuegos Central,Sector Ocho,12501080100153,OESTE,HUB-SCL-01,Sector Ocho,SUBBARRIO,OK,sector ocho
+SANTIAGO|Cienfuegos Central|Urbanización Don Jaime,SANTIAGO,Cienfuegos Central,Urbanización Don Jaime,12501080100151,OESTE,HUB-SCL-01,Urbanización Don Jaime,SUBBARRIO,OK,urbanizacion don jaime
+SANTIAGO|Cienfuegos Central|Urbanización San Lorenzo,SANTIAGO,Cienfuegos Central,Urbanización San Lorenzo,12501080100143,OESTE,HUB-SCL-01,Urbanización San Lorenzo,SUBBARRIO,OK,urbanizacion san lorenzo
+SANTIAGO|Cienfuegos Central|Valle Bonito (Valle Lindo),SANTIAGO,Cienfuegos Central,Valle Bonito (Valle Lindo),12501080100154,OESTE,HUB-SCL-01,Valle Bonito (Valle Lindo),SUBBARRIO,OK,valle bonito valle lindo
+SANTIAGO|Cienfuegos Central|Villa de San Lorenzo,SANTIAGO,Cienfuegos Central,Villa de San Lorenzo,12501080100149,OESTE,HUB-SCL-01,Villa de San Lorenzo,SUBBARRIO,OK,villa de san lorenzo
+SANTIAGO|Cienfuegos Central|Villa Duarte I,SANTIAGO,Cienfuegos Central,Villa Duarte I,12501080100156,OESTE,HUB-SCL-01,Villa Duarte I,SUBBARRIO,OK,villa duarte i
+SANTIAGO|Cienfuegos Central|Villa Duarte II,SANTIAGO,Cienfuegos Central,Villa Duarte II,12501080100157,OESTE,HUB-SCL-01,Villa Duarte II,SUBBARRIO,OK,villa duarte ii
+SANTIAGO|Cienfuegos Central|Villa Gloria,SANTIAGO,Cienfuegos Central,Villa Gloria,12501080100119,OESTE,HUB-SCL-01,Villa Gloria,SUBBARRIO,OK,villa gloria
+SANTIAGO|Cienfuegos Central|Villa Hermosa,SANTIAGO,Cienfuegos Central,Villa Hermosa,12501080100130,OESTE,HUB-SCL-01,Villa Hermosa,SUBBARRIO,OK,villa hermosa
+SANTIAGO|Cienfuegos Central|Villa Rosa,SANTIAGO,Cienfuegos Central,Villa Rosa,12501080100120,OESTE,HUB-SCL-01,Villa Rosa,SUBBARRIO,OK,villa rosa
+SANTIAGO|Cienfuegos Central|Villa Rosa I,SANTIAGO,Cienfuegos Central,Villa Rosa I,12501080100150,OESTE,HUB-SCL-01,Villa Rosa I,SUBBARRIO,OK,villa rosa i
+SANTIAGO|Cienfuegos Central|Villa Rosa II,SANTIAGO,Cienfuegos Central,Villa Rosa II,12501080100135,OESTE,HUB-SCL-01,Villa Rosa II,SUBBARRIO,OK,villa rosa ii
+SANTIAGO|Cuesta Arena|,SANTIAGO,Cuesta Arena,,12501050300200,ESTE,HUB-SCL-01,Cuesta Arena,BARRIO/PARAJE,OK,cuesta arena
+SANTIAGO|Cuesta de Piedra|,SANTIAGO,Cuesta de Piedra,,12501010801400,NORTE,HUB-SCL-01,Cuesta de Piedra,BARRIO/PARAJE,OK,cuesta de piedra
+SANTIAGO|Cuesta de Quinigua|,SANTIAGO,Cuesta de Quinigua,,12501060500600,OESTE,HUB-SCL-01,Cuesta de Quinigua,BARRIO/PARAJE,OK,cuesta de quinigua
+SANTIAGO|Don Pedro Abajo|,SANTIAGO,Don Pedro Abajo,,12501010700300,ESTE,HUB-SCL-01,Don Pedro Abajo,BARRIO/PARAJE,OK,don pedro abajo
+SANTIAGO|Don Pedro Arriba (Monte Peña)|,SANTIAGO,Don Pedro Arriba (Monte Peña),,12501010700800,ESTE,HUB-SCL-01,Don Pedro Arriba (Monte Peña),BARRIO/PARAJE,OK,don pedro arriba monte pena
+SANTIAGO|El Aguacate de Jacagua|,SANTIAGO,El Aguacate de Jacagua,,12501060700100,OESTE,HUB-SCL-01,El Aguacate de Jacagua,BARRIO/PARAJE,OK,el aguacate de jacagua
+SANTIAGO|El Alto del Jamo|,SANTIAGO,El Alto del Jamo,,12501061100100,OESTE,HUB-SCL-01,El Alto del Jamo,BARRIO/PARAJE,OK,el alto del jamo
+SANTIAGO|El Arroyo|,SANTIAGO,El Arroyo,,12501010801600,NORTE,HUB-SCL-01,El Arroyo,BARRIO/PARAJE,OK,el arroyo
+SANTIAGO|El Arroyo Arriba|,SANTIAGO,El Arroyo Arriba,,12501010800900,NORTE,HUB-SCL-01,El Arroyo Arriba,BARRIO/PARAJE,OK,el arroyo arriba
+SANTIAGO|El Buzo|,SANTIAGO,El Buzo,,12501060200400,OESTE,HUB-SCL-01,El Buzo,BARRIO/PARAJE,OK,el buzo
+SANTIAGO|El Caimito|,SANTIAGO,El Caimito,,12501010801700,NORTE,HUB-SCL-01,El Caimito,BARRIO/PARAJE,OK,el caimito
+SANTIAGO|El Congo|,SANTIAGO,El Congo,,12501020201500,NORTE,HUB-SCL-01,El Congo,BARRIO/PARAJE,OK,el congo
+SANTIAGO|El Coral|,SANTIAGO,El Coral,,12501020200600,NORTE,HUB-SCL-01,El Coral,BARRIO/PARAJE,OK,el coral
+SANTIAGO|El Dorado|,SANTIAGO,El Dorado,,12501010104300,CENTRO,HUB-SCL-01,El Dorado,BARRIO/PARAJE,OK,el dorado
+SANTIAGO|El Dorado|El Dorado I,SANTIAGO,El Dorado,El Dorado I,12501010104301,CENTRO,HUB-SCL-01,El Dorado I,SUBBARRIO,OK,el dorado i
+SANTIAGO|El Dorado|El Dorado II,SANTIAGO,El Dorado,El Dorado II,12501010104302,CENTRO,HUB-SCL-01,El Dorado II,SUBBARRIO,OK,el dorado ii
+SANTIAGO|El Dorado|Las Damas,SANTIAGO,El Dorado,Las Damas,12501010104303,CENTRO,HUB-SCL-01,Las Damas,SUBBARRIO,OK,las damas
+SANTIAGO|El Dorado|Las Dianas,SANTIAGO,El Dorado,Las Dianas,12501010104305,CENTRO,HUB-SCL-01,Las Dianas,SUBBARRIO,OK,las dianas
+SANTIAGO|El Dorado|Los Hidalgos,SANTIAGO,El Dorado,Los Hidalgos,12501010104304,CENTRO,HUB-SCL-01,Los Hidalgos,SUBBARRIO,OK,los hidalgos
+SANTIAGO|El Dorado|Residencial Vargas,SANTIAGO,El Dorado,Residencial Vargas,12501010104306,CENTRO,HUB-SCL-01,Residencial Vargas,SUBBARRIO,OK,residencial vargas
+SANTIAGO|El Ensueño|,SANTIAGO,El Ensueño,,12501010102800,CENTRO,HUB-SCL-01,El Ensueño,BARRIO/PARAJE,OK,el ensueno
+SANTIAGO|El Ensueño|El Ensueño,SANTIAGO,El Ensueño,El Ensueño,12501010102801,CENTRO,HUB-SCL-01,El Ensueño,SUBBARRIO,OK,el ensueno
+SANTIAGO|El Ensueño|El Retiro,SANTIAGO,El Ensueño,El Retiro,12501010102805,CENTRO,HUB-SCL-01,El Retiro,SUBBARRIO,OK,el retiro
+SANTIAGO|El Ensueño|El Retiro I,SANTIAGO,El Ensueño,El Retiro I,12501010102807,CENTRO,HUB-SCL-01,El Retiro I,SUBBARRIO,OK,el retiro i
+SANTIAGO|El Ensueño|El Retiro II,SANTIAGO,El Ensueño,El Retiro II,12501010102808,CENTRO,HUB-SCL-01,El Retiro II,SUBBARRIO,OK,el retiro ii
+SANTIAGO|El Ensueño|Ensanche Ortega,SANTIAGO,El Ensueño,Ensanche Ortega,12501010102803,CENTRO,HUB-SCL-01,Ensanche Ortega,SUBBARRIO,OK,ensanche ortega
+SANTIAGO|El Ensueño|Los Guandules,SANTIAGO,El Ensueño,Los Guandules,12501010102802,CENTRO,HUB-SCL-01,Los Guandules,SUBBARRIO,OK,los guandules
+SANTIAGO|El Ensueño|Los Santos,SANTIAGO,El Ensueño,Los Santos,12501010102806,CENTRO,HUB-SCL-01,Los Santos,SUBBARRIO,OK,los santos
+SANTIAGO|El Ensueño|Villa Jagua,SANTIAGO,El Ensueño,Villa Jagua,12501010102804,CENTRO,HUB-SCL-01,Villa Jagua,SUBBARRIO,OK,villa jagua
+SANTIAGO|El Flúmer|,SANTIAGO,El Flúmer,,12501070400100,OESTE,HUB-SCL-01,El Flúmer,BARRIO/PARAJE,OK,el flumer
+SANTIAGO|El Hoyazo|,SANTIAGO,El Hoyazo,,12501020200100,NORTE,HUB-SCL-01,El Hoyazo,BARRIO/PARAJE,OK,el hoyazo
+SANTIAGO|El Ingenio Abajo|,SANTIAGO,El Ingenio Abajo,,12501080200600,OESTE,HUB-SCL-01,El Ingenio Abajo,BARRIO/PARAJE,OK,el ingenio abajo
+SANTIAGO|El Ingenio Arriba|,SANTIAGO,El Ingenio Arriba,,12501080200700,OESTE,HUB-SCL-01,El Ingenio Arriba,BARRIO/PARAJE,OK,el ingenio arriba
+SANTIAGO|El Maizal|,SANTIAGO,El Maizal,,12501020202800,NORTE,HUB-SCL-01,El Maizal,BARRIO/PARAJE,OK,el maizal
+SANTIAGO|El Meso|,SANTIAGO,El Meso,,12501010801100,NORTE,HUB-SCL-01,El Meso,BARRIO/PARAJE,OK,el meso
+SANTIAGO|El Muro|,SANTIAGO,El Muro,,12501070400300,OESTE,HUB-SCL-01,El Muro,BARRIO/PARAJE,OK,el muro
+SANTIAGO|El Níspero|,SANTIAGO,El Níspero,,12501060200700,OESTE,HUB-SCL-01,El Níspero,BARRIO/PARAJE,OK,el nispero
+SANTIAGO|El Papayo|,SANTIAGO,El Papayo,,12501010300300,SUR,HUB-SCL-01,El Papayo,BARRIO/PARAJE,OK,el papayo
+SANTIAGO|El Piñón|,SANTIAGO,El Piñón,,12501020201300,NORTE,HUB-SCL-01,El Piñón,BARRIO/PARAJE,OK,el pinon
+SANTIAGO|El Play|,SANTIAGO,El Play,,12501020100100,NORTE,HUB-SCL-01,El Play,BARRIO/PARAJE,OK,el play
+SANTIAGO|El Play|El Play,SANTIAGO,El Play,El Play,12501020100101,OESTE,HUB-SCL-01,El Play,SUBBARRIO,OK,el play
+SANTIAGO|El Portón|,SANTIAGO,El Portón,,12501070100100,OESTE,HUB-SCL-01,El Portón,BARRIO/PARAJE,OK,el porton
+SANTIAGO|El Portón|El Portón,SANTIAGO,El Portón,El Portón,12501070100101,OESTE,HUB-SCL-01,El Portón,SUBBARRIO,OK,el porton
+SANTIAGO|El Progreso (Villa Progreso)|,SANTIAGO,El Progreso (Villa Progreso),,12501080200300,OESTE,HUB-SCL-01,El Progreso (Villa Progreso),BARRIO/PARAJE,OK,el progreso villa progreso
+SANTIAGO|El Puerto|,SANTIAGO,El Puerto,,12501020200400,NORTE,HUB-SCL-01,El Puerto,BARRIO/PARAJE,OK,el puerto
+SANTIAGO|El Ranchito|,SANTIAGO,El Ranchito,,12501060500400,OESTE,HUB-SCL-01,El Ranchito,BARRIO/PARAJE,OK,el ranchito
+SANTIAGO|El Ribón|,SANTIAGO,El Ribón,,12501020202300,NORTE,HUB-SCL-01,El Ribón,BARRIO/PARAJE,OK,el ribon
+SANTIAGO|El Salao|,SANTIAGO,El Salao,,12501070500300,OESTE,HUB-SCL-01,El Salao,BARRIO/PARAJE,OK,el salao
+SANTIAGO|El Tamarindo|,SANTIAGO,El Tamarindo,,12501070100200,OESTE,HUB-SCL-01,El Tamarindo,BARRIO/PARAJE,OK,el tamarindo
+SANTIAGO|El Tamarindo|El Tamarindo,SANTIAGO,El Tamarindo,El Tamarindo,12501070100201,OESTE,HUB-SCL-01,El Tamarindo,SUBBARRIO,OK,el tamarindo
+SANTIAGO|El Tamarindo|San Ramón,SANTIAGO,El Tamarindo,San Ramón,12501070100202,OESTE,HUB-SCL-01,San Ramón,SUBBARRIO,OK,san ramon
+SANTIAGO|El Túnel|,SANTIAGO,El Túnel,,12501050201000,ESTE,HUB-SCL-01,El Túnel,BARRIO/PARAJE,OK,el tunel
+SANTIAGO|Ensanche Bermúdez|,SANTIAGO,Ensanche Bermúdez,,12501010100700,CENTRO,HUB-SCL-01,Ensanche Bermúdez,BARRIO/PARAJE,OK,ensanche bermudez
+SANTIAGO|Ensanche Bermúdez|Ensanche Bermúdez,SANTIAGO,Ensanche Bermúdez,Ensanche Bermúdez,12501010100701,CENTRO,HUB-SCL-01,Ensanche Bermúdez,SUBBARRIO,OK,ensanche bermudez
+SANTIAGO|Ensanche Bermúdez|Ensanche Yaqué o Cuesta Colorada,SANTIAGO,Ensanche Bermúdez,Ensanche Yaqué o Cuesta Colorada,12501010100704,CENTRO,HUB-SCL-01,Ensanche Yaqué o Cuesta Colorada,SUBBARRIO,OK,ensanche yaque o cuesta colorada
+SANTIAGO|Ensanche Bermúdez|Gurabito,SANTIAGO,Ensanche Bermúdez,Gurabito,12501010100702,CENTRO,HUB-SCL-01,Gurabito,SUBBARRIO,OK,gurabito
+SANTIAGO|Ensanche Bermúdez|Hoyo de Puchula,SANTIAGO,Ensanche Bermúdez,Hoyo de Puchula,12501010100703,CENTRO,HUB-SCL-01,Hoyo de Puchula,SUBBARRIO,OK,hoyo de puchula
+SANTIAGO|Ensanche Bermúdez|La Caoba,SANTIAGO,Ensanche Bermúdez,La Caoba,12501010100705,CENTRO,HUB-SCL-01,La Caoba,SUBBARRIO,OK,la caoba
+SANTIAGO|Ensanche Bolívar|,SANTIAGO,Ensanche Bolívar,,12501010101800,CENTRO,HUB-SCL-01,Ensanche Bolívar,BARRIO/PARAJE,OK,ensanche bolivar
+SANTIAGO|Ensanche Bolívar|Ciudad Deportiva,SANTIAGO,Ensanche Bolívar,Ciudad Deportiva,12501010101804,CENTRO,HUB-SCL-01,Ciudad Deportiva,SUBBARRIO,OK,ciudad deportiva
+SANTIAGO|Ensanche Bolívar|Ensanche Bolívar,SANTIAGO,Ensanche Bolívar,Ensanche Bolívar,12501010101801,CENTRO,HUB-SCL-01,Ensanche Bolívar,SUBBARRIO,OK,ensanche bolivar
+SANTIAGO|Ensanche Bolívar|Ensanche Caonabo (Los Platanitos),SANTIAGO,Ensanche Bolívar,Ensanche Caonabo (Los Platanitos),12501010101802,CENTRO,HUB-SCL-01,Ensanche Caonabo (Los Platanitos),SUBBARRIO,OK,ensanche caonabo los platanitos
+SANTIAGO|Ensanche Bolívar|Hermanas Mirabal,SANTIAGO,Ensanche Bolívar,Hermanas Mirabal,12501010101803,CENTRO,HUB-SCL-01,Hermanas Mirabal,SUBBARRIO,OK,hermanas mirabal
+SANTIAGO|Ensanche Bolívar|Urbanización Domingo Bermúdez,SANTIAGO,Ensanche Bolívar,Urbanización Domingo Bermúdez,12501010101805,CENTRO,HUB-SCL-01,Urbanización Domingo Bermúdez,SUBBARRIO,OK,urbanizacion domingo bermudez
+SANTIAGO|Ensanche Hermanas Mirabal|,SANTIAGO,Ensanche Hermanas Mirabal,,12501070100300,OESTE,HUB-SCL-01,Ensanche Hermanas Mirabal,BARRIO/PARAJE,OK,ensanche hermanas mirabal
+SANTIAGO|Ensanche Hermanas Mirabal|Ensanche Hermanas Mirabal,SANTIAGO,Ensanche Hermanas Mirabal,Ensanche Hermanas Mirabal,12501070100301,OESTE,HUB-SCL-01,Ensanche Hermanas Mirabal,SUBBARRIO,OK,ensanche hermanas mirabal
+SANTIAGO|Ensanche Libertad|,SANTIAGO,Ensanche Libertad,,12501010100400,CENTRO,HUB-SCL-01,Ensanche Libertad,BARRIO/PARAJE,OK,ensanche libertad
+SANTIAGO|Ensanche Libertad|El Rincón,SANTIAGO,Ensanche Libertad,El Rincón,12501010100406,CENTRO,HUB-SCL-01,El Rincón,SUBBARRIO,OK,el rincon
+SANTIAGO|Ensanche Libertad|Ensanche Libertad,SANTIAGO,Ensanche Libertad,Ensanche Libertad,12501010100401,CENTRO,HUB-SCL-01,Ensanche Libertad,SUBBARRIO,OK,ensanche libertad
+SANTIAGO|Ensanche Libertad|Jardines del Oeste,SANTIAGO,Ensanche Libertad,Jardines del Oeste,12501010100402,CENTRO,HUB-SCL-01,Jardines del Oeste,SUBBARRIO,OK,jardines del oeste
+SANTIAGO|Ensanche Libertad|Reparto Los Robles,SANTIAGO,Ensanche Libertad,Reparto Los Robles,12501010100403,CENTRO,HUB-SCL-01,Reparto Los Robles,SUBBARRIO,OK,reparto los robles
+SANTIAGO|Ensanche Libertad|Urbanización Ejecutivo,SANTIAGO,Ensanche Libertad,Urbanización Ejecutivo,12501010100405,CENTRO,HUB-SCL-01,Urbanización Ejecutivo,SUBBARRIO,OK,urbanizacion ejecutivo
+SANTIAGO|Ensanche Libertad|Urbanización Libertad,SANTIAGO,Ensanche Libertad,Urbanización Libertad,12501010100404,CENTRO,HUB-SCL-01,Urbanización Libertad,SUBBARRIO,OK,urbanizacion libertad
+SANTIAGO|Espaillat|,SANTIAGO,Espaillat,,12501010100600,CENTRO,HUB-SCL-01,Espaillat,BARRIO/PARAJE,OK,espaillat
+SANTIAGO|Espaillat|Espaillat,SANTIAGO,Espaillat,Espaillat,12501010100601,CENTRO,HUB-SCL-01,Espaillat,SUBBARRIO,OK,espaillat
+SANTIAGO|Finca de Aciba|,SANTIAGO,Finca de Aciba,,12501070500200,OESTE,HUB-SCL-01,Finca de Aciba,BARRIO/PARAJE,OK,finca de aciba
+SANTIAGO|Gregorio Luperón|,SANTIAGO,Gregorio Luperón,,12501010102300,CENTRO,HUB-SCL-01,Gregorio Luperón,BARRIO/PARAJE,OK,gregorio luperon
+SANTIAGO|Gregorio Luperón|Cerro Alto,SANTIAGO,Gregorio Luperón,Cerro Alto,12501010102302,CENTRO,HUB-SCL-01,Cerro Alto,SUBBARRIO,OK,cerro alto
+SANTIAGO|Gregorio Luperón|Cerro Alto II,SANTIAGO,Gregorio Luperón,Cerro Alto II,12501010102303,CENTRO,HUB-SCL-01,Cerro Alto II,SUBBARRIO,OK,cerro alto ii
+SANTIAGO|Gregorio Luperón|Gregorio Luperón,SANTIAGO,Gregorio Luperón,Gregorio Luperón,12501010102301,CENTRO,HUB-SCL-01,Gregorio Luperón,SUBBARRIO,OK,gregorio luperon
+SANTIAGO|Gregorio Luperón|Las Mercedes,SANTIAGO,Gregorio Luperón,Las Mercedes,12501010102308,CENTRO,HUB-SCL-01,Las Mercedes,SUBBARRIO,OK,las mercedes
+SANTIAGO|Gregorio Luperón|Pradera del Cerro,SANTIAGO,Gregorio Luperón,Pradera del Cerro,12501010102304,CENTRO,HUB-SCL-01,Pradera del Cerro,SUBBARRIO,OK,pradera del cerro
+SANTIAGO|Gregorio Luperón|Residencial Brisol,SANTIAGO,Gregorio Luperón,Residencial Brisol,12501010102305,CENTRO,HUB-SCL-01,Residencial Brisol,SUBBARRIO,OK,residencial brisol
+SANTIAGO|Gregorio Luperón|Residencial Cerro Diego de Ocampo,SANTIAGO,Gregorio Luperón,Residencial Cerro Diego de Ocampo,12501010102309,CENTRO,HUB-SCL-01,Residencial Cerro Diego de Ocampo,SUBBARRIO,OK,residencial cerro diego de ocampo
+SANTIAGO|Gregorio Luperón|Residencial Don Simón,SANTIAGO,Gregorio Luperón,Residencial Don Simón,12501010102306,CENTRO,HUB-SCL-01,Residencial Don Simón,SUBBARRIO,OK,residencial don simon
+SANTIAGO|Gregorio Luperón|Residencial Julisa,SANTIAGO,Gregorio Luperón,Residencial Julisa,12501010102310,CENTRO,HUB-SCL-01,Residencial Julisa,SUBBARRIO,OK,residencial julisa
+SANTIAGO|Gregorio Luperón|Residencial Paradise III,SANTIAGO,Gregorio Luperón,Residencial Paradise III,12501010102307,CENTRO,HUB-SCL-01,Residencial Paradise III,SUBBARRIO,OK,residencial paradise iii
+SANTIAGO|Guayacanal|,SANTIAGO,Guayacanal,,12501070500100,OESTE,HUB-SCL-01,Guayacanal,BARRIO/PARAJE,OK,guayacanal
+SANTIAGO|Gurabo|,SANTIAGO,Gurabo,,12501010103500,NORTE,HUB-SCL-01,Gurabo,BARRIO/PARAJE,OK,gurabo
+SANTIAGO|Gurabo|Gurabo Abajo,SANTIAGO,Gurabo,Gurabo Abajo,12501010103501,NORTE,HUB-SCL-01,Gurabo Abajo,SUBBARRIO,OK,gurabo abajo
+SANTIAGO|Gurabo|Gurabo al Medio,SANTIAGO,Gurabo,Gurabo al Medio,12501010103503,NORTE,HUB-SCL-01,Gurabo al Medio,SUBBARRIO,OK,gurabo al medio
+SANTIAGO|Gurabo|Gurabo Arriba,SANTIAGO,Gurabo,Gurabo Arriba,12501010103502,NORTE,HUB-SCL-01,Gurabo Arriba,SUBBARRIO,OK,gurabo arriba
+SANTIAGO|Gurabo|Los Ríos,SANTIAGO,Gurabo,Los Ríos,12501010103507,NORTE,HUB-SCL-01,Los Ríos,SUBBARRIO,OK,los rios
+SANTIAGO|Gurabo|Padre Las Casas,SANTIAGO,Gurabo,Padre Las Casas,12501010103508,NORTE,HUB-SCL-01,Padre Las Casas,SUBBARRIO,OK,padre las casas
+SANTIAGO|Gurabo|Residencial Margarita,SANTIAGO,Gurabo,Residencial Margarita,12501010103505,NORTE,HUB-SCL-01,Residencial Margarita,SUBBARRIO,OK,residencial margarita
+SANTIAGO|Gurabo|Urbanización Alejo,SANTIAGO,Gurabo,Urbanización Alejo,12501010103506,NORTE,HUB-SCL-01,Urbanización Alejo,SUBBARRIO,OK,urbanizacion alejo
+SANTIAGO|Gurabo|Villa Verde,SANTIAGO,Gurabo,Villa Verde,12501010103504,NORTE,HUB-SCL-01,Villa Verde,SUBBARRIO,OK,villa verde
+SANTIAGO|Hatillo San Lorenzo|,SANTIAGO,Hatillo San Lorenzo,,12501050200100,ESTE,HUB-SCL-01,Hatillo San Lorenzo,BARRIO/PARAJE,OK,hatillo san lorenzo
+SANTIAGO|Hato del Yaque Abajo|,SANTIAGO,Hato del Yaque Abajo,,12501070200200,OESTE,HUB-SCL-01,Hato del Yaque Abajo,BARRIO/PARAJE,OK,hato del yaque abajo
+SANTIAGO|Hato Mayor|,SANTIAGO,Hato Mayor,,12501010104000,SUR,HUB-SCL-01,Hato Mayor,BARRIO/PARAJE,OK,hato mayor
+SANTIAGO|Hato Mayor|El Bronx,SANTIAGO,Hato Mayor,El Bronx,12501010104003,SUR,HUB-SCL-01,El Bronx,SUBBARRIO,OK,el bronx
+SANTIAGO|Hato Mayor|Hato Mayor,SANTIAGO,Hato Mayor,Hato Mayor,12501010104001,SUR,HUB-SCL-01,Hato Mayor,SUBBARRIO,OK,hato mayor
+SANTIAGO|Hato Mayor|Los Ángeles,SANTIAGO,Hato Mayor,Los Ángeles,12501010104002,SUR,HUB-SCL-01,Los Ángeles,SUBBARRIO,OK,los angeles
+SANTIAGO|Hoya del Caimito|,SANTIAGO,Hoya del Caimito,,12501010103600,NORTE,HUB-SCL-01,Hoya del Caimito,BARRIO/PARAJE,OK,hoya del caimito
+SANTIAGO|Hoya del Caimito|Hoya del Caimito,SANTIAGO,Hoya del Caimito,Hoya del Caimito,12501010103601,NORTE,HUB-SCL-01,Hoya del Caimito,SUBBARRIO,OK,hoya del caimito
+SANTIAGO|Jacagua|,SANTIAGO,Jacagua,,12501060600200,OESTE,HUB-SCL-01,Jacagua,BARRIO/PARAJE,OK,jacagua
+SANTIAGO|Jacagua Abajo|,SANTIAGO,Jacagua Abajo,,12501060300100,OESTE,HUB-SCL-01,Jacagua Abajo,BARRIO/PARAJE,OK,jacagua abajo
+SANTIAGO|Jacagua Adentro|,SANTIAGO,Jacagua Adentro,,12501060200500,OESTE,HUB-SCL-01,Jacagua Adentro,BARRIO/PARAJE,OK,jacagua adentro
+SANTIAGO|Jacagua al Medio|,SANTIAGO,Jacagua al Medio,,12501060300200,OESTE,HUB-SCL-01,Jacagua al Medio,BARRIO/PARAJE,OK,jacagua al medio
+SANTIAGO|Jacagua Arriba|,SANTIAGO,Jacagua Arriba,,12501060600400,OESTE,HUB-SCL-01,Jacagua Arriba,BARRIO/PARAJE,OK,jacagua arriba
+SANTIAGO|Jardines del Este|,SANTIAGO,Jardines del Este,,12501010104100,NORTE,HUB-SCL-01,Jardines del Este,BARRIO/PARAJE,OK,jardines del este
+SANTIAGO|Jardines del Este|Jardines del Este,SANTIAGO,Jardines del Este,Jardines del Este,12501010104101,NORTE,HUB-SCL-01,Jardines del Este,SUBBARRIO,OK,jardines del este
+SANTIAGO|Jardines del Este|Las Hortensias,SANTIAGO,Jardines del Este,Las Hortensias,12501010104102,NORTE,HUB-SCL-01,Las Hortensias,SUBBARRIO,OK,las hortensias
+SANTIAGO|Jardines del Este|Quintas de Pontezuela,SANTIAGO,Jardines del Este,Quintas de Pontezuela,12501010104105,NORTE,HUB-SCL-01,Quintas de Pontezuela,SUBBARRIO,OK,quintas de pontezuela
+SANTIAGO|Jardines del Este|Urbanizacion Cerros de Villa Olga Embrujo I,SANTIAGO,Jardines del Este,Urbanizacion Cerros de Villa Olga Embrujo I,12501010104106,NORTE,HUB-SCL-01,Urbanizacion Cerros de Villa Olga Embrujo I,SUBBARRIO,OK,urbanizacion cerros de villa olga embrujo i
+SANTIAGO|Jardines del Este|Urbanización El Embrujo I,SANTIAGO,Jardines del Este,Urbanización El Embrujo I,12501010104103,NORTE,HUB-SCL-01,Urbanización El Embrujo I,SUBBARRIO,OK,urbanizacion el embrujo i
+SANTIAGO|Jardines del Este|Urbanizacion Miami,SANTIAGO,Jardines del Este,Urbanizacion Miami,12501010104107,NORTE,HUB-SCL-01,Urbanizacion Miami,SUBBARRIO,OK,urbanizacion miami
+SANTIAGO|Jardines del Este|Villa Los Hidalgos,SANTIAGO,Jardines del Este,Villa Los Hidalgos,12501010104104,NORTE,HUB-SCL-01,Villa Los Hidalgos,SUBBARRIO,OK,villa los hidalgos
+SANTIAGO|Kilómetro 11|,SANTIAGO,Kilómetro 11,,12501010801000,NORTE,HUB-SCL-01,Kilómetro 11,BARRIO/PARAJE,OK,kilometro 11
+SANTIAGO|Kilómetro 4 1/2 (Antiguo Kilómetro 6)|,SANTIAGO,Kilómetro 4 1/2 (Antiguo Kilómetro 6),,12501010700400,NORTE,HUB-SCL-01,Kilómetro 4 1/2 (Antiguo Kilómetro 6),BARRIO/PARAJE,OK,kilometro 4 1 2 antiguo kilometro 6
+SANTIAGO|Kilómetro 5 1/2 (Antiguo Kilómetro 6 1/2)|,SANTIAGO,Kilómetro 5 1/2 (Antiguo Kilómetro 6 1/2),,12501010700500,NORTE,HUB-SCL-01,Kilómetro 5 1/2 (Antiguo Kilómetro 6 1/2),BARRIO/PARAJE,OK,kilometro 5 1 2 antiguo kilometro 6 1 2
+SANTIAGO|Kilómetro 6 1/2 (Antiguo Kilómetro 7)|,SANTIAGO,Kilómetro 6 1/2 (Antiguo Kilómetro 7),,12501010700600,NORTE,HUB-SCL-01,Kilómetro 6 1/2 (Antiguo Kilómetro 7),BARRIO/PARAJE,OK,kilometro 6 1 2 antiguo kilometro 7
+SANTIAGO|La Altagracia|,SANTIAGO,La Altagracia,,12501020100400,NORTE,HUB-SCL-01,La Altagracia,BARRIO/PARAJE,OK,la altagracia
+SANTIAGO|La Altagracia|Emiliano Tadif o Divino Niño,SANTIAGO,La Altagracia,Emiliano Tadif o Divino Niño,12501020100402,NORTE,HUB-SCL-01,Emiliano Tadif o Divino Niño,SUBBARRIO,OK,emiliano tadif o divino nino
+SANTIAGO|La Altagracia|La Altagracia,SANTIAGO,La Altagracia,La Altagracia,12501020100401,NORTE,HUB-SCL-01,La Altagracia,SUBBARRIO,OK,la altagracia
+SANTIAGO|La Barranquita|,SANTIAGO,La Barranquita,,12501010104600,CENTRO,HUB-SCL-01,La Barranquita,BARRIO/PARAJE,OK,la barranquita
+SANTIAGO|La Barranquita|Barrio Motocross,SANTIAGO,La Barranquita,Barrio Motocross,12501010104604,CENTRO,HUB-SCL-01,Barrio Motocross,SUBBARRIO,OK,barrio motocross
+SANTIAGO|La Barranquita|Ciudad Universitaria,SANTIAGO,La Barranquita,Ciudad Universitaria,12501010104606,CENTRO,HUB-SCL-01,Ciudad Universitaria,SUBBARRIO,OK,ciudad universitaria
+SANTIAGO|La Barranquita|El INVI o Ciudad Universitaria,SANTIAGO,La Barranquita,El INVI o Ciudad Universitaria,12501010104602,CENTRO,HUB-SCL-01,El INVI o Ciudad Universitaria,SUBBARRIO,OK,el invi o ciudad universitaria
+SANTIAGO|La Barranquita|La Barranquita,SANTIAGO,La Barranquita,La Barranquita,12501010104601,CENTRO,HUB-SCL-01,La Barranquita,SUBBARRIO,OK,la barranquita
+SANTIAGO|La Barranquita|Llano de La Barranquita,SANTIAGO,La Barranquita,Llano de La Barranquita,12501010104605,CENTRO,HUB-SCL-01,Llano de La Barranquita,SUBBARRIO,OK,llano de la barranquita
+SANTIAGO|La Barranquita|Rapa Jicao,SANTIAGO,La Barranquita,Rapa Jicao,12501010104603,CENTRO,HUB-SCL-01,Rapa Jicao,SUBBARRIO,OK,rapa jicao
+SANTIAGO|La Búcara|,SANTIAGO,La Búcara,,12501060200100,OESTE,HUB-SCL-01,La Búcara,BARRIO/PARAJE,OK,la bucara
+SANTIAGO|La Cacata|,SANTIAGO,La Cacata,,12501080200800,OESTE,HUB-SCL-01,La Cacata,BARRIO/PARAJE,OK,la cacata
+SANTIAGO|La Calabacita|,SANTIAGO,La Calabacita,,12501060700200,OESTE,HUB-SCL-01,La Calabacita,BARRIO/PARAJE,OK,la calabacita
+SANTIAGO|La Canasta|,SANTIAGO,La Canasta,,12501020200800,NORTE,HUB-SCL-01,La Canasta,BARRIO/PARAJE,OK,la canasta
+SANTIAGO|La Catalina|,SANTIAGO,La Catalina,,12501020201600,NORTE,HUB-SCL-01,La Catalina,BARRIO/PARAJE,OK,la catalina
+SANTIAGO|La Chichigua|,SANTIAGO,La Chichigua,,12501010400100,NORTE,HUB-SCL-01,La Chichigua,BARRIO/PARAJE,OK,la chichigua
+SANTIAGO|La Ciénaga|,SANTIAGO,La Ciénaga,,12501060400100,OESTE,HUB-SCL-01,La Ciénaga,BARRIO/PARAJE,OK,la cienaga
+SANTIAGO|La Cruz|,SANTIAGO,La Cruz,,12501010600100,SUR,HUB-SCL-01,La Cruz,BARRIO/PARAJE,OK,la cruz
+SANTIAGO|La Cumbre|,SANTIAGO,La Cumbre,,12501010800200,NORTE,HUB-SCL-01,La Cumbre,BARRIO/PARAJE,OK,la cumbre
+SANTIAGO|La Delgada|,SANTIAGO,La Delgada,,12501061000100,OESTE,HUB-SCL-01,La Delgada,BARRIO/PARAJE,OK,la delgada
+SANTIAGO|La Delgada Arriba|,SANTIAGO,La Delgada Arriba,,12501061000200,OESTE,HUB-SCL-01,La Delgada Arriba,BARRIO/PARAJE,OK,la delgada arriba
+SANTIAGO|La Emboscada|,SANTIAGO,La Emboscada,,12501080200400,OESTE,HUB-SCL-01,La Emboscada,BARRIO/PARAJE,OK,la emboscada
+SANTIAGO|La Fardiquera|,SANTIAGO,La Fardiquera,,12501010104700,CENTRO,HUB-SCL-01,La Fardiquera,BARRIO/PARAJE,OK,la fardiquera
+SANTIAGO|La Fardiquera|La Fardiquera,SANTIAGO,La Fardiquera,La Fardiquera,12501010104701,CENTRO,HUB-SCL-01,La Fardiquera,SUBBARRIO,OK,la fardiquera
+SANTIAGO|La Fardiquera|La Rosa,SANTIAGO,La Fardiquera,La Rosa,12501010104708,CENTRO,HUB-SCL-01,La Rosa,SUBBARRIO,OK,la rosa
+SANTIAGO|La Fardiquera|Limonal Abajo,SANTIAGO,La Fardiquera,Limonal Abajo,12501010104704,CENTRO,HUB-SCL-01,Limonal Abajo,SUBBARRIO,OK,limonal abajo
+SANTIAGO|La Fardiquera|Los Laureles,SANTIAGO,La Fardiquera,Los Laureles,12501010104705,CENTRO,HUB-SCL-01,Los Laureles,SUBBARRIO,OK,los laureles
+SANTIAGO|La Fardiquera|Los Militares,SANTIAGO,La Fardiquera,Los Militares,12501010104707,CENTRO,HUB-SCL-01,Los Militares,SUBBARRIO,OK,los militares
+SANTIAGO|La Fardiquera|Los Samanes,SANTIAGO,La Fardiquera,Los Samanes,12501010104706,CENTRO,HUB-SCL-01,Los Samanes,SUBBARRIO,OK,los samanes
+SANTIAGO|La Fardiquera|Residencial Villa del Norte,SANTIAGO,La Fardiquera,Residencial Villa del Norte,12501010104702,CENTRO,HUB-SCL-01,Residencial Villa del Norte,SUBBARRIO,OK,residencial villa del norte
+SANTIAGO|La Fardiquera|Residencial Villa María,SANTIAGO,La Fardiquera,Residencial Villa María,12501010104703,CENTRO,HUB-SCL-01,Residencial Villa María,SUBBARRIO,OK,residencial villa maria
+SANTIAGO|La Finca|,SANTIAGO,La Finca,,12501020202500,NORTE,HUB-SCL-01,La Finca,BARRIO/PARAJE,OK,la finca
+SANTIAGO|La Furnia|,SANTIAGO,La Furnia,,12501060600500,OESTE,HUB-SCL-01,La Furnia,BARRIO/PARAJE,OK,la furnia
+SANTIAGO|La Guama|,SANTIAGO,La Guama,,12501010800100,NORTE,HUB-SCL-01,La Guama,BARRIO/PARAJE,OK,la guama
+SANTIAGO|La Guamita|,SANTIAGO,La Guamita,,12501020202600,NORTE,HUB-SCL-01,La Guamita,BARRIO/PARAJE,OK,la guamita
+SANTIAGO|La Guázara|,SANTIAGO,La Guázara,,12501020202900,NORTE,HUB-SCL-01,La Guázara,BARRIO/PARAJE,OK,la guazara
+SANTIAGO|La Guazumita|,SANTIAGO,La Guazumita,,12501060500200,OESTE,HUB-SCL-01,La Guazumita,BARRIO/PARAJE,OK,la guazumita
+SANTIAGO|La Herradura|,SANTIAGO,La Herradura,,12501010104500,OESTE,HUB-SCL-01,La Herradura,BARRIO/PARAJE,OK,la herradura
+SANTIAGO|La Herradura|Alto de La Herradura,SANTIAGO,La Herradura,Alto de La Herradura,12501010104510,OESTE,HUB-SCL-01,Alto de La Herradura,SUBBARRIO,OK,alto de la herradura
+SANTIAGO|La Herradura|La Estancia,SANTIAGO,La Herradura,La Estancia,12501010104513,OESTE,HUB-SCL-01,La Estancia,SUBBARRIO,OK,la estancia
+SANTIAGO|La Herradura|La Herradura,SANTIAGO,La Herradura,La Herradura,12501010104501,OESTE,HUB-SCL-01,La Herradura,SUBBARRIO,OK,la herradura
+SANTIAGO|La Herradura|La Isla,SANTIAGO,La Herradura,La Isla,12501010104512,OESTE,HUB-SCL-01,La Isla,SUBBARRIO,OK,la isla
+SANTIAGO|La Herradura|Llano de La Barranquita o La Herradura,SANTIAGO,La Herradura,Llano de La Barranquita o La Herradura,12501010104511,OESTE,HUB-SCL-01,Llano de La Barranquita o La Herradura,SUBBARRIO,OK,llano de la barranquita o la herradura
+SANTIAGO|La Herradura|Los Mera,SANTIAGO,La Herradura,Los Mera,12501010104508,OESTE,HUB-SCL-01,Los Mera,SUBBARRIO,OK,los mera
+SANTIAGO|La Herradura|Nuevo,SANTIAGO,La Herradura,Nuevo,12501010104502,OESTE,HUB-SCL-01,Nuevo,SUBBARRIO,OK,nuevo
+SANTIAGO|La Herradura|Residencial Corona,SANTIAGO,La Herradura,Residencial Corona,12501010104503,OESTE,HUB-SCL-01,Residencial Corona,SUBBARRIO,OK,residencial corona
+SANTIAGO|La Herradura|Residencial Corona Plaza,SANTIAGO,La Herradura,Residencial Corona Plaza,12501010104504,OESTE,HUB-SCL-01,Residencial Corona Plaza,SUBBARRIO,OK,residencial corona plaza
+SANTIAGO|La Herradura|Residencial El Doral,SANTIAGO,La Herradura,Residencial El Doral,12501010104507,OESTE,HUB-SCL-01,Residencial El Doral,SUBBARRIO,OK,residencial el doral
+SANTIAGO|La Herradura|Residencial Los Maestros o Brisas de la Herradura,SANTIAGO,La Herradura,Residencial Los Maestros o Brisas de la Herradura,12501010104506,OESTE,HUB-SCL-01,Residencial Los Maestros o Brisas de la Herradura,SUBBARRIO,OK,residencial los maestros o brisas de la herradura
+SANTIAGO|La Herradura|Residencial Mainardi,SANTIAGO,La Herradura,Residencial Mainardi,12501010104505,OESTE,HUB-SCL-01,Residencial Mainardi,SUBBARRIO,OK,residencial mainardi
+SANTIAGO|La Herradura|Villa Hortensia,SANTIAGO,La Herradura,Villa Hortensia,12501010104509,OESTE,HUB-SCL-01,Villa Hortensia,SUBBARRIO,OK,villa hortensia
+SANTIAGO|La Herradura Abajo|,SANTIAGO,La Herradura Abajo,,12501010500100,OESTE,HUB-SCL-01,La Herradura Abajo,BARRIO/PARAJE,OK,la herradura abajo
+SANTIAGO|La Herradura Arriba|,SANTIAGO,La Herradura Arriba,,12501010500200,OESTE,HUB-SCL-01,La Herradura Arriba,BARRIO/PARAJE,OK,la herradura arriba
+SANTIAGO|La Hondura|,SANTIAGO,La Hondura,,12501060500700,OESTE,HUB-SCL-01,La Hondura,BARRIO/PARAJE,OK,la hondura
+SANTIAGO|La Jabilla|,SANTIAGO,La Jabilla,,12501010800500,NORTE,HUB-SCL-01,La Jabilla,BARRIO/PARAJE,OK,la jabilla
+SANTIAGO|La Joya|,SANTIAGO,La Joya,,12501010101000,CENTRO,HUB-SCL-01,La Joya,BARRIO/PARAJE,OK,la joya
+SANTIAGO|La Joya|Framboyán,SANTIAGO,La Joya,Framboyán,12501010101005,CENTRO,HUB-SCL-01,Framboyán,SUBBARRIO,OK,framboyan
+SANTIAGO|La Joya|Hospedaje Yaque,SANTIAGO,La Joya,Hospedaje Yaque,12501010101003,CENTRO,HUB-SCL-01,Hospedaje Yaque,SUBBARRIO,OK,hospedaje yaque
+SANTIAGO|La Joya|La Joya,SANTIAGO,La Joya,La Joya,12501010101001,CENTRO,HUB-SCL-01,La Joya,SUBBARRIO,OK,la joya
+SANTIAGO|La Joya|Multifamiliares Tabacalera,SANTIAGO,La Joya,Multifamiliares Tabacalera,12501010101002,CENTRO,HUB-SCL-01,Multifamiliares Tabacalera,SUBBARRIO,OK,multifamiliares tabacalera
+SANTIAGO|La Joya|Parte Alta de La Joya,SANTIAGO,La Joya,Parte Alta de La Joya,12501010101004,CENTRO,HUB-SCL-01,Parte Alta de La Joya,SUBBARRIO,OK,parte alta de la joya
+SANTIAGO|La Mina|,SANTIAGO,La Mina,,12501070100400,OESTE,HUB-SCL-01,La Mina,BARRIO/PARAJE,OK,la mina
+SANTIAGO|La Mina|La Mina,SANTIAGO,La Mina,La Mina,12501070100401,OESTE,HUB-SCL-01,La Mina,SUBBARRIO,OK,la mina
+SANTIAGO|La Mina|La Mina Abajo,SANTIAGO,La Mina,La Mina Abajo,12501070100403,OESTE,HUB-SCL-01,La Mina Abajo,SUBBARRIO,OK,la mina abajo
+SANTIAGO|La Mina|La Mina Arriba o La Rotonda,SANTIAGO,La Mina,La Mina Arriba o La Rotonda,12501070100402,OESTE,HUB-SCL-01,La Mina Arriba o La Rotonda,SUBBARRIO,OK,la mina arriba o la rotonda
+SANTIAGO|La Noriega|,SANTIAGO,La Noriega,,12501010300200,SUR,HUB-SCL-01,La Noriega,BARRIO/PARAJE,OK,la noriega
+SANTIAGO|La Otra Banda|,SANTIAGO,La Otra Banda,,12501010100800,ESTE,HUB-SCL-01,La Otra Banda,BARRIO/PARAJE,OK,la otra banda
+SANTIAGO|La Otra Banda|Alto de San Rafael,SANTIAGO,La Otra Banda,Alto de San Rafael,12501010100812,ESTE,HUB-SCL-01,Alto de San Rafael,SUBBARRIO,OK,alto de san rafael
+SANTIAGO|La Otra Banda|Bella Vista,SANTIAGO,La Otra Banda,Bella Vista,12501010100802,ESTE,HUB-SCL-01,Bella Vista,SUBBARRIO,OK,bella vista
+SANTIAGO|La Otra Banda|Cerro de Luz,SANTIAGO,La Otra Banda,Cerro de Luz,12501010100810,ESTE,HUB-SCL-01,Cerro de Luz,SUBBARRIO,OK,cerro de luz
+SANTIAGO|La Otra Banda|Hacienda Palmeral,SANTIAGO,La Otra Banda,Hacienda Palmeral,12501010100807,ESTE,HUB-SCL-01,Hacienda Palmeral,SUBBARRIO,OK,hacienda palmeral
+SANTIAGO|La Otra Banda|La Antena o La Torre,SANTIAGO,La Otra Banda,La Antena o La Torre,12501010100811,ESTE,HUB-SCL-01,La Antena o La Torre,SUBBARRIO,OK,la antena o la torre
+SANTIAGO|La Otra Banda|La Otra Banda,SANTIAGO,La Otra Banda,La Otra Banda,12501010100801,ESTE,HUB-SCL-01,La Otra Banda,SUBBARRIO,OK,la otra banda
+SANTIAGO|La Otra Banda|Las Praderas,SANTIAGO,La Otra Banda,Las Praderas,12501010100803,ESTE,HUB-SCL-01,Las Praderas,SUBBARRIO,OK,las praderas
+SANTIAGO|La Otra Banda|Los Manchegos,SANTIAGO,La Otra Banda,Los Manchegos,12501010100813,ESTE,HUB-SCL-01,Los Manchegos,SUBBARRIO,OK,los manchegos
+SANTIAGO|La Otra Banda|Residencial Nicolás Vargas,SANTIAGO,La Otra Banda,Residencial Nicolás Vargas,12501010100816,ESTE,HUB-SCL-01,Residencial Nicolás Vargas,SUBBARRIO,OK,residencial nicolas vargas
+SANTIAGO|La Otra Banda|Suelo Duro,SANTIAGO,La Otra Banda,Suelo Duro,12501010100804,ESTE,HUB-SCL-01,Suelo Duro,SUBBARRIO,OK,suelo duro
+SANTIAGO|La Otra Banda|Urbanización La Paz,SANTIAGO,La Otra Banda,Urbanización La Paz,12501010100814,ESTE,HUB-SCL-01,Urbanización La Paz,SUBBARRIO,OK,urbanizacion la paz
+SANTIAGO|La Otra Banda|Urbanización Mirador Sur,SANTIAGO,La Otra Banda,Urbanización Mirador Sur,12501010100805,ESTE,HUB-SCL-01,Urbanización Mirador Sur,SUBBARRIO,OK,urbanizacion mirador sur
+SANTIAGO|La Otra Banda|Viejo Villa Liberación,SANTIAGO,La Otra Banda,Viejo Villa Liberación,12501010100808,ESTE,HUB-SCL-01,Viejo Villa Liberación,SUBBARRIO,OK,viejo villa liberacion
+SANTIAGO|La Otra Banda|Villa Liberación,SANTIAGO,La Otra Banda,Villa Liberación,12501010100806,ESTE,HUB-SCL-01,Villa Liberación,SUBBARRIO,OK,villa liberacion
+SANTIAGO|La Paz|,SANTIAGO,La Paz,,12501070100500,OESTE,HUB-SCL-01,La Paz,BARRIO/PARAJE,OK,la paz
+SANTIAGO|La Paz|La Paz,SANTIAGO,La Paz,La Paz,12501070100501,OESTE,HUB-SCL-01,La Paz,SUBBARRIO,OK,la paz
+SANTIAGO|La Playa|,SANTIAGO,La Playa,,12501060300300,OESTE,HUB-SCL-01,La Playa,BARRIO/PARAJE,OK,la playa
+SANTIAGO|La Rinconada|,SANTIAGO,La Rinconada,,12501070100600,OESTE,HUB-SCL-01,La Rinconada,BARRIO/PARAJE,OK,la rinconada
+SANTIAGO|La Rinconada|La Rinconada,SANTIAGO,La Rinconada,La Rinconada,12501070100601,OESTE,HUB-SCL-01,La Rinconada,SUBBARRIO,OK,la rinconada
+SANTIAGO|La Terraza|,SANTIAGO,La Terraza,,12501010105300,CENTRO,HUB-SCL-01,La Terraza,BARRIO/PARAJE,OK,la terraza
+SANTIAGO|La Terraza|La Rosa,SANTIAGO,La Terraza,La Rosa,12501010105302,CENTRO,HUB-SCL-01,La Rosa,SUBBARRIO,OK,la rosa
+SANTIAGO|La Terraza|La Terraza,SANTIAGO,La Terraza,La Terraza,12501010105301,CENTRO,HUB-SCL-01,La Terraza,SUBBARRIO,OK,la terraza
+SANTIAGO|La Terraza|La Terraza Abajo,SANTIAGO,La Terraza,La Terraza Abajo,12501010105304,CENTRO,HUB-SCL-01,La Terraza Abajo,SUBBARRIO,OK,la terraza abajo
+SANTIAGO|La Terraza|Villa Esperanza,SANTIAGO,La Terraza,Villa Esperanza,12501010105303,CENTRO,HUB-SCL-01,Villa Esperanza,SUBBARRIO,OK,villa esperanza
+SANTIAGO|La Tinaja|,SANTIAGO,La Tinaja,,12501060200800,OESTE,HUB-SCL-01,La Tinaja,BARRIO/PARAJE,OK,la tinaja
+SANTIAGO|La Trinitaria|,SANTIAGO,La Trinitaria,,12501010102600,CENTRO,HUB-SCL-01,La Trinitaria,BARRIO/PARAJE,OK,la trinitaria
+SANTIAGO|La Trinitaria|Cerro del Castillo,SANTIAGO,La Trinitaria,Cerro del Castillo,12501010102602,CENTRO,HUB-SCL-01,Cerro del Castillo,SUBBARRIO,OK,cerro del castillo
+SANTIAGO|La Trinitaria|La Trinitaria,SANTIAGO,La Trinitaria,La Trinitaria,12501010102601,CENTRO,HUB-SCL-01,La Trinitaria,SUBBARRIO,OK,la trinitaria
+SANTIAGO|La Trinitaria|Los Colegios,SANTIAGO,La Trinitaria,Los Colegios,12501010102604,CENTRO,HUB-SCL-01,Los Colegios,SUBBARRIO,OK,los colegios
+SANTIAGO|La Trinitaria|Panorama,SANTIAGO,La Trinitaria,Panorama,12501010102605,CENTRO,HUB-SCL-01,Panorama,SUBBARRIO,OK,panorama
+SANTIAGO|La Trinitaria|Santiago Apóstol,SANTIAGO,La Trinitaria,Santiago Apóstol,12501010102603,CENTRO,HUB-SCL-01,Santiago Apóstol,SUBBARRIO,OK,santiago apostol
+SANTIAGO|La Yagüita de Pastor|,SANTIAGO,La Yagüita de Pastor,,12501010101300,OESTE,HUB-SCL-01,La Yagüita de Pastor,BARRIO/PARAJE,OK,la yaguita de pastor
+SANTIAGO|La Yagüita de Pastor|Asfalto,SANTIAGO,La Yagüita de Pastor,Asfalto,12501010101305,OESTE,HUB-SCL-01,Asfalto,SUBBARRIO,OK,asfalto
+SANTIAGO|La Yagüita de Pastor|Hoyo de Justa,SANTIAGO,La Yagüita de Pastor,Hoyo de Justa,12501010101306,OESTE,HUB-SCL-01,Hoyo de Justa,SUBBARRIO,OK,hoyo de justa
+SANTIAGO|La Yagüita de Pastor|Pastor Arriba,SANTIAGO,La Yagüita de Pastor,Pastor Arriba,12501010101303,OESTE,HUB-SCL-01,Pastor Arriba,SUBBARRIO,OK,pastor arriba
+SANTIAGO|La Yagüita de Pastor|Reparto Nueva Creación,SANTIAGO,La Yagüita de Pastor,Reparto Nueva Creación,12501010101302,OESTE,HUB-SCL-01,Reparto Nueva Creación,SUBBARRIO,OK,reparto nueva creacion
+SANTIAGO|La Yagüita de Pastor|Residencial Las Charcas,SANTIAGO,La Yagüita de Pastor,Residencial Las Charcas,12501010101304,OESTE,HUB-SCL-01,Residencial Las Charcas,SUBBARRIO,OK,residencial las charcas
+SANTIAGO|La Yagüita de Pastor|Yagüita de Pastor,SANTIAGO,La Yagüita de Pastor,Yagüita de Pastor,12501010101301,OESTE,HUB-SCL-01,Yagüita de Pastor,SUBBARRIO,OK,yaguita de pastor
+SANTIAGO|La Yallita|,SANTIAGO,La Yallita,,12501020201900,NORTE,HUB-SCL-01,La Yallita,BARRIO/PARAJE,OK,la yallita
+SANTIAGO|La Zurza|,SANTIAGO,La Zurza,,12501010102700,CENTRO,HUB-SCL-01,La Zurza,BARRIO/PARAJE,OK,la zurza
+SANTIAGO|La Zurza|Cañada Burgos,SANTIAGO,La Zurza,Cañada Burgos,12501010102708,CENTRO,HUB-SCL-01,Cañada Burgos,SUBBARRIO,OK,canada burgos
+SANTIAGO|La Zurza|La Lotería,SANTIAGO,La Zurza,La Lotería,12501010102702,CENTRO,HUB-SCL-01,La Lotería,SUBBARRIO,OK,la loteria
+SANTIAGO|La Zurza|La Zurza I,SANTIAGO,La Zurza,La Zurza I,12501010102703,CENTRO,HUB-SCL-01,La Zurza I,SUBBARRIO,OK,la zurza i
+SANTIAGO|La Zurza|La Zurza II,SANTIAGO,La Zurza,La Zurza II,12501010102704,CENTRO,HUB-SCL-01,La Zurza II,SUBBARRIO,OK,la zurza ii
+SANTIAGO|La Zurza|La Zurza III,SANTIAGO,La Zurza,La Zurza III,12501010102705,CENTRO,HUB-SCL-01,La Zurza III,SUBBARRIO,OK,la zurza iii
+SANTIAGO|La Zurza|Reparto 30 de Marzo,SANTIAGO,La Zurza,Reparto 30 de Marzo,12501010102707,CENTRO,HUB-SCL-01,Reparto 30 de Marzo,SUBBARRIO,OK,reparto 30 de marzo
+SANTIAGO|La Zurza|Reparto Tavárez,SANTIAGO,La Zurza,Reparto Tavárez,12501010102701,CENTRO,HUB-SCL-01,Reparto Tavárez,SUBBARRIO,OK,reparto tavarez
+SANTIAGO|La Zurza|Tavárez Oeste,SANTIAGO,La Zurza,Tavárez Oeste,12501010102706,CENTRO,HUB-SCL-01,Tavárez Oeste,SUBBARRIO,OK,tavarez oeste
+SANTIAGO|Las Antillas|,SANTIAGO,Las Antillas,,12501010104900,CENTRO,HUB-SCL-01,Las Antillas,BARRIO/PARAJE,OK,las antillas
+SANTIAGO|Las Antillas|Cerros Don Antonio,SANTIAGO,Las Antillas,Cerros Don Antonio,12501010104902,CENTRO,HUB-SCL-01,Cerros Don Antonio,SUBBARRIO,OK,cerros don antonio
+SANTIAGO|Las Antillas|Las Antillas,SANTIAGO,Las Antillas,Las Antillas,12501010104901,CENTRO,HUB-SCL-01,Las Antillas,SUBBARRIO,OK,las antillas
+SANTIAGO|Las Antillas|Los Pérez,SANTIAGO,Las Antillas,Los Pérez,12501010104903,CENTRO,HUB-SCL-01,Los Pérez,SUBBARRIO,OK,los perez
+SANTIAGO|Las Auyamas|,SANTIAGO,Las Auyamas,,12501020202100,NORTE,HUB-SCL-01,Las Auyamas,BARRIO/PARAJE,OK,las auyamas
+SANTIAGO|Las Caobas|,SANTIAGO,Las Caobas,,12501020201200,NORTE,HUB-SCL-01,Las Caobas,BARRIO/PARAJE,OK,las caobas
+SANTIAGO|Las Cayas|,SANTIAGO,Las Cayas,,12501020202700,NORTE,HUB-SCL-01,Las Cayas,BARRIO/PARAJE,OK,las cayas
+SANTIAGO|Las Charcas|,SANTIAGO,Las Charcas,,12501010600200,SUR,HUB-SCL-01,Las Charcas,BARRIO/PARAJE,OK,las charcas
+SANTIAGO|Las Charcas Abajo|,SANTIAGO,Las Charcas Abajo,,12501010600300,SUR,HUB-SCL-01,Las Charcas Abajo,BARRIO/PARAJE,OK,las charcas abajo
+SANTIAGO|Las Colinas|,SANTIAGO,Las Colinas,,12501010102000,CENTRO,HUB-SCL-01,Las Colinas,BARRIO/PARAJE,OK,las colinas
+SANTIAGO|Las Colinas|Altos del INVI,SANTIAGO,Las Colinas,Altos del INVI,12501010102002,CENTRO,HUB-SCL-01,Altos del INVI,SUBBARRIO,OK,altos del invi
+SANTIAGO|Las Colinas|Las Colinas,SANTIAGO,Las Colinas,Las Colinas,12501010102001,CENTRO,HUB-SCL-01,Las Colinas,SUBBARRIO,OK,las colinas
+SANTIAGO|Las Colinas|Reparto Manhattan,SANTIAGO,Las Colinas,Reparto Manhattan,12501010102003,CENTRO,HUB-SCL-01,Reparto Manhattan,SUBBARRIO,OK,reparto manhattan
+SANTIAGO|Las Colinas|Tierra Alta,SANTIAGO,Las Colinas,Tierra Alta,12501010102004,CENTRO,HUB-SCL-01,Tierra Alta,SUBBARRIO,OK,tierra alta
+SANTIAGO|Las Mercedes|,SANTIAGO,Las Mercedes,,12501020100300,NORTE,HUB-SCL-01,Las Mercedes,BARRIO/PARAJE,OK,las mercedes
+SANTIAGO|Las Mercedes|Las Mercedes,SANTIAGO,Las Mercedes,Las Mercedes,12501020100301,NORTE,HUB-SCL-01,Las Mercedes,SUBBARRIO,OK,las mercedes
+SANTIAGO|Las Tres Cruces|,SANTIAGO,Las Tres Cruces,,12501060600100,OESTE,HUB-SCL-01,Las Tres Cruces,BARRIO/PARAJE,OK,las tres cruces
+SANTIAGO|Loma de Agua Honda|,SANTIAGO,Loma de Agua Honda,,12501060200300,OESTE,HUB-SCL-01,Loma de Agua Honda,BARRIO/PARAJE,OK,loma de agua honda
+SANTIAGO|Loma de Sabana|,SANTIAGO,Loma de Sabana,,12501060500500,OESTE,HUB-SCL-01,Loma de Sabana,BARRIO/PARAJE,OK,loma de sabana
+SANTIAGO|Lomas Frías|,SANTIAGO,Lomas Frías,,12501020201400,NORTE,HUB-SCL-01,Lomas Frías,BARRIO/PARAJE,OK,lomas frias
+SANTIAGO|Los Álamos|,SANTIAGO,Los Álamos,,12501010103800,CENTRO,HUB-SCL-01,Los Álamos,BARRIO/PARAJE,OK,los alamos
+SANTIAGO|Los Álamos|El Embrujo III Primera Etapa,SANTIAGO,Los Álamos,El Embrujo III Primera Etapa,12501010103802,CENTRO,HUB-SCL-01,El Embrujo III Primera Etapa,SUBBARRIO,OK,el embrujo iii primera etapa
+SANTIAGO|Los Álamos|Hato Mayor,SANTIAGO,Los Álamos,Hato Mayor,12501010103806,CENTRO,HUB-SCL-01,Hato Mayor,SUBBARRIO,OK,hato mayor
+SANTIAGO|Los Álamos|Los Álamos,SANTIAGO,Los Álamos,Los Álamos,12501010103801,CENTRO,HUB-SCL-01,Los Álamos,SUBBARRIO,OK,los alamos
+SANTIAGO|Los Álamos|Residencial Iris,SANTIAGO,Los Álamos,Residencial Iris,12501010103803,CENTRO,HUB-SCL-01,Residencial Iris,SUBBARRIO,OK,residencial iris
+SANTIAGO|Los Álamos|Urbanización Monte Verde,SANTIAGO,Los Álamos,Urbanización Monte Verde,12501010103804,CENTRO,HUB-SCL-01,Urbanización Monte Verde,SUBBARRIO,OK,urbanizacion monte verde
+SANTIAGO|Los Almácigos|,SANTIAGO,Los Almácigos,,12501050300300,ESTE,HUB-SCL-01,Los Almácigos,BARRIO/PARAJE,OK,los almacigos
+SANTIAGO|Los Arroyos de Salamanca|,SANTIAGO,Los Arroyos de Salamanca,,12501061100200,OESTE,HUB-SCL-01,Los Arroyos de Salamanca,BARRIO/PARAJE,OK,los arroyos de salamanca
+SANTIAGO|Los Bueyes|,SANTIAGO,Los Bueyes,,12501020200200,NORTE,HUB-SCL-01,Los Bueyes,BARRIO/PARAJE,OK,los bueyes
+SANTIAGO|Los Campeches|,SANTIAGO,Los Campeches,,12501010200100,OESTE,HUB-SCL-01,Los Campeches,BARRIO/PARAJE,OK,los campeches
+SANTIAGO|Los Cerritos|,SANTIAGO,Los Cerritos,,12501050200300,ESTE,HUB-SCL-01,Los Cerritos,BARRIO/PARAJE,OK,los cerritos
+SANTIAGO|Los Cerros de Gurabo|,SANTIAGO,Los Cerros de Gurabo,,12501010103300,NORTE,HUB-SCL-01,Los Cerros de Gurabo,BARRIO/PARAJE,OK,los cerros de gurabo
+SANTIAGO|Los Cerros de Gurabo|Casilda,SANTIAGO,Los Cerros de Gurabo,Casilda,12501010103302,NORTE,HUB-SCL-01,Casilda,SUBBARRIO,OK,casilda
+SANTIAGO|Los Cerros de Gurabo|Cerro Hermoso,SANTIAGO,Los Cerros de Gurabo,Cerro Hermoso,12501010103303,NORTE,HUB-SCL-01,Cerro Hermoso,SUBBARRIO,OK,cerro hermoso
+SANTIAGO|Los Cerros de Gurabo|Cerros de Gurabo I,SANTIAGO,Los Cerros de Gurabo,Cerros de Gurabo I,12501010103304,NORTE,HUB-SCL-01,Cerros de Gurabo I,SUBBARRIO,OK,cerros de gurabo i
+SANTIAGO|Los Cerros de Gurabo|Cerros de Gurabo II,SANTIAGO,Los Cerros de Gurabo,Cerros de Gurabo II,12501010103305,NORTE,HUB-SCL-01,Cerros de Gurabo II,SUBBARRIO,OK,cerros de gurabo ii
+SANTIAGO|Los Cerros de Gurabo|Cerros de Gurabo III,SANTIAGO,Los Cerros de Gurabo,Cerros de Gurabo III,12501010103306,NORTE,HUB-SCL-01,Cerros de Gurabo III,SUBBARRIO,OK,cerros de gurabo iii
+SANTIAGO|Los Cerros de Gurabo|Hoya del Caimito,SANTIAGO,Los Cerros de Gurabo,Hoya del Caimito,12501010103307,NORTE,HUB-SCL-01,Hoya del Caimito,SUBBARRIO,OK,hoya del caimito
+SANTIAGO|Los Cerros de Gurabo|Los Cerritos,SANTIAGO,Los Cerros de Gurabo,Los Cerritos,12501010103309,NORTE,HUB-SCL-01,Los Cerritos,SUBBARRIO,OK,los cerritos
+SANTIAGO|Los Cerros de Gurabo|Los Cerros de Gurabo,SANTIAGO,Los Cerros de Gurabo,Los Cerros de Gurabo,12501010103301,NORTE,HUB-SCL-01,Los Cerros de Gurabo,SUBBARRIO,OK,los cerros de gurabo
+SANTIAGO|Los Cerros de Gurabo|Residencial Mainardi Reina,SANTIAGO,Los Cerros de Gurabo,Residencial Mainardi Reina,12501010103311,NORTE,HUB-SCL-01,Residencial Mainardi Reina,SUBBARRIO,OK,residencial mainardi reina
+SANTIAGO|Los Cerros de Gurabo|Villa Progreso,SANTIAGO,Los Cerros de Gurabo,Villa Progreso,12501010103308,NORTE,HUB-SCL-01,Villa Progreso,SUBBARRIO,OK,villa progreso
+SANTIAGO|Los Cerros de Gurabo|Villa Progreso II,SANTIAGO,Los Cerros de Gurabo,Villa Progreso II,12501010103310,NORTE,HUB-SCL-01,Villa Progreso II,SUBBARRIO,OK,villa progreso ii
+SANTIAGO|Los Cirises|,SANTIAGO,Los Cirises,,12501010700700,NORTE,HUB-SCL-01,Los Cirises,BARRIO/PARAJE,OK,los cirises
+SANTIAGO|Los Ciruelitos|,SANTIAGO,Los Ciruelitos,,12501010101900,CENTRO,HUB-SCL-01,Los Ciruelitos,BARRIO/PARAJE,OK,los ciruelitos
+SANTIAGO|Los Ciruelitos|Coronel Francisco Alberto Caamaño Deñó,SANTIAGO,Los Ciruelitos,Coronel Francisco Alberto Caamaño Deñó,12501010101902,CENTRO,HUB-SCL-01,Coronel Francisco Alberto Caamaño Deñó,SUBBARRIO,OK,coronel francisco alberto caamano deno
+SANTIAGO|Los Ciruelitos|Los Ciruelitos,SANTIAGO,Los Ciruelitos,Los Ciruelitos,12501010101901,CENTRO,HUB-SCL-01,Los Ciruelitos,SUBBARRIO,OK,los ciruelitos
+SANTIAGO|Los Cocos o San Francisco Abajo|,SANTIAGO,Los Cocos o San Francisco Abajo,,12501060100200,OESTE,HUB-SCL-01,Los Cocos o San Francisco Abajo,BARRIO/PARAJE,OK,los cocos o san francisco abajo
+SANTIAGO|Los Cocos o San Francisco Abajo|Los Cocos o San Francisco Abajo,SANTIAGO,Los Cocos o San Francisco Abajo,Los Cocos o San Francisco Abajo,12501060100201,OESTE,HUB-SCL-01,Los Cocos o San Francisco Abajo,SUBBARRIO,OK,los cocos o san francisco abajo
+SANTIAGO|Los Guineos|,SANTIAGO,Los Guineos,,12501060900100,OESTE,HUB-SCL-01,Los Guineos,BARRIO/PARAJE,OK,los guineos
+SANTIAGO|Los Higos|,SANTIAGO,Los Higos,,12501010800800,NORTE,HUB-SCL-01,Los Higos,BARRIO/PARAJE,OK,los higos
+SANTIAGO|Los Jardines Metropolitanos|,SANTIAGO,Los Jardines Metropolitanos,,12501010102500,NORTE,HUB-SCL-01,Los Jardines Metropolitanos,BARRIO/PARAJE,OK,los jardines metropolitanos
+SANTIAGO|Los Jardines Metropolitanos|Ensanche Julia,SANTIAGO,Los Jardines Metropolitanos,Ensanche Julia,12501010102503,NORTE,HUB-SCL-01,Ensanche Julia,SUBBARRIO,OK,ensanche julia
+SANTIAGO|Los Jardines Metropolitanos|Los Jardines Metropolitanos,SANTIAGO,Los Jardines Metropolitanos,Los Jardines Metropolitanos,12501010102501,NORTE,HUB-SCL-01,Los Jardines Metropolitanos,SUBBARRIO,OK,los jardines metropolitanos
+SANTIAGO|Los Jardines Metropolitanos|Reparto Oquet,SANTIAGO,Los Jardines Metropolitanos,Reparto Oquet,12501010102502,NORTE,HUB-SCL-01,Reparto Oquet,SUBBARRIO,OK,reparto oquet
+SANTIAGO|Los Jazmines|,SANTIAGO,Los Jazmines,,12501010101400,CENTRO,HUB-SCL-01,Los Jazmines,BARRIO/PARAJE,OK,los jazmines
+SANTIAGO|Los Jazmines|Colinas del Sur,SANTIAGO,Los Jazmines,Colinas del Sur,12501010101402,CENTRO,HUB-SCL-01,Colinas del Sur,SUBBARRIO,OK,colinas del sur
+SANTIAGO|Los Jazmines|Cristo Rey,SANTIAGO,Los Jazmines,Cristo Rey,12501010101403,CENTRO,HUB-SCL-01,Cristo Rey,SUBBARRIO,OK,cristo rey
+SANTIAGO|Los Jazmines|La Unión,SANTIAGO,Los Jazmines,La Unión,12501010101406,CENTRO,HUB-SCL-01,La Unión,SUBBARRIO,OK,la union
+SANTIAGO|Los Jazmines|Los Jazmines,SANTIAGO,Los Jazmines,Los Jazmines,12501010101401,CENTRO,HUB-SCL-01,Los Jazmines,SUBBARRIO,OK,los jazmines
+SANTIAGO|Los Jazmines|Los Prados,SANTIAGO,Los Jazmines,Los Prados,12501010101404,CENTRO,HUB-SCL-01,Los Prados,SUBBARRIO,OK,los prados
+SANTIAGO|Los Jazmines|Vietnam,SANTIAGO,Los Jazmines,Vietnam,12501010101405,CENTRO,HUB-SCL-01,Vietnam,SUBBARRIO,OK,vietnam
+SANTIAGO|Los Jiménez|,SANTIAGO,Los Jiménez,,12501070100700,OESTE,HUB-SCL-01,Los Jiménez,BARRIO/PARAJE,OK,los jimenez
+SANTIAGO|Los Jiménez|Los Jiménez,SANTIAGO,Los Jiménez,Los Jiménez,12501070100701,OESTE,HUB-SCL-01,Los Jiménez,SUBBARRIO,OK,los jimenez
+SANTIAGO|Los Jiménez|Los Jiménez Arriba,SANTIAGO,Los Jiménez,Los Jiménez Arriba,12501070100702,OESTE,HUB-SCL-01,Los Jiménez Arriba,SUBBARRIO,OK,los jimenez arriba
+SANTIAGO|Los Lirios|,SANTIAGO,Los Lirios,,12501020200500,NORTE,HUB-SCL-01,Los Lirios,BARRIO/PARAJE,OK,los lirios
+SANTIAGO|Los Manantiales|,SANTIAGO,Los Manantiales,,12501060500300,OESTE,HUB-SCL-01,Los Manantiales,BARRIO/PARAJE,OK,los manantiales
+SANTIAGO|Los Mates|,SANTIAGO,Los Mates,,12501020202000,NORTE,HUB-SCL-01,Los Mates,BARRIO/PARAJE,OK,los mates
+SANTIAGO|Los Morán|,SANTIAGO,Los Morán,,12501010105000,CENTRO,HUB-SCL-01,Los Morán,BARRIO/PARAJE,OK,los moran
+SANTIAGO|Los Morán|Los Morán,SANTIAGO,Los Morán,Los Morán,12501010105001,CENTRO,HUB-SCL-01,Los Morán,SUBBARRIO,OK,los moran
+SANTIAGO|Los Naranjos|,SANTIAGO,Los Naranjos,,12501010500300,OESTE,HUB-SCL-01,Los Naranjos,BARRIO/PARAJE,OK,los naranjos
+SANTIAGO|Los Ramones|,SANTIAGO,Los Ramones,,12501020202200,NORTE,HUB-SCL-01,Los Ramones,BARRIO/PARAJE,OK,los ramones
+SANTIAGO|Los Rieles|,SANTIAGO,Los Rieles,,12501010104400,CENTRO,HUB-SCL-01,Los Rieles,BARRIO/PARAJE,OK,los rieles
+SANTIAGO|Los Rieles|Gurabo o Flor de Gurabo,SANTIAGO,Los Rieles,Gurabo o Flor de Gurabo,12501010104402,CENTRO,HUB-SCL-01,Gurabo o Flor de Gurabo,SUBBARRIO,OK,gurabo o flor de gurabo
+SANTIAGO|Los Rieles|Los Llanos de Gurabo,SANTIAGO,Los Rieles,Los Llanos de Gurabo,12501010104403,CENTRO,HUB-SCL-01,Los Llanos de Gurabo,SUBBARRIO,OK,los llanos de gurabo
+SANTIAGO|Los Rieles|Los Rieles,SANTIAGO,Los Rieles,Los Rieles,12501010104401,CENTRO,HUB-SCL-01,Los Rieles,SUBBARRIO,OK,los rieles
+SANTIAGO|Los Rieles|Mi Sueño,SANTIAGO,Los Rieles,Mi Sueño,12501010104405,CENTRO,HUB-SCL-01,Mi Sueño,SUBBARRIO,OK,mi sueno
+SANTIAGO|Los Rieles|Quinto Centenario,SANTIAGO,Los Rieles,Quinto Centenario,12501010104404,CENTRO,HUB-SCL-01,Quinto Centenario,SUBBARRIO,OK,quinto centenario
+SANTIAGO|Los Rincones|,SANTIAGO,Los Rincones,,12501020203000,NORTE,HUB-SCL-01,Los Rincones,BARRIO/PARAJE,OK,los rincones
+SANTIAGO|Los Salados|,SANTIAGO,Los Salados,,12501010100300,OESTE,HUB-SCL-01,Los Salados,BARRIO/PARAJE,OK,los salados
+SANTIAGO|Los Salados|Ensanche La Rotonda,SANTIAGO,Los Salados,Ensanche La Rotonda,12501010100304,OESTE,HUB-SCL-01,Ensanche La Rotonda,SUBBARRIO,OK,ensanche la rotonda
+SANTIAGO|Los Salados|Los Salados,SANTIAGO,Los Salados,Los Salados,12501010100301,OESTE,HUB-SCL-01,Los Salados,SUBBARRIO,OK,los salados
+SANTIAGO|Los Salados|Los Salados Viejos,SANTIAGO,Los Salados,Los Salados Viejos,12501010100303,OESTE,HUB-SCL-01,Los Salados Viejos,SUBBARRIO,OK,los salados viejos
+SANTIAGO|Los Salados|Manolo Tavárez Justo,SANTIAGO,Los Salados,Manolo Tavárez Justo,12501010100302,OESTE,HUB-SCL-01,Manolo Tavárez Justo,SUBBARRIO,OK,manolo tavarez justo
+SANTIAGO|Los Santos|,SANTIAGO,Los Santos,,12501010105500,CENTRO,HUB-SCL-01,Los Santos,BARRIO/PARAJE,OK,los santos
+SANTIAGO|Los Santos|Hoyo de Bartola,SANTIAGO,Los Santos,Hoyo de Bartola,12501010105502,CENTRO,HUB-SCL-01,Hoyo de Bartola,SUBBARRIO,OK,hoyo de bartola
+SANTIAGO|Los Santos|Los Santos,SANTIAGO,Los Santos,Los Santos,12501010105501,CENTRO,HUB-SCL-01,Los Santos,SUBBARRIO,OK,los santos
+SANTIAGO|Los Tocones|,SANTIAGO,Los Tocones,,12501060400200,OESTE,HUB-SCL-01,Los Tocones,BARRIO/PARAJE,OK,los tocones
+SANTIAGO|Mateo Pelón|,SANTIAGO,Mateo Pelón,,12501070101400,OESTE,HUB-SCL-01,Mateo Pelón,BARRIO/PARAJE,OK,mateo pelon
+SANTIAGO|Mateo Pelón|Mateo Pelón,SANTIAGO,Mateo Pelón,Mateo Pelón,12501070101401,OESTE,HUB-SCL-01,Mateo Pelón,SUBBARRIO,OK,mateo pelon
+SANTIAGO|Mejía|,SANTIAGO,Mejía,,12501080200500,OESTE,HUB-SCL-01,Mejía,BARRIO/PARAJE,OK,mejia
+SANTIAGO|Mejoramiento Social|,SANTIAGO,Mejoramiento Social,,12501010102400,CENTRO,HUB-SCL-01,Mejoramiento Social,BARRIO/PARAJE,OK,mejoramiento social
+SANTIAGO|Mejoramiento Social|El Ejido,SANTIAGO,Mejoramiento Social,El Ejido,12501010102402,CENTRO,HUB-SCL-01,El Ejido,SUBBARRIO,OK,el ejido
+SANTIAGO|Mejoramiento Social|Hermanas Mirabal o Las Yagüitas del Ejido,SANTIAGO,Mejoramiento Social,Hermanas Mirabal o Las Yagüitas del Ejido,12501010102405,CENTRO,HUB-SCL-01,Hermanas Mirabal o Las Yagüitas del Ejido,SUBBARRIO,OK,hermanas mirabal o las yaguitas del ejido
+SANTIAGO|Mejoramiento Social|Mejoramiento Social,SANTIAGO,Mejoramiento Social,Mejoramiento Social,12501010102401,CENTRO,HUB-SCL-01,Mejoramiento Social,SUBBARRIO,OK,mejoramiento social
+SANTIAGO|Mejoramiento Social|Reparto Perelló,SANTIAGO,Mejoramiento Social,Reparto Perelló,12501010102404,CENTRO,HUB-SCL-01,Reparto Perelló,SUBBARRIO,OK,reparto perello
+SANTIAGO|Mejoramiento Social|Savica,SANTIAGO,Mejoramiento Social,Savica,12501010102403,CENTRO,HUB-SCL-01,Savica,SUBBARRIO,OK,savica
+SANTIAGO|Mejoramiento Social|Simón Díaz,SANTIAGO,Mejoramiento Social,Simón Díaz,12501010102406,CENTRO,HUB-SCL-01,Simón Díaz,SUBBARRIO,OK,simon diaz
+SANTIAGO|Monseñor Eliseo Pérez|,SANTIAGO,Monseñor Eliseo Pérez,,12501070100800,OESTE,HUB-SCL-01,Monseñor Eliseo Pérez,BARRIO/PARAJE,OK,monsenor eliseo perez
+SANTIAGO|Monseñor Eliseo Pérez|Monseñor Eliseo Pérez,SANTIAGO,Monseñor Eliseo Pérez,Monseñor Eliseo Pérez,12501070100801,OESTE,HUB-SCL-01,Monseñor Eliseo Pérez,SUBBARRIO,OK,monsenor eliseo perez
+SANTIAGO|Monte Adentro|,SANTIAGO,Monte Adentro,,12501060600300,OESTE,HUB-SCL-01,Monte Adentro,BARRIO/PARAJE,OK,monte adentro
+SANTIAGO|Monte Adentro Abajo o Las Aromas|,SANTIAGO,Monte Adentro Abajo o Las Aromas,,12501010700200,NORTE,HUB-SCL-01,Monte Adentro Abajo o Las Aromas,BARRIO/PARAJE,OK,monte adentro abajo o las aromas
+SANTIAGO|Monte Rico|,SANTIAGO,Monte Rico,,12501080100200,OESTE,HUB-SCL-01,Monte Rico,BARRIO/PARAJE,OK,monte rico
+SANTIAGO|Monte Rico|Apartamentos de Monterico,SANTIAGO,Monte Rico,Apartamentos de Monterico,12501080100209,OESTE,HUB-SCL-01,Apartamentos de Monterico,SUBBARRIO,OK,apartamentos de monterico
+SANTIAGO|Monte Rico|Cerro de Don Juan,SANTIAGO,Monte Rico,Cerro de Don Juan,12501080100210,OESTE,HUB-SCL-01,Cerro de Don Juan,SUBBARRIO,OK,cerro de don juan
+SANTIAGO|Monte Rico|El Tabaco,SANTIAGO,Monte Rico,El Tabaco,12501080100213,OESTE,HUB-SCL-01,El Tabaco,SUBBARRIO,OK,el tabaco
+SANTIAGO|Monte Rico|Ensanche Mella I,SANTIAGO,Monte Rico,Ensanche Mella I,12501080100204,OESTE,HUB-SCL-01,Ensanche Mella I,SUBBARRIO,OK,ensanche mella i
+SANTIAGO|Monte Rico|Ensanche Mella I Central,SANTIAGO,Monte Rico,Ensanche Mella I Central,12501080100212,OESTE,HUB-SCL-01,Ensanche Mella I Central,SUBBARRIO,OK,ensanche mella i central
+SANTIAGO|Monte Rico|Ensanche Mella II,SANTIAGO,Monte Rico,Ensanche Mella II,12501080100205,OESTE,HUB-SCL-01,Ensanche Mella II,SUBBARRIO,OK,ensanche mella ii
+SANTIAGO|Monte Rico|Ingenio,SANTIAGO,Monte Rico,Ingenio,12501080100202,OESTE,HUB-SCL-01,Ingenio,SUBBARRIO,OK,ingenio
+SANTIAGO|Monte Rico|La Torre del Mella I,SANTIAGO,Monte Rico,La Torre del Mella I,12501080100211,OESTE,HUB-SCL-01,La Torre del Mella I,SUBBARRIO,OK,la torre del mella i
+SANTIAGO|Monte Rico|La Unión I,SANTIAGO,Monte Rico,La Unión I,12501080100203,OESTE,HUB-SCL-01,La Unión I,SUBBARRIO,OK,la union i
+SANTIAGO|Monte Rico|La Unión II,SANTIAGO,Monte Rico,La Unión II,12501080100206,OESTE,HUB-SCL-01,La Unión II,SUBBARRIO,OK,la union ii
+SANTIAGO|Monte Rico|Monte Rico,SANTIAGO,Monte Rico,Monte Rico,12501080100201,OESTE,HUB-SCL-01,Monte Rico,SUBBARRIO,OK,monte rico
+SANTIAGO|Monte Rico|Urbanización Monte Rico I,SANTIAGO,Monte Rico,Urbanización Monte Rico I,12501080100207,OESTE,HUB-SCL-01,Urbanización Monte Rico I,SUBBARRIO,OK,urbanizacion monte rico i
+SANTIAGO|Monte Rico|Urbanización Monte Rico II,SANTIAGO,Monte Rico,Urbanización Monte Rico II,12501080100208,OESTE,HUB-SCL-01,Urbanización Monte Rico II,SUBBARRIO,OK,urbanizacion monte rico ii
+SANTIAGO|Nibaje|,SANTIAGO,Nibaje,,12501010101500,ESTE,HUB-SCL-01,Nibaje,BARRIO/PARAJE,OK,nibaje
+SANTIAGO|Nibaje|Nibaje,SANTIAGO,Nibaje,Nibaje,12501010101501,ESTE,HUB-SCL-01,Nibaje,SUBBARRIO,OK,nibaje
+SANTIAGO|Nuevo|,SANTIAGO,Nuevo,,12501050100200,ESTE,HUB-SCL-01,Nuevo,BARRIO/PARAJE,OK,nuevo
+SANTIAGO|Nuevo|Nuevo,SANTIAGO,Nuevo,Nuevo,12501050100201,ESTE,HUB-SCL-01,Nuevo,SUBBARRIO,OK,nuevo
+SANTIAGO|Palma Limpia|,SANTIAGO,Palma Limpia,,12501010800400,NORTE,HUB-SCL-01,Palma Limpia,BARRIO/PARAJE,OK,palma limpia
+SANTIAGO|Palmar Arriba|,SANTIAGO,Palmar Arriba,,12501060900200,OESTE,HUB-SCL-01,Palmar Arriba,BARRIO/PARAJE,OK,palmar arriba
+SANTIAGO|Palmarito|,SANTIAGO,Palmarito,,12501060100300,OESTE,HUB-SCL-01,Palmarito,BARRIO/PARAJE,OK,palmarito
+SANTIAGO|Palmarito|Palmarito,SANTIAGO,Palmarito,Palmarito,12501060100301,OESTE,HUB-SCL-01,Palmarito,SUBBARRIO,OK,palmarito
+SANTIAGO|Palo Alto|,SANTIAGO,Palo Alto,,12501060800100,OESTE,HUB-SCL-01,Palo Alto,BARRIO/PARAJE,OK,palo alto
+SANTIAGO|Palo Quemado|,SANTIAGO,Palo Quemado,,12501010801300,NORTE,HUB-SCL-01,Palo Quemado,BARRIO/PARAJE,OK,palo quemado
+SANTIAGO|Parada 7|,SANTIAGO,Parada 7,,12501080200100,OESTE,HUB-SCL-01,Parada 7,BARRIO/PARAJE,OK,parada 7
+SANTIAGO|Parque Metropolitano de Santiago|,SANTIAGO,Parque Metropolitano de Santiago,,12501010100100,CENTRO,HUB-SCL-01,Parque Metropolitano de Santiago,BARRIO/PARAJE,OK,parque metropolitano de santiago
+SANTIAGO|Parque Metropolitano de Santiago|Parque Metropolitano de Santiago,SANTIAGO,Parque Metropolitano de Santiago,Parque Metropolitano de Santiago,12501010100101,CENTRO,HUB-SCL-01,Parque Metropolitano de Santiago,SUBBARRIO,OK,parque metropolitano de santiago
+SANTIAGO|Pekín|,SANTIAGO,Pekín,,12501010102900,SUR,HUB-SCL-01,Pekín,BARRIO/PARAJE,OK,pekin
+SANTIAGO|Pekín|Camboya,SANTIAGO,Pekín,Camboya,12501010102902,SUR,HUB-SCL-01,Camboya,SUBBARRIO,OK,camboya
+SANTIAGO|Pekín|CONANI,SANTIAGO,Pekín,CONANI,12501010102903,SUR,HUB-SCL-01,CONANI,SUBBARRIO,OK,conani
+SANTIAGO|Pekín|Corea,SANTIAGO,Pekín,Corea,12501010102904,SUR,HUB-SCL-01,Corea,SUBBARRIO,OK,corea
+SANTIAGO|Pekín|Las Praderas,SANTIAGO,Pekín,Las Praderas,12501010102907,SUR,HUB-SCL-01,Las Praderas,SUBBARRIO,OK,las praderas
+SANTIAGO|Pekín|Los Quemados,SANTIAGO,Pekín,Los Quemados,12501010102910,SUR,HUB-SCL-01,Los Quemados,SUBBARRIO,OK,los quemados
+SANTIAGO|Pekín|Pekín,SANTIAGO,Pekín,Pekín,12501010102901,SUR,HUB-SCL-01,Pekín,SUBBARRIO,OK,pekin
+SANTIAGO|Pekín|Pekín Abajo,SANTIAGO,Pekín,Pekín Abajo,12501010102911,SUR,HUB-SCL-01,Pekín Abajo,SUBBARRIO,OK,pekin abajo
+SANTIAGO|Pekín|Residencial Los Cerros de Doña Julia,SANTIAGO,Pekín,Residencial Los Cerros de Doña Julia,12501010102908,SUR,HUB-SCL-01,Residencial Los Cerros de Doña Julia,SUBBARRIO,OK,residencial los cerros de dona julia
+SANTIAGO|Pekín|Urbanización Fernando Valerio,SANTIAGO,Pekín,Urbanización Fernando Valerio,12501010102906,SUR,HUB-SCL-01,Urbanización Fernando Valerio,SUBBARRIO,OK,urbanizacion fernando valerio
+SANTIAGO|Pekín|Urbanización Villa Elena,SANTIAGO,Pekín,Urbanización Villa Elena,12501010102905,SUR,HUB-SCL-01,Urbanización Villa Elena,SUBBARRIO,OK,urbanizacion villa elena
+SANTIAGO|Pekín|Villa Ángel,SANTIAGO,Pekín,Villa Ángel,12501010102909,SUR,HUB-SCL-01,Villa Ángel,SUBBARRIO,OK,villa angel
+SANTIAGO|Peralta|,SANTIAGO,Peralta,,12501010101200,CENTRO,HUB-SCL-01,Peralta,BARRIO/PARAJE,OK,peralta
+SANTIAGO|Peralta|La Mina,SANTIAGO,Peralta,La Mina,12501010101206,CENTRO,HUB-SCL-01,La Mina,SUBBARRIO,OK,la mina
+SANTIAGO|Peralta|Peralta,SANTIAGO,Peralta,Peralta,12501010101201,CENTRO,HUB-SCL-01,Peralta,SUBBARRIO,OK,peralta
+SANTIAGO|Peralta|Residencial Los Castillos,SANTIAGO,Peralta,Residencial Los Castillos,12501010101204,CENTRO,HUB-SCL-01,Residencial Los Castillos,SUBBARRIO,OK,residencial los castillos
+SANTIAGO|Peralta|Residencial Paseo del Prado,SANTIAGO,Peralta,Residencial Paseo del Prado,12501010101202,CENTRO,HUB-SCL-01,Residencial Paseo del Prado,SUBBARRIO,OK,residencial paseo del prado
+SANTIAGO|Peralta|Residencial Paseo Verde,SANTIAGO,Peralta,Residencial Paseo Verde,12501010101203,CENTRO,HUB-SCL-01,Residencial Paseo Verde,SUBBARRIO,OK,residencial paseo verde
+SANTIAGO|Peralta|Residencial Paseo Yoryi Morel,SANTIAGO,Peralta,Residencial Paseo Yoryi Morel,12501010101205,CENTRO,HUB-SCL-01,Residencial Paseo Yoryi Morel,SUBBARRIO,OK,residencial paseo yoryi morel
+SANTIAGO|Piche|,SANTIAGO,Piche,,12501060500100,OESTE,HUB-SCL-01,Piche,BARRIO/PARAJE,OK,piche
+SANTIAGO|Piedra Grande o Gorda|,SANTIAGO,Piedra Grande o Gorda,,12501050200900,ESTE,HUB-SCL-01,Piedra Grande o Gorda,BARRIO/PARAJE,OK,piedra grande o gorda
+SANTIAGO|Piedras Azules Abajo|,SANTIAGO,Piedras Azules Abajo,,12501020200300,NORTE,HUB-SCL-01,Piedras Azules Abajo,BARRIO/PARAJE,OK,piedras azules abajo
+SANTIAGO|Piedras Azules Arriba|,SANTIAGO,Piedras Azules Arriba,,12501020201000,NORTE,HUB-SCL-01,Piedras Azules Arriba,BARRIO/PARAJE,OK,piedras azules arriba
+SANTIAGO|Platanal Abajo|,SANTIAGO,Platanal Abajo,,12501050200600,ESTE,HUB-SCL-01,Platanal Abajo,BARRIO/PARAJE,OK,platanal abajo
+SANTIAGO|Platanal Adentro|,SANTIAGO,Platanal Adentro,,12501050200400,ESTE,HUB-SCL-01,Platanal Adentro,BARRIO/PARAJE,OK,platanal adentro
+SANTIAGO|Platanal Afuera o Arriba|,SANTIAGO,Platanal Afuera o Arriba,,12501050200500,ESTE,HUB-SCL-01,Platanal Afuera o Arriba,BARRIO/PARAJE,OK,platanal afuera o arriba
+SANTIAGO|Platanal La Joya|,SANTIAGO,Platanal La Joya,,12501050200700,ESTE,HUB-SCL-01,Platanal La Joya,BARRIO/PARAJE,OK,platanal la joya
+SANTIAGO|Pontezuela Abajo|,SANTIAGO,Pontezuela Abajo,,12501010700100,ESTE,HUB-SCL-01,Pontezuela Abajo,BARRIO/PARAJE,OK,pontezuela abajo
+SANTIAGO|Pontezuela al Medio|,SANTIAGO,Pontezuela al Medio,,12501010100200,ESTE,HUB-SCL-01,Pontezuela al Medio,BARRIO/PARAJE,OK,pontezuela al medio
+SANTIAGO|Pontezuela al Medio|Altos de Chavón,SANTIAGO,Pontezuela al Medio,Altos de Chavón,12501010100207,ESTE,HUB-SCL-01,Altos de Chavón,SUBBARRIO,OK,altos de chavon
+SANTIAGO|Pontezuela al Medio|Brisas del Este,SANTIAGO,Pontezuela al Medio,Brisas del Este,12501010100202,ESTE,HUB-SCL-01,Brisas del Este,SUBBARRIO,OK,brisas del este
+SANTIAGO|Pontezuela al Medio|Llanos de Gurabo II,SANTIAGO,Pontezuela al Medio,Llanos de Gurabo II,12501010100206,ESTE,HUB-SCL-01,Llanos de Gurabo II,SUBBARRIO,OK,llanos de gurabo ii
+SANTIAGO|Pontezuela al Medio|Pontezuela al Medio,SANTIAGO,Pontezuela al Medio,Pontezuela al Medio,12501010100201,ESTE,HUB-SCL-01,Pontezuela al Medio,SUBBARRIO,OK,pontezuela al medio
+SANTIAGO|Pontezuela al Medio|Residencial Pontezuela,SANTIAGO,Pontezuela al Medio,Residencial Pontezuela,12501010100204,ESTE,HUB-SCL-01,Residencial Pontezuela,SUBBARRIO,OK,residencial pontezuela
+SANTIAGO|Pontezuela al Medio|Urbanización Amanecer,SANTIAGO,Pontezuela al Medio,Urbanización Amanecer,12501010100203,ESTE,HUB-SCL-01,Urbanización Amanecer,SUBBARRIO,OK,urbanizacion amanecer
+SANTIAGO|Pontezuela al Medio|Urbanización Jardines Dorado,SANTIAGO,Pontezuela al Medio,Urbanización Jardines Dorado,12501010100205,ESTE,HUB-SCL-01,Urbanización Jardines Dorado,SUBBARRIO,OK,urbanizacion jardines dorado
+SANTIAGO|Pontezuela Arriba|,SANTIAGO,Pontezuela Arriba,,12501010900100,ESTE,HUB-SCL-01,Pontezuela Arriba,BARRIO/PARAJE,OK,pontezuela arriba
+SANTIAGO|Praderas del Yaque|,SANTIAGO,Praderas del Yaque,,12501070100900,OESTE,HUB-SCL-01,Praderas del Yaque,BARRIO/PARAJE,OK,praderas del yaque
+SANTIAGO|Praderas del Yaque|Los Letreros,SANTIAGO,Praderas del Yaque,Los Letreros,12501070100902,OESTE,HUB-SCL-01,Los Letreros,SUBBARRIO,OK,los letreros
+SANTIAGO|Praderas del Yaque|Praderas del Yaque,SANTIAGO,Praderas del Yaque,Praderas del Yaque,12501070100901,OESTE,HUB-SCL-01,Praderas del Yaque,SUBBARRIO,OK,praderas del yaque
+SANTIAGO|Praderas del Yaque|Reparto Las Colinas,SANTIAGO,Praderas del Yaque,Reparto Las Colinas,12501070100903,OESTE,HUB-SCL-01,Reparto Las Colinas,SUBBARRIO,OK,reparto las colinas
+SANTIAGO|Pueblo Nuevo|,SANTIAGO,Pueblo Nuevo,,12501010101700,SUR,HUB-SCL-01,Pueblo Nuevo,BARRIO/PARAJE,OK,pueblo nuevo
+SANTIAGO|Pueblo Nuevo|El Congo (Los Multi),SANTIAGO,Pueblo Nuevo,El Congo (Los Multi),12501010101702,SUR,HUB-SCL-01,El Congo (Los Multi),SUBBARRIO,OK,el congo los multi
+SANTIAGO|Pueblo Nuevo|Pueblo Nuevo,SANTIAGO,Pueblo Nuevo,Pueblo Nuevo,12501010101701,SUR,HUB-SCL-01,Pueblo Nuevo,SUBBARRIO,OK,pueblo nuevo
+SANTIAGO|Puerto Rico|,SANTIAGO,Puerto Rico,,12501010800700,NORTE,HUB-SCL-01,Puerto Rico,BARRIO/PARAJE,OK,puerto rico
+SANTIAGO|Pulido|,SANTIAGO,Pulido,,12501010800300,NORTE,HUB-SCL-01,Pulido,BARRIO/PARAJE,OK,pulido
+SANTIAGO|Quebrada Honda|,SANTIAGO,Quebrada Honda,,12501010300100,SUR,HUB-SCL-01,Quebrada Honda,BARRIO/PARAJE,OK,quebrada honda
+SANTIAGO|Quinigua|,SANTIAGO,Quinigua,,12501060100400,OESTE,HUB-SCL-01,Quinigua,BARRIO/PARAJE,OK,quinigua
+SANTIAGO|Quinigua|Quinigua,SANTIAGO,Quinigua,Quinigua,12501060100401,OESTE,HUB-SCL-01,Quinigua,SUBBARRIO,OK,quinigua
+SANTIAGO|Rancho Viejo|,SANTIAGO,Rancho Viejo,,12501010801500,NORTE,HUB-SCL-01,Rancho Viejo,BARRIO/PARAJE,OK,rancho viejo
+SANTIAGO|Reparto Consuelo|,SANTIAGO,Reparto Consuelo,,12501010103400,CENTRO,HUB-SCL-01,Reparto Consuelo,BARRIO/PARAJE,OK,reparto consuelo
+SANTIAGO|Reparto Consuelo|La Gallera,SANTIAGO,Reparto Consuelo,La Gallera,12501010103404,CENTRO,HUB-SCL-01,La Gallera,SUBBARRIO,OK,la gallera
+SANTIAGO|Reparto Consuelo|Reparto Consuelo,SANTIAGO,Reparto Consuelo,Reparto Consuelo,12501010103401,CENTRO,HUB-SCL-01,Reparto Consuelo,SUBBARRIO,OK,reparto consuelo
+SANTIAGO|Reparto Consuelo|Residencial Consuelo V,SANTIAGO,Reparto Consuelo,Residencial Consuelo V,12501010103405,CENTRO,HUB-SCL-01,Residencial Consuelo V,SUBBARRIO,OK,residencial consuelo v
+SANTIAGO|Reparto Consuelo|Urbanización El Edén,SANTIAGO,Reparto Consuelo,Urbanización El Edén,12501010103403,CENTRO,HUB-SCL-01,Urbanización El Edén,SUBBARRIO,OK,urbanizacion el eden
+SANTIAGO|Reparto Consuelo|Urbanización Paraíso,SANTIAGO,Reparto Consuelo,Urbanización Paraíso,12501010103402,CENTRO,HUB-SCL-01,Urbanización Paraíso,SUBBARRIO,OK,urbanizacion paraiso
+SANTIAGO|Reparto del Este|,SANTIAGO,Reparto del Este,,12501010103200,CENTRO,HUB-SCL-01,Reparto del Este,BARRIO/PARAJE,OK,reparto del este
+SANTIAGO|Reparto del Este|La Junta,SANTIAGO,Reparto del Este,La Junta,12501010103205,CENTRO,HUB-SCL-01,La Junta,SUBBARRIO,OK,la junta
+SANTIAGO|Reparto del Este|Los Cajuiles,SANTIAGO,Reparto del Este,Los Cajuiles,12501010103203,CENTRO,HUB-SCL-01,Los Cajuiles,SUBBARRIO,OK,los cajuiles
+SANTIAGO|Reparto del Este|Reparto del Este,SANTIAGO,Reparto del Este,Reparto del Este,12501010103201,CENTRO,HUB-SCL-01,Reparto del Este,SUBBARRIO,OK,reparto del este
+SANTIAGO|Reparto del Este|Reparto Haché,SANTIAGO,Reparto del Este,Reparto Haché,12501010103204,CENTRO,HUB-SCL-01,Reparto Haché,SUBBARRIO,OK,reparto hache
+SANTIAGO|Reparto del Este|Reparto Kokette,SANTIAGO,Reparto del Este,Reparto Kokette,12501010103202,CENTRO,HUB-SCL-01,Reparto Kokette,SUBBARRIO,OK,reparto kokette
+SANTIAGO|Reparto del Este|Reparto Los Robles,SANTIAGO,Reparto del Este,Reparto Los Robles,12501010103207,CENTRO,HUB-SCL-01,Reparto Los Robles,SUBBARRIO,OK,reparto los robles
+SANTIAGO|Reparto del Este|Villa Progreso,SANTIAGO,Reparto del Este,Villa Progreso,12501010103206,CENTRO,HUB-SCL-01,Villa Progreso,SUBBARRIO,OK,villa progreso
+SANTIAGO|Reparto Universitario|,SANTIAGO,Reparto Universitario,,12501010103000,CENTRO,HUB-SCL-01,Reparto Universitario,BARRIO/PARAJE,OK,reparto universitario
+SANTIAGO|Reparto Universitario|Quintas de Rincón Largo,SANTIAGO,Reparto Universitario,Quintas de Rincón Largo,12501010103003,CENTRO,HUB-SCL-01,Quintas de Rincón Largo,SUBBARRIO,OK,quintas de rincon largo
+SANTIAGO|Reparto Universitario|Reparto Imperial,SANTIAGO,Reparto Universitario,Reparto Imperial,12501010103002,CENTRO,HUB-SCL-01,Reparto Imperial,SUBBARRIO,OK,reparto imperial
+SANTIAGO|Reparto Universitario|Reparto Universitario,SANTIAGO,Reparto Universitario,Reparto Universitario,12501010103001,CENTRO,HUB-SCL-01,Reparto Universitario,SUBBARRIO,OK,reparto universitario
+SANTIAGO|Reparto Universitario|Residencial El Embrujo II,SANTIAGO,Reparto Universitario,Residencial El Embrujo II,12501010103005,CENTRO,HUB-SCL-01,Residencial El Embrujo II,SUBBARRIO,OK,residencial el embrujo ii
+SANTIAGO|Reparto Universitario|Residencial El Embrujo III,SANTIAGO,Reparto Universitario,Residencial El Embrujo III,12501010103006,CENTRO,HUB-SCL-01,Residencial El Embrujo III,SUBBARRIO,OK,residencial el embrujo iii
+SANTIAGO|Reparto Universitario|Residencial El Portal,SANTIAGO,Reparto Universitario,Residencial El Portal,12501010103004,CENTRO,HUB-SCL-01,Residencial El Portal,SUBBARRIO,OK,residencial el portal
+SANTIAGO|Rincón Largo|,SANTIAGO,Rincón Largo,,12501010105600,CENTRO,HUB-SCL-01,Rincón Largo,BARRIO/PARAJE,OK,rincon largo
+SANTIAGO|Rincón Largo|Rincón Largo,SANTIAGO,Rincón Largo,Rincón Largo,12501010105601,CENTRO,HUB-SCL-01,Rincón Largo,SUBBARRIO,OK,rincon largo
+SANTIAGO|Río Arriba|,SANTIAGO,Río Arriba,,12501010800600,NORTE,HUB-SCL-01,Río Arriba,BARRIO/PARAJE,OK,rio arriba
+SANTIAGO|Sabana Grande de Batey I|,SANTIAGO,Sabana Grande de Batey I,,12501050300100,ESTE,HUB-SCL-01,Sabana Grande de Batey I,BARRIO/PARAJE,OK,sabana grande de batey i
+SANTIAGO|Salamanca|,SANTIAGO,Salamanca,,12501061100300,OESTE,HUB-SCL-01,Salamanca,BARRIO/PARAJE,OK,salamanca
+SANTIAGO|San Antonio|,SANTIAGO,San Antonio,,12501070101000,OESTE,HUB-SCL-01,San Antonio,BARRIO/PARAJE,OK,san antonio
+SANTIAGO|San Antonio|San Antonio,SANTIAGO,San Antonio,San Antonio,12501070101001,OESTE,HUB-SCL-01,San Antonio,SUBBARRIO,OK,san antonio
+SANTIAGO|San Francisco Arriba|,SANTIAGO,San Francisco Arriba,,12501060100100,OESTE,HUB-SCL-01,San Francisco Arriba,BARRIO/PARAJE,OK,san francisco arriba
+SANTIAGO|San Francisco Arriba|San Francisco Arriba,SANTIAGO,San Francisco Arriba,San Francisco Arriba,12501060100101,OESTE,HUB-SCL-01,San Francisco Arriba,SUBBARRIO,OK,san francisco arriba
+SANTIAGO|San Miguel|,SANTIAGO,San Miguel,,12501080200200,OESTE,HUB-SCL-01,San Miguel,BARRIO/PARAJE,OK,san miguel
+SANTIAGO|Urbanización Grullón|,SANTIAGO,Urbanización Grullón,,12501070101100,OESTE,HUB-SCL-01,Urbanización Grullón,BARRIO/PARAJE,OK,urbanizacion grullon
+SANTIAGO|Urbanización Grullón|Brisas del Yaque,SANTIAGO,Urbanización Grullón,Brisas del Yaque,12501070101102,OESTE,HUB-SCL-01,Brisas del Yaque,SUBBARRIO,OK,brisas del yaque
+SANTIAGO|Urbanización Grullón|Urbanización Grullón,SANTIAGO,Urbanización Grullón,Urbanización Grullón,12501070101101,OESTE,HUB-SCL-01,Urbanización Grullón,SUBBARRIO,OK,urbanizacion grullon
+SANTIAGO|Urbanización Henríquez|,SANTIAGO,Urbanización Henríquez,,12501010105400,CENTRO,HUB-SCL-01,Urbanización Henríquez,BARRIO/PARAJE,OK,urbanizacion henriquez
+SANTIAGO|Urbanización Henríquez|Cecara,SANTIAGO,Urbanización Henríquez,Cecara,12501010105403,CENTRO,HUB-SCL-01,Cecara,SUBBARRIO,OK,cecara
+SANTIAGO|Urbanización Henríquez|Pedro Francisco Bonó,SANTIAGO,Urbanización Henríquez,Pedro Francisco Bonó,12501010105405,CENTRO,HUB-SCL-01,Pedro Francisco Bonó,SUBBARRIO,OK,pedro francisco bono
+SANTIAGO|Urbanización Henríquez|Reparto Montero,SANTIAGO,Urbanización Henríquez,Reparto Montero,12501010105406,CENTRO,HUB-SCL-01,Reparto Montero,SUBBARRIO,OK,reparto montero
+SANTIAGO|Urbanización Henríquez|Urbanización Coronel Fernández Domínguez,SANTIAGO,Urbanización Henríquez,Urbanización Coronel Fernández Domínguez,12501010105404,CENTRO,HUB-SCL-01,Urbanización Coronel Fernández Domínguez,SUBBARRIO,OK,urbanizacion coronel fernandez dominguez
+SANTIAGO|Urbanización Henríquez|Urbanización Henríquez,SANTIAGO,Urbanización Henríquez,Urbanización Henríquez,12501010105401,CENTRO,HUB-SCL-01,Urbanización Henríquez,SUBBARRIO,OK,urbanizacion henriquez
+SANTIAGO|Urbanización Henríquez|Urbanización Las Cayenas,SANTIAGO,Urbanización Henríquez,Urbanización Las Cayenas,12501010105402,CENTRO,HUB-SCL-01,Urbanización Las Cayenas,SUBBARRIO,OK,urbanizacion las cayenas
+SANTIAGO|Urbanización los Reyes|,SANTIAGO,Urbanización los Reyes,,12501010102100,CENTRO,HUB-SCL-01,Urbanización los Reyes,BARRIO/PARAJE,OK,urbanizacion los reyes
+SANTIAGO|Urbanización los Reyes|Diego de Ocampo o Los Jardines del Norte,SANTIAGO,Urbanización los Reyes,Diego de Ocampo o Los Jardines del Norte,12501010102107,CENTRO,HUB-SCL-01,Diego de Ocampo o Los Jardines del Norte,SUBBARRIO,OK,diego de ocampo o los jardines del norte
+SANTIAGO|Urbanización los Reyes|Francisco del Rosario Sánchez,SANTIAGO,Urbanización los Reyes,Francisco del Rosario Sánchez,12501010102108,CENTRO,HUB-SCL-01,Francisco del Rosario Sánchez,SUBBARRIO,OK,francisco del rosario sanchez
+SANTIAGO|Urbanización los Reyes|Residencial Brisas del Norte,SANTIAGO,Urbanización los Reyes,Residencial Brisas del Norte,12501010102105,CENTRO,HUB-SCL-01,Residencial Brisas del Norte,SUBBARRIO,OK,residencial brisas del norte
+SANTIAGO|Urbanización los Reyes|Residencial Vista del Cerro,SANTIAGO,Urbanización los Reyes,Residencial Vista del Cerro,12501010102104,CENTRO,HUB-SCL-01,Residencial Vista del Cerro,SUBBARRIO,OK,residencial vista del cerro
+SANTIAGO|Urbanización los Reyes|Urbanización Alta Vista,SANTIAGO,Urbanización los Reyes,Urbanización Alta Vista,12501010102106,CENTRO,HUB-SCL-01,Urbanización Alta Vista,SUBBARRIO,OK,urbanizacion alta vista
+SANTIAGO|Urbanización los Reyes|Urbanización Imperial,SANTIAGO,Urbanización los Reyes,Urbanización Imperial,12501010102109,CENTRO,HUB-SCL-01,Urbanización Imperial,SUBBARRIO,OK,urbanizacion imperial
+SANTIAGO|Urbanización los Reyes|Urbanización Los Reyes,SANTIAGO,Urbanización los Reyes,Urbanización Los Reyes,12501010102101,CENTRO,HUB-SCL-01,Urbanización Los Reyes,SUBBARRIO,OK,urbanizacion los reyes
+SANTIAGO|Urbanización los Reyes|Urbanización Los Reyes II,SANTIAGO,Urbanización los Reyes,Urbanización Los Reyes II,12501010102102,CENTRO,HUB-SCL-01,Urbanización Los Reyes II,SUBBARRIO,OK,urbanizacion los reyes ii
+SANTIAGO|Urbanización los Reyes|Urbanización Real,SANTIAGO,Urbanización los Reyes,Urbanización Real,12501010102103,CENTRO,HUB-SCL-01,Urbanización Real,SUBBARRIO,OK,urbanizacion real
+SANTIAGO|Villa Bao Abajo|,SANTIAGO,Villa Bao Abajo,,12501070300200,OESTE,HUB-SCL-01,Villa Bao Abajo,BARRIO/PARAJE,OK,villa bao abajo
+SANTIAGO|Villa Bao Arriba|,SANTIAGO,Villa Bao Arriba,,12501070300100,OESTE,HUB-SCL-01,Villa Bao Arriba,BARRIO/PARAJE,OK,villa bao arriba
+SANTIAGO|Villa Fátima|,SANTIAGO,Villa Fátima,,12501070101200,OESTE,HUB-SCL-01,Villa Fátima,BARRIO/PARAJE,OK,villa fatima
+SANTIAGO|Villa Fátima|Los Guandules,SANTIAGO,Villa Fátima,Los Guandules,12501070101202,OESTE,HUB-SCL-01,Los Guandules,SUBBARRIO,OK,los guandules
+SANTIAGO|Villa Fátima|Villa Fátima,SANTIAGO,Villa Fátima,Villa Fátima,12501070101201,OESTE,HUB-SCL-01,Villa Fátima,SUBBARRIO,OK,villa fatima
+SANTIAGO|Villa Olga|,SANTIAGO,Villa Olga,,12501010103100,NORTE,HUB-SCL-01,Villa Olga,BARRIO/PARAJE,OK,villa olga
+SANTIAGO|Villa Olga|El Despertar,SANTIAGO,Villa Olga,El Despertar,12501010103113,NORTE,HUB-SCL-01,El Despertar,SUBBARRIO,OK,el despertar
+SANTIAGO|Villa Olga|La Esmeralda,SANTIAGO,Villa Olga,La Esmeralda,12501010103102,NORTE,HUB-SCL-01,La Esmeralda,SUBBARRIO,OK,la esmeralda
+SANTIAGO|Villa Olga|La Moraleja,SANTIAGO,Villa Olga,La Moraleja,12501010103103,NORTE,HUB-SCL-01,La Moraleja,SUBBARRIO,OK,la moraleja
+SANTIAGO|Villa Olga|La Rinconada,SANTIAGO,Villa Olga,La Rinconada,12501010103104,NORTE,HUB-SCL-01,La Rinconada,SUBBARRIO,OK,la rinconada
+SANTIAGO|Villa Olga|La Rosaleda,SANTIAGO,Villa Olga,La Rosaleda,12501010103105,NORTE,HUB-SCL-01,La Rosaleda,SUBBARRIO,OK,la rosaleda
+SANTIAGO|Villa Olga|Pinos de Villa Olga,SANTIAGO,Villa Olga,Pinos de Villa Olga,12501010103106,NORTE,HUB-SCL-01,Pinos de Villa Olga,SUBBARRIO,OK,pinos de villa olga
+SANTIAGO|Villa Olga|Reparto Framboyán,SANTIAGO,Villa Olga,Reparto Framboyán,12501010103109,NORTE,HUB-SCL-01,Reparto Framboyán,SUBBARRIO,OK,reparto framboyan
+SANTIAGO|Villa Olga|Reparto Ilusión,SANTIAGO,Villa Olga,Reparto Ilusión,12501010103110,NORTE,HUB-SCL-01,Reparto Ilusión,SUBBARRIO,OK,reparto ilusion
+SANTIAGO|Villa Olga|Residencial Amapola,SANTIAGO,Villa Olga,Residencial Amapola,12501010103108,NORTE,HUB-SCL-01,Residencial Amapola,SUBBARRIO,OK,residencial amapola
+SANTIAGO|Villa Olga|Residencial Nicole,SANTIAGO,Villa Olga,Residencial Nicole,12501010103111,NORTE,HUB-SCL-01,Residencial Nicole,SUBBARRIO,OK,residencial nicole
+SANTIAGO|Villa Olga|Rincón Largo,SANTIAGO,Villa Olga,Rincón Largo,12501010103107,NORTE,HUB-SCL-01,Rincón Largo,SUBBARRIO,OK,rincon largo
+SANTIAGO|Villa Olga|Urbanización La Española,SANTIAGO,Villa Olga,Urbanización La Española,12501010103115,NORTE,HUB-SCL-01,Urbanización La Española,SUBBARRIO,OK,urbanizacion la espanola
+SANTIAGO|Villa Olga|Urbanización Monumental,SANTIAGO,Villa Olga,Urbanización Monumental,12501010103112,NORTE,HUB-SCL-01,Urbanización Monumental,SUBBARRIO,OK,urbanizacion monumental
+SANTIAGO|Villa Olga|Urbanización Sara,SANTIAGO,Villa Olga,Urbanización Sara,12501010103114,NORTE,HUB-SCL-01,Urbanización Sara,SUBBARRIO,OK,urbanizacion sara
+SANTIAGO|Villa Olga|Villa Olga,SANTIAGO,Villa Olga,Villa Olga,12501010103101,NORTE,HUB-SCL-01,Villa Olga,SUBBARRIO,OK,villa olga
+SANTIAGO|Villa Olímpica|,SANTIAGO,Villa Olímpica,,12501010105700,CENTRO,HUB-SCL-01,Villa Olímpica,BARRIO/PARAJE,OK,villa olimpica
+SANTIAGO|Villa Olímpica|La Islita,SANTIAGO,Villa Olímpica,La Islita,12501010105711,CENTRO,HUB-SCL-01,La Islita,SUBBARRIO,OK,la islita
+SANTIAGO|Villa Olímpica|Lindo,SANTIAGO,Villa Olímpica,Lindo,12501010105702,CENTRO,HUB-SCL-01,Lindo,SUBBARRIO,OK,lindo
+SANTIAGO|Villa Olímpica|Los Mina,SANTIAGO,Villa Olímpica,Los Mina,12501010105703,CENTRO,HUB-SCL-01,Los Mina,SUBBARRIO,OK,los mina
+SANTIAGO|Villa Olímpica|Marilópez,SANTIAGO,Villa Olímpica,Marilópez,12501010105706,CENTRO,HUB-SCL-01,Marilópez,SUBBARRIO,OK,marilopez
+SANTIAGO|Villa Olímpica|Obrero,SANTIAGO,Villa Olímpica,Obrero,12501010105704,CENTRO,HUB-SCL-01,Obrero,SUBBARRIO,OK,obrero
+SANTIAGO|Villa Olímpica|Primavera,SANTIAGO,Villa Olímpica,Primavera,12501010105712,CENTRO,HUB-SCL-01,Primavera,SUBBARRIO,OK,primavera
+SANTIAGO|Villa Olímpica|Residencial Pradera del Norte,SANTIAGO,Villa Olímpica,Residencial Pradera del Norte,12501010105707,CENTRO,HUB-SCL-01,Residencial Pradera del Norte,SUBBARRIO,OK,residencial pradera del norte
+SANTIAGO|Villa Olímpica|San José,SANTIAGO,Villa Olímpica,San José,12501010105705,CENTRO,HUB-SCL-01,San José,SUBBARRIO,OK,san jose
+SANTIAGO|Villa Olímpica|Urbanización Fernández,SANTIAGO,Villa Olímpica,Urbanización Fernández,12501010105708,CENTRO,HUB-SCL-01,Urbanización Fernández,SUBBARRIO,OK,urbanizacion fernandez
+SANTIAGO|Villa Olímpica|Villa Lucero,SANTIAGO,Villa Olímpica,Villa Lucero,12501010105713,CENTRO,HUB-SCL-01,Villa Lucero,SUBBARRIO,OK,villa lucero
+SANTIAGO|Villa Olímpica|Villa Noa,SANTIAGO,Villa Olímpica,Villa Noa,12501010105709,CENTRO,HUB-SCL-01,Villa Noa,SUBBARRIO,OK,villa noa
+SANTIAGO|Villa Olímpica|Villa Olímpica,SANTIAGO,Villa Olímpica,Villa Olímpica,12501010105701,CENTRO,HUB-SCL-01,Villa Olímpica,SUBBARRIO,OK,villa olimpica
+SANTIAGO|Villa Olímpica|Zamarrilla,SANTIAGO,Villa Olímpica,Zamarrilla,12501010105710,CENTRO,HUB-SCL-01,Zamarrilla,SUBBARRIO,OK,zamarrilla
+SANTIAGO|Villa Progreso|,SANTIAGO,Villa Progreso,,12501070101300,OESTE,HUB-SCL-01,Villa Progreso,BARRIO/PARAJE,OK,villa progreso
+SANTIAGO|Villa Progreso|Villa Progreso,SANTIAGO,Villa Progreso,Villa Progreso,12501070101301,OESTE,HUB-SCL-01,Villa Progreso,SUBBARRIO,OK,villa progreso
+SANTIAGO|Villa Tabacalera|,SANTIAGO,Villa Tabacalera,,12501070200300,OESTE,HUB-SCL-01,Villa Tabacalera,BARRIO/PARAJE,OK,villa tabacalera
+SANTIAGO|Zona Industrial|,SANTIAGO,Zona Industrial,,12501010105200,CENTRO,HUB-SCL-01,Zona Industrial,BARRIO/PARAJE,OK,zona industrial
+SANTIAGO|Zona Industrial|Multifamiliares Zona Franca,SANTIAGO,Zona Industrial,Multifamiliares Zona Franca,12501010105202,CENTRO,HUB-SCL-01,Multifamiliares Zona Franca,SUBBARRIO,OK,multifamiliares zona franca
+SANTIAGO|Zona Industrial|Urbanización Don Jaime,SANTIAGO,Zona Industrial,Urbanización Don Jaime,12501010105203,CENTRO,HUB-SCL-01,Urbanización Don Jaime,SUBBARRIO,OK,urbanizacion don jaime
+SANTIAGO|Zona Industrial|Zona Industrial,SANTIAGO,Zona Industrial,Zona Industrial,12501010105201,CENTRO,HUB-SCL-01,Zona Industrial,SUBBARRIO,OK,zona industrial

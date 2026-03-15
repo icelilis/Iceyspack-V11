@@ -1,0 +1,513 @@
+alias,codigo_con_region,nombre_oficial_ONE,tipo,notas
+Barceló,12501070400200,Barceló,BARRIO/PARAJE,original
+barcelo,12501070400200,Barceló,BARRIO/PARAJE,normalizado_sin_acentos
+El Flúmer,12501070400100,El Flúmer,BARRIO/PARAJE,original
+el flumer,12501070400100,El Flúmer,BARRIO/PARAJE,normalizado_sin_acentos
+El Muro,12501070400300,El Muro,BARRIO/PARAJE,original
+el muro,12501070400300,El Muro,BARRIO/PARAJE,normalizado_sin_acentos
+El Salao,12501070500300,El Salao,BARRIO/PARAJE,original
+el salao,12501070500300,El Salao,BARRIO/PARAJE,normalizado_sin_acentos
+Finca de Aciba,12501070500200,Finca de Aciba,BARRIO/PARAJE,original
+finca de aciba,12501070500200,Finca de Aciba,BARRIO/PARAJE,normalizado_sin_acentos
+Guayacanal,12501070500100,Guayacanal,BARRIO/PARAJE,original
+guayacanal,12501070500100,Guayacanal,BARRIO/PARAJE,normalizado_sin_acentos
+Hato del Yaque Abajo,12501070200200,Hato del Yaque Abajo,BARRIO/PARAJE,original
+hato del yaque abajo,12501070200200,Hato del Yaque Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+San Antonio,12501070200100,San Antonio,BARRIO/PARAJE,original
+san antonio,12501070200100,San Antonio,BARRIO/PARAJE,normalizado_sin_acentos
+Villa Tabacalera,12501070200300,Villa Tabacalera,BARRIO/PARAJE,original
+villa tabacalera,12501070200300,Villa Tabacalera,BARRIO/PARAJE,normalizado_sin_acentos
+5illa tabacalera,12501070200300,Villa Tabacalera,BARRIO/PARAJE,romano->5
+6lla tabacalera,12501070200300,Villa Tabacalera,BARRIO/PARAJE,romano->6
+El Portón,12501070100100,El Portón,BARRIO/PARAJE,original
+el porton,12501070100100,El Portón,BARRIO/PARAJE,normalizado_sin_acentos
+El Tamarindo,12501070100200,El Tamarindo,BARRIO/PARAJE,original
+el tamarindo,12501070100200,El Tamarindo,BARRIO/PARAJE,normalizado_sin_acentos
+Ensanche Hermanas Mirabal,12501070100300,Ensanche Hermanas Mirabal,BARRIO/PARAJE,original
+ensanche hermanas mirabal,12501070100300,Ensanche Hermanas Mirabal,BARRIO/PARAJE,normalizado_sin_acentos
+ens hermanas mirabal,12501070100300,Ensanche Hermanas Mirabal,BARRIO/PARAJE,ensanche->ens
+ens. hermanas mirabal,12501070100300,Ensanche Hermanas Mirabal,BARRIO/PARAJE,ensanche->ens.
+La Mina,12501070100400,La Mina,BARRIO/PARAJE,original
+la mina,12501070100400,La Mina,BARRIO/PARAJE,normalizado_sin_acentos
+La Paz,12501070100500,La Paz,BARRIO/PARAJE,original
+la paz,12501070100500,La Paz,BARRIO/PARAJE,normalizado_sin_acentos
+La Rinconada,12501070100600,La Rinconada,BARRIO/PARAJE,original
+la rinconada,12501070100600,La Rinconada,BARRIO/PARAJE,normalizado_sin_acentos
+Los Jiménez,12501070100700,Los Jiménez,BARRIO/PARAJE,original
+los jimenez,12501070100700,Los Jiménez,BARRIO/PARAJE,normalizado_sin_acentos
+Mateo Pelón,12501070101400,Mateo Pelón,BARRIO/PARAJE,original
+mateo pelon,12501070101400,Mateo Pelón,BARRIO/PARAJE,normalizado_sin_acentos
+Monseñor Eliseo Pérez,12501070100800,Monseñor Eliseo Pérez,BARRIO/PARAJE,original
+monsenor eliseo perez,12501070100800,Monseñor Eliseo Pérez,BARRIO/PARAJE,normalizado_sin_acentos
+Praderas del Yaque,12501070100900,Praderas del Yaque,BARRIO/PARAJE,original
+praderas del yaque,12501070100900,Praderas del Yaque,BARRIO/PARAJE,normalizado_sin_acentos
+San Antonio,12501070101000,San Antonio,BARRIO/PARAJE,original
+san antonio,12501070101000,San Antonio,BARRIO/PARAJE,normalizado_sin_acentos
+Urbanización Grullón,12501070101100,Urbanización Grullón,BARRIO/PARAJE,original
+urbanizacion grullon,12501070101100,Urbanización Grullón,BARRIO/PARAJE,normalizado_sin_acentos
+urb grullon,12501070101100,Urbanización Grullón,BARRIO/PARAJE,urbanizacion->urb
+urb. grullon,12501070101100,Urbanización Grullón,BARRIO/PARAJE,urbanizacion->urb.
+Villa Fátima,12501070101200,Villa Fátima,BARRIO/PARAJE,original
+villa fatima,12501070101200,Villa Fátima,BARRIO/PARAJE,normalizado_sin_acentos
+5illa fatima,12501070101200,Villa Fátima,BARRIO/PARAJE,romano->5
+6lla fatima,12501070101200,Villa Fátima,BARRIO/PARAJE,romano->6
+Villa Progreso,12501070101300,Villa Progreso,BARRIO/PARAJE,original
+villa progreso,12501070101300,Villa Progreso,BARRIO/PARAJE,normalizado_sin_acentos
+5illa progreso,12501070101300,Villa Progreso,BARRIO/PARAJE,romano->5
+6lla progreso,12501070101300,Villa Progreso,BARRIO/PARAJE,romano->6
+Villa Bao Abajo,12501070300200,Villa Bao Abajo,BARRIO/PARAJE,original
+villa bao abajo,12501070300200,Villa Bao Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+5illa bao abajo,12501070300200,Villa Bao Abajo,BARRIO/PARAJE,romano->5
+6lla bao abajo,12501070300200,Villa Bao Abajo,BARRIO/PARAJE,romano->6
+Villa Bao Arriba,12501070300100,Villa Bao Arriba,BARRIO/PARAJE,original
+villa bao arriba,12501070300100,Villa Bao Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+5illa bao arriba,12501070300100,Villa Bao Arriba,BARRIO/PARAJE,romano->5
+6lla bao arriba,12501070300100,Villa Bao Arriba,BARRIO/PARAJE,romano->6
+Baitoa Clara,12501050200200,Baitoa Clara,BARRIO/PARAJE,original
+baitoa clara,12501050200200,Baitoa Clara,BARRIO/PARAJE,normalizado_sin_acentos
+Capilla,12501050200800,Capilla,BARRIO/PARAJE,original
+capilla,12501050200800,Capilla,BARRIO/PARAJE,normalizado_sin_acentos
+El Túnel,12501050201000,El Túnel,BARRIO/PARAJE,original
+el tunel,12501050201000,El Túnel,BARRIO/PARAJE,normalizado_sin_acentos
+Hatillo San Lorenzo,12501050200100,Hatillo San Lorenzo,BARRIO/PARAJE,original
+hatillo san lorenzo,12501050200100,Hatillo San Lorenzo,BARRIO/PARAJE,normalizado_sin_acentos
+Los Cerritos,12501050200300,Los Cerritos,BARRIO/PARAJE,original
+los cerritos,12501050200300,Los Cerritos,BARRIO/PARAJE,normalizado_sin_acentos
+Piedra Grande o Gorda,12501050200900,Piedra Grande o Gorda,BARRIO/PARAJE,original
+piedra grande o gorda,12501050200900,Piedra Grande o Gorda,BARRIO/PARAJE,normalizado_sin_acentos
+Platanal Abajo,12501050200600,Platanal Abajo,BARRIO/PARAJE,original
+platanal abajo,12501050200600,Platanal Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+Platanal Adentro,12501050200400,Platanal Adentro,BARRIO/PARAJE,original
+platanal adentro,12501050200400,Platanal Adentro,BARRIO/PARAJE,normalizado_sin_acentos
+Platanal Afuera o Arriba,12501050200500,Platanal Afuera o Arriba,BARRIO/PARAJE,original
+platanal afuera o arriba,12501050200500,Platanal Afuera o Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+Platanal La Joya,12501050200700,Platanal La Joya,BARRIO/PARAJE,original
+platanal la joya,12501050200700,Platanal La Joya,BARRIO/PARAJE,normalizado_sin_acentos
+Canela Abajo,12501050100100,Canela Abajo,BARRIO/PARAJE,original
+canela abajo,12501050100100,Canela Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+Canela Arriba o Centro del Pueblo,12501050100300,Canela Arriba o Centro del Pueblo,BARRIO/PARAJE,original
+canela arriba o centro del pueblo,12501050100300,Canela Arriba o Centro del Pueblo,BARRIO/PARAJE,normalizado_sin_acentos
+Nuevo,12501050100200,Nuevo,BARRIO/PARAJE,original
+nuevo,12501050100200,Nuevo,BARRIO/PARAJE,normalizado_sin_acentos
+Cuesta Arena,12501050300200,Cuesta Arena,BARRIO/PARAJE,original
+cuesta arena,12501050300200,Cuesta Arena,BARRIO/PARAJE,normalizado_sin_acentos
+Los Almácigos,12501050300300,Los Almácigos,BARRIO/PARAJE,original
+los almacigos,12501050300300,Los Almácigos,BARRIO/PARAJE,normalizado_sin_acentos
+Sabana Grande de Batey I,12501050300100,Sabana Grande de Batey I,BARRIO/PARAJE,original
+sabana grande de batey i,12501050300100,Sabana Grande de Batey I,BARRIO/PARAJE,normalizado_sin_acentos
+sabana grande de batey 1,12501050300100,Sabana Grande de Batey I,BARRIO/PARAJE,romano->1
+Alto Gordo,12501020202400,Alto Gordo,BARRIO/PARAJE,original
+alto gordo,12501020202400,Alto Gordo,BARRIO/PARAJE,normalizado_sin_acentos
+Alto de Cedro,12501020203100,Alto de Cedro,BARRIO/PARAJE,original
+alto de cedro,12501020203100,Alto de Cedro,BARRIO/PARAJE,normalizado_sin_acentos
+Arroyo Ancho,12501020201700,Arroyo Ancho,BARRIO/PARAJE,original
+arroyo ancho,12501020201700,Arroyo Ancho,BARRIO/PARAJE,normalizado_sin_acentos
+Arroyo Prieto,12501020201100,Arroyo Prieto,BARRIO/PARAJE,original
+arroyo prieto,12501020201100,Arroyo Prieto,BARRIO/PARAJE,normalizado_sin_acentos
+Cayas Quemadas,12501020200700,Cayas Quemadas,BARRIO/PARAJE,original
+cayas quemadas,12501020200700,Cayas Quemadas,BARRIO/PARAJE,normalizado_sin_acentos
+El Congo,12501020201500,El Congo,BARRIO/PARAJE,original
+el congo,12501020201500,El Congo,BARRIO/PARAJE,normalizado_sin_acentos
+El Coral,12501020200600,El Coral,BARRIO/PARAJE,original
+el coral,12501020200600,El Coral,BARRIO/PARAJE,normalizado_sin_acentos
+El Hoyazo,12501020200100,El Hoyazo,BARRIO/PARAJE,original
+el hoyazo,12501020200100,El Hoyazo,BARRIO/PARAJE,normalizado_sin_acentos
+El Maizal,12501020202800,El Maizal,BARRIO/PARAJE,original
+el maizal,12501020202800,El Maizal,BARRIO/PARAJE,normalizado_sin_acentos
+El Piñón,12501020201300,El Piñón,BARRIO/PARAJE,original
+el pinon,12501020201300,El Piñón,BARRIO/PARAJE,normalizado_sin_acentos
+El Puerto,12501020200400,El Puerto,BARRIO/PARAJE,original
+el puerto,12501020200400,El Puerto,BARRIO/PARAJE,normalizado_sin_acentos
+El Ribón,12501020202300,El Ribón,BARRIO/PARAJE,original
+el ribon,12501020202300,El Ribón,BARRIO/PARAJE,normalizado_sin_acentos
+La Canasta,12501020200800,La Canasta,BARRIO/PARAJE,original
+la canasta,12501020200800,La Canasta,BARRIO/PARAJE,normalizado_sin_acentos
+La Catalina,12501020201600,La Catalina,BARRIO/PARAJE,original
+la catalina,12501020201600,La Catalina,BARRIO/PARAJE,normalizado_sin_acentos
+La Finca,12501020202500,La Finca,BARRIO/PARAJE,original
+la finca,12501020202500,La Finca,BARRIO/PARAJE,normalizado_sin_acentos
+La Guama,12501020201800,La Guama,BARRIO/PARAJE,original
+la guama,12501020201800,La Guama,BARRIO/PARAJE,normalizado_sin_acentos
+La Guamita,12501020202600,La Guamita,BARRIO/PARAJE,original
+la guamita,12501020202600,La Guamita,BARRIO/PARAJE,normalizado_sin_acentos
+La Guázara,12501020202900,La Guázara,BARRIO/PARAJE,original
+la guazara,12501020202900,La Guázara,BARRIO/PARAJE,normalizado_sin_acentos
+La Yallita,12501020201900,La Yallita,BARRIO/PARAJE,original
+la yallita,12501020201900,La Yallita,BARRIO/PARAJE,normalizado_sin_acentos
+Las Auyamas,12501020202100,Las Auyamas,BARRIO/PARAJE,original
+las auyamas,12501020202100,Las Auyamas,BARRIO/PARAJE,normalizado_sin_acentos
+Las Caobas,12501020201200,Las Caobas,BARRIO/PARAJE,original
+las caobas,12501020201200,Las Caobas,BARRIO/PARAJE,normalizado_sin_acentos
+Las Cayas,12501020202700,Las Cayas,BARRIO/PARAJE,original
+las cayas,12501020202700,Las Cayas,BARRIO/PARAJE,normalizado_sin_acentos
+Lomas Frías,12501020201400,Lomas Frías,BARRIO/PARAJE,original
+lomas frias,12501020201400,Lomas Frías,BARRIO/PARAJE,normalizado_sin_acentos
+Los Bueyes,12501020200200,Los Bueyes,BARRIO/PARAJE,original
+los bueyes,12501020200200,Los Bueyes,BARRIO/PARAJE,normalizado_sin_acentos
+Los Lirios,12501020200500,Los Lirios,BARRIO/PARAJE,original
+los lirios,12501020200500,Los Lirios,BARRIO/PARAJE,normalizado_sin_acentos
+Los Mates,12501020202000,Los Mates,BARRIO/PARAJE,original
+los mates,12501020202000,Los Mates,BARRIO/PARAJE,normalizado_sin_acentos
+Los Naranjos,12501020200900,Los Naranjos,BARRIO/PARAJE,original
+los naranjos,12501020200900,Los Naranjos,BARRIO/PARAJE,normalizado_sin_acentos
+Los Ramones,12501020202200,Los Ramones,BARRIO/PARAJE,original
+los ramones,12501020202200,Los Ramones,BARRIO/PARAJE,normalizado_sin_acentos
+Los Rincones,12501020203000,Los Rincones,BARRIO/PARAJE,original
+los rincones,12501020203000,Los Rincones,BARRIO/PARAJE,normalizado_sin_acentos
+Piedras Azules Abajo,12501020200300,Piedras Azules Abajo,BARRIO/PARAJE,original
+piedras azules abajo,12501020200300,Piedras Azules Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+Piedras Azules Arriba,12501020201000,Piedras Azules Arriba,BARRIO/PARAJE,original
+piedras azules arriba,12501020201000,Piedras Azules Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+Centro del Pueblo,12501020100200,Centro del Pueblo,BARRIO/PARAJE,original
+centro del pueblo,12501020100200,Centro del Pueblo,BARRIO/PARAJE,normalizado_sin_acentos
+El Play,12501020100100,El Play,BARRIO/PARAJE,original
+el play,12501020100100,El Play,BARRIO/PARAJE,normalizado_sin_acentos
+La Altagracia,12501020100400,La Altagracia,BARRIO/PARAJE,original
+la altagracia,12501020100400,La Altagracia,BARRIO/PARAJE,normalizado_sin_acentos
+Las Mercedes,12501020100300,Las Mercedes,BARRIO/PARAJE,original
+las mercedes,12501020100300,Las Mercedes,BARRIO/PARAJE,normalizado_sin_acentos
+El Aguacate de Jacagua,12501060700100,El Aguacate de Jacagua,BARRIO/PARAJE,original
+el aguacate de jacagua,12501060700100,El Aguacate de Jacagua,BARRIO/PARAJE,normalizado_sin_acentos
+La Calabacita,12501060700200,La Calabacita,BARRIO/PARAJE,original
+la calabacita,12501060700200,La Calabacita,BARRIO/PARAJE,normalizado_sin_acentos
+Cuesta de Quinigua,12501060500600,Cuesta de Quinigua,BARRIO/PARAJE,original
+cuesta de quinigua,12501060500600,Cuesta de Quinigua,BARRIO/PARAJE,normalizado_sin_acentos
+El Ranchito,12501060500400,El Ranchito,BARRIO/PARAJE,original
+el ranchito,12501060500400,El Ranchito,BARRIO/PARAJE,normalizado_sin_acentos
+La Guazumita,12501060500200,La Guazumita,BARRIO/PARAJE,original
+la guazumita,12501060500200,La Guazumita,BARRIO/PARAJE,normalizado_sin_acentos
+La Hondura,12501060500700,La Hondura,BARRIO/PARAJE,original
+la hondura,12501060500700,La Hondura,BARRIO/PARAJE,normalizado_sin_acentos
+Loma de Sabana,12501060500500,Loma de Sabana,BARRIO/PARAJE,original
+loma de sabana,12501060500500,Loma de Sabana,BARRIO/PARAJE,normalizado_sin_acentos
+Los Manantiales,12501060500300,Los Manantiales,BARRIO/PARAJE,original
+los manantiales,12501060500300,Los Manantiales,BARRIO/PARAJE,normalizado_sin_acentos
+Piche,12501060500100,Piche,BARRIO/PARAJE,original
+piche,12501060500100,Piche,BARRIO/PARAJE,normalizado_sin_acentos
+Auqueyes,12501060200200,Auqueyes,BARRIO/PARAJE,original
+auqueyes,12501060200200,Auqueyes,BARRIO/PARAJE,normalizado_sin_acentos
+El Buzo,12501060200400,El Buzo,BARRIO/PARAJE,original
+el buzo,12501060200400,El Buzo,BARRIO/PARAJE,normalizado_sin_acentos
+El Níspero,12501060200700,El Níspero,BARRIO/PARAJE,original
+el nispero,12501060200700,El Níspero,BARRIO/PARAJE,normalizado_sin_acentos
+El Play,12501060200600,El Play,BARRIO/PARAJE,original
+el play,12501060200600,El Play,BARRIO/PARAJE,normalizado_sin_acentos
+Jacagua Adentro,12501060200500,Jacagua Adentro,BARRIO/PARAJE,original
+jacagua adentro,12501060200500,Jacagua Adentro,BARRIO/PARAJE,normalizado_sin_acentos
+La Búcara,12501060200100,La Búcara,BARRIO/PARAJE,original
+la bucara,12501060200100,La Búcara,BARRIO/PARAJE,normalizado_sin_acentos
+La Tinaja,12501060200800,La Tinaja,BARRIO/PARAJE,original
+la tinaja,12501060200800,La Tinaja,BARRIO/PARAJE,normalizado_sin_acentos
+Loma de Agua Honda,12501060200300,Loma de Agua Honda,BARRIO/PARAJE,original
+loma de agua honda,12501060200300,Loma de Agua Honda,BARRIO/PARAJE,normalizado_sin_acentos
+Jacagua Abajo,12501060300100,Jacagua Abajo,BARRIO/PARAJE,original
+jacagua abajo,12501060300100,Jacagua Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+Jacagua al Medio,12501060300200,Jacagua al Medio,BARRIO/PARAJE,original
+jacagua al medio,12501060300200,Jacagua al Medio,BARRIO/PARAJE,normalizado_sin_acentos
+La Playa,12501060300300,La Playa,BARRIO/PARAJE,original
+la playa,12501060300300,La Playa,BARRIO/PARAJE,normalizado_sin_acentos
+La Ciénaga,12501060400100,La Ciénaga,BARRIO/PARAJE,original
+la cienaga,12501060400100,La Ciénaga,BARRIO/PARAJE,normalizado_sin_acentos
+Los Tocones,12501060400200,Los Tocones,BARRIO/PARAJE,original
+los tocones,12501060400200,Los Tocones,BARRIO/PARAJE,normalizado_sin_acentos
+La Delgada,12501061000100,La Delgada,BARRIO/PARAJE,original
+la delgada,12501061000100,La Delgada,BARRIO/PARAJE,normalizado_sin_acentos
+La Delgada Arriba,12501061000200,La Delgada Arriba,BARRIO/PARAJE,original
+la delgada arriba,12501061000200,La Delgada Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+El Buzo,12501060600600,El Buzo,BARRIO/PARAJE,original
+el buzo,12501060600600,El Buzo,BARRIO/PARAJE,normalizado_sin_acentos
+Jacagua,12501060600200,Jacagua,BARRIO/PARAJE,original
+jacagua,12501060600200,Jacagua,BARRIO/PARAJE,normalizado_sin_acentos
+Jacagua Arriba,12501060600400,Jacagua Arriba,BARRIO/PARAJE,original
+jacagua arriba,12501060600400,Jacagua Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+La Furnia,12501060600500,La Furnia,BARRIO/PARAJE,original
+la furnia,12501060600500,La Furnia,BARRIO/PARAJE,normalizado_sin_acentos
+Las Tres Cruces,12501060600100,Las Tres Cruces,BARRIO/PARAJE,original
+las tres cruces,12501060600100,Las Tres Cruces,BARRIO/PARAJE,normalizado_sin_acentos
+Monte Adentro,12501060600300,Monte Adentro,BARRIO/PARAJE,original
+monte adentro,12501060600300,Monte Adentro,BARRIO/PARAJE,normalizado_sin_acentos
+Palmarito,12501060600700,Palmarito,BARRIO/PARAJE,original
+palmarito,12501060600700,Palmarito,BARRIO/PARAJE,normalizado_sin_acentos
+Quinigua,12501060600800,Quinigua,BARRIO/PARAJE,original
+quinigua,12501060600800,Quinigua,BARRIO/PARAJE,normalizado_sin_acentos
+Los Guineos,12501060900100,Los Guineos,BARRIO/PARAJE,original
+los guineos,12501060900100,Los Guineos,BARRIO/PARAJE,normalizado_sin_acentos
+Palmar Arriba,12501060900200,Palmar Arriba,BARRIO/PARAJE,original
+palmar arriba,12501060900200,Palmar Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+Palo Alto,12501060800100,Palo Alto,BARRIO/PARAJE,original
+palo alto,12501060800100,Palo Alto,BARRIO/PARAJE,normalizado_sin_acentos
+El Alto del Jamo,12501061100100,El Alto del Jamo,BARRIO/PARAJE,original
+el alto del jamo,12501061100100,El Alto del Jamo,BARRIO/PARAJE,normalizado_sin_acentos
+Los Arroyos de Salamanca,12501061100200,Los Arroyos de Salamanca,BARRIO/PARAJE,original
+los arroyos de salamanca,12501061100200,Los Arroyos de Salamanca,BARRIO/PARAJE,normalizado_sin_acentos
+Salamanca,12501061100300,Salamanca,BARRIO/PARAJE,original
+salamanca,12501061100300,Salamanca,BARRIO/PARAJE,normalizado_sin_acentos
+Los Cocos o San Francisco Abajo,12501060100200,Los Cocos o San Francisco Abajo,BARRIO/PARAJE,original
+los cocos o san francisco abajo,12501060100200,Los Cocos o San Francisco Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+Palmarito,12501060100300,Palmarito,BARRIO/PARAJE,original
+palmarito,12501060100300,Palmarito,BARRIO/PARAJE,normalizado_sin_acentos
+Quinigua,12501060100400,Quinigua,BARRIO/PARAJE,original
+quinigua,12501060100400,Quinigua,BARRIO/PARAJE,normalizado_sin_acentos
+San Francisco Arriba,12501060100100,San Francisco Arriba,BARRIO/PARAJE,original
+san francisco arriba,12501060100100,San Francisco Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+Callejón de los Sánchez,12501010200200,Callejón de los Sánchez,BARRIO/PARAJE,original
+callejon de los sanchez,12501010200200,Callejón de los Sánchez,BARRIO/PARAJE,normalizado_sin_acentos
+Los Campeches,12501010200100,Los Campeches,BARRIO/PARAJE,original
+los campeches,12501010200100,Los Campeches,BARRIO/PARAJE,normalizado_sin_acentos
+El Papayo,12501010300300,El Papayo,BARRIO/PARAJE,original
+el papayo,12501010300300,El Papayo,BARRIO/PARAJE,normalizado_sin_acentos
+La Noriega,12501010300200,La Noriega,BARRIO/PARAJE,original
+la noriega,12501010300200,La Noriega,BARRIO/PARAJE,normalizado_sin_acentos
+Quebrada Honda,12501010300100,Quebrada Honda,BARRIO/PARAJE,original
+quebrada honda,12501010300100,Quebrada Honda,BARRIO/PARAJE,normalizado_sin_acentos
+La Chichigua,12501010400100,La Chichigua,BARRIO/PARAJE,original
+la chichigua,12501010400100,La Chichigua,BARRIO/PARAJE,normalizado_sin_acentos
+La Herradura Abajo,12501010500100,La Herradura Abajo,BARRIO/PARAJE,original
+la herradura abajo,12501010500100,La Herradura Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+La Herradura Arriba,12501010500200,La Herradura Arriba,BARRIO/PARAJE,original
+la herradura arriba,12501010500200,La Herradura Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+Los Naranjos,12501010500300,Los Naranjos,BARRIO/PARAJE,original
+los naranjos,12501010500300,Los Naranjos,BARRIO/PARAJE,normalizado_sin_acentos
+La Cruz,12501010600100,La Cruz,BARRIO/PARAJE,original
+la cruz,12501010600100,La Cruz,BARRIO/PARAJE,normalizado_sin_acentos
+Las Charcas,12501010600200,Las Charcas,BARRIO/PARAJE,original
+las charcas,12501010600200,Las Charcas,BARRIO/PARAJE,normalizado_sin_acentos
+Las Charcas Abajo,12501010600300,Las Charcas Abajo,BARRIO/PARAJE,original
+las charcas abajo,12501010600300,Las Charcas Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+Don Pedro Abajo,12501010700300,Don Pedro Abajo,BARRIO/PARAJE,original
+don pedro abajo,12501010700300,Don Pedro Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+Don Pedro Arriba (Monte Peña),12501010700800,Don Pedro Arriba (Monte Peña),BARRIO/PARAJE,original
+don pedro arriba monte pena,12501010700800,Don Pedro Arriba (Monte Peña),BARRIO/PARAJE,normalizado_sin_acentos
+Kilómetro 4 1/2 (Antiguo Kilómetro 6),12501010700400,Kilómetro 4 1/2 (Antiguo Kilómetro 6),BARRIO/PARAJE,original
+kilometro 4 1 2 antiguo kilometro 6,12501010700400,Kilómetro 4 1/2 (Antiguo Kilómetro 6),BARRIO/PARAJE,normalizado_sin_acentos
+kilometro 4 i ii antiguo kilometro 6,12501010700400,Kilómetro 4 1/2 (Antiguo Kilómetro 6),BARRIO/PARAJE,digito->romano
+Kilómetro 5 1/2 (Antiguo Kilómetro 6 1/2),12501010700500,Kilómetro 5 1/2 (Antiguo Kilómetro 6 1/2),BARRIO/PARAJE,original
+kilometro 5 1 2 antiguo kilometro 6 1 2,12501010700500,Kilómetro 5 1/2 (Antiguo Kilómetro 6 1/2),BARRIO/PARAJE,normalizado_sin_acentos
+kilometro 5 i ii antiguo kilometro 6 i ii,12501010700500,Kilómetro 5 1/2 (Antiguo Kilómetro 6 1/2),BARRIO/PARAJE,digito->romano
+Kilómetro 6 1/2 (Antiguo Kilómetro 7),12501010700600,Kilómetro 6 1/2 (Antiguo Kilómetro 7),BARRIO/PARAJE,original
+kilometro 6 1 2 antiguo kilometro 7,12501010700600,Kilómetro 6 1/2 (Antiguo Kilómetro 7),BARRIO/PARAJE,normalizado_sin_acentos
+kilometro 6 i ii antiguo kilometro 7,12501010700600,Kilómetro 6 1/2 (Antiguo Kilómetro 7),BARRIO/PARAJE,digito->romano
+Los Cirises,12501010700700,Los Cirises,BARRIO/PARAJE,original
+los cirises,12501010700700,Los Cirises,BARRIO/PARAJE,normalizado_sin_acentos
+Monte Adentro Abajo o Las Aromas,12501010700200,Monte Adentro Abajo o Las Aromas,BARRIO/PARAJE,original
+monte adentro abajo o las aromas,12501010700200,Monte Adentro Abajo o Las Aromas,BARRIO/PARAJE,normalizado_sin_acentos
+Pontezuela Abajo,12501010700100,Pontezuela Abajo,BARRIO/PARAJE,original
+pontezuela abajo,12501010700100,Pontezuela Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+Bellaco,12501010801200,Bellaco,BARRIO/PARAJE,original
+bellaco,12501010801200,Bellaco,BARRIO/PARAJE,normalizado_sin_acentos
+Cuesta de Piedra,12501010801400,Cuesta de Piedra,BARRIO/PARAJE,original
+cuesta de piedra,12501010801400,Cuesta de Piedra,BARRIO/PARAJE,normalizado_sin_acentos
+El Arroyo,12501010801600,El Arroyo,BARRIO/PARAJE,original
+el arroyo,12501010801600,El Arroyo,BARRIO/PARAJE,normalizado_sin_acentos
+El Arroyo Arriba,12501010800900,El Arroyo Arriba,BARRIO/PARAJE,original
+el arroyo arriba,12501010800900,El Arroyo Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+El Caimito,12501010801700,El Caimito,BARRIO/PARAJE,original
+el caimito,12501010801700,El Caimito,BARRIO/PARAJE,normalizado_sin_acentos
+El Meso,12501010801100,El Meso,BARRIO/PARAJE,original
+el meso,12501010801100,El Meso,BARRIO/PARAJE,normalizado_sin_acentos
+Kilómetro 11,12501010801000,Kilómetro 11,BARRIO/PARAJE,original
+kilometro 11,12501010801000,Kilómetro 11,BARRIO/PARAJE,normalizado_sin_acentos
+La Cumbre,12501010800200,La Cumbre,BARRIO/PARAJE,original
+la cumbre,12501010800200,La Cumbre,BARRIO/PARAJE,normalizado_sin_acentos
+La Guama,12501010800100,La Guama,BARRIO/PARAJE,original
+la guama,12501010800100,La Guama,BARRIO/PARAJE,normalizado_sin_acentos
+La Jabilla,12501010800500,La Jabilla,BARRIO/PARAJE,original
+la jabilla,12501010800500,La Jabilla,BARRIO/PARAJE,normalizado_sin_acentos
+Los Higos,12501010800800,Los Higos,BARRIO/PARAJE,original
+los higos,12501010800800,Los Higos,BARRIO/PARAJE,normalizado_sin_acentos
+Palma Limpia,12501010800400,Palma Limpia,BARRIO/PARAJE,original
+palma limpia,12501010800400,Palma Limpia,BARRIO/PARAJE,normalizado_sin_acentos
+Palo Quemado,12501010801300,Palo Quemado,BARRIO/PARAJE,original
+palo quemado,12501010801300,Palo Quemado,BARRIO/PARAJE,normalizado_sin_acentos
+Puerto Rico,12501010800700,Puerto Rico,BARRIO/PARAJE,original
+puerto rico,12501010800700,Puerto Rico,BARRIO/PARAJE,normalizado_sin_acentos
+Pulido,12501010800300,Pulido,BARRIO/PARAJE,original
+pulido,12501010800300,Pulido,BARRIO/PARAJE,normalizado_sin_acentos
+Rancho Viejo,12501010801500,Rancho Viejo,BARRIO/PARAJE,original
+rancho viejo,12501010801500,Rancho Viejo,BARRIO/PARAJE,normalizado_sin_acentos
+rancho 5iejo,12501010801500,Rancho Viejo,BARRIO/PARAJE,romano->5
+rancho 6ejo,12501010801500,Rancho Viejo,BARRIO/PARAJE,romano->6
+Río Arriba,12501010800600,Río Arriba,BARRIO/PARAJE,original
+rio arriba,12501010800600,Río Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+Pontezuela Arriba,12501010900100,Pontezuela Arriba,BARRIO/PARAJE,original
+pontezuela arriba,12501010900100,Pontezuela Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+Altos de Rafey,12501010105100,Altos de Rafey,BARRIO/PARAJE,original
+altos de rafey,12501010105100,Altos de Rafey,BARRIO/PARAJE,normalizado_sin_acentos
+Altos de Vireya,12501010100500,Altos de Vireya,BARRIO/PARAJE,original
+altos de vireya,12501010100500,Altos de Vireya,BARRIO/PARAJE,normalizado_sin_acentos
+altos de 5ireya,12501010100500,Altos de Vireya,BARRIO/PARAJE,romano->5
+altos de 6reya,12501010100500,Altos de Vireya,BARRIO/PARAJE,romano->6
+Arboleda,12501010104200,Arboleda,BARRIO/PARAJE,original
+arboleda,12501010104200,Arboleda,BARRIO/PARAJE,normalizado_sin_acentos
+Arroyo Hondo Abajo,12501010103700,Arroyo Hondo Abajo,BARRIO/PARAJE,original
+arroyo hondo abajo,12501010103700,Arroyo Hondo Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+Arroyo Hondo Arriba,12501010103900,Arroyo Hondo Arriba,BARRIO/PARAJE,original
+arroyo hondo arriba,12501010103900,Arroyo Hondo Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+Baracoa,12501010100900,Baracoa,BARRIO/PARAJE,original
+baracoa,12501010100900,Baracoa,BARRIO/PARAJE,normalizado_sin_acentos
+Bella Vista,12501010101100,Bella Vista,BARRIO/PARAJE,original
+bella vista,12501010101100,Bella Vista,BARRIO/PARAJE,normalizado_sin_acentos
+bella 5ista,12501010101100,Bella Vista,BARRIO/PARAJE,romano->5
+bella 6sta,12501010101100,Bella Vista,BARRIO/PARAJE,romano->6
+Buena Vista,12501010104800,Buena Vista,BARRIO/PARAJE,original
+buena vista,12501010104800,Buena Vista,BARRIO/PARAJE,normalizado_sin_acentos
+buena 5ista,12501010104800,Buena Vista,BARRIO/PARAJE,romano->5
+buena 6sta,12501010104800,Buena Vista,BARRIO/PARAJE,romano->6
+Buenos Aires,12501010102200,Buenos Aires,BARRIO/PARAJE,original
+buenos aires,12501010102200,Buenos Aires,BARRIO/PARAJE,normalizado_sin_acentos
+Centro de la Ciudad,12501010101600,Centro de la Ciudad,BARRIO/PARAJE,original
+centro de la ciudad,12501010101600,Centro de la Ciudad,BARRIO/PARAJE,normalizado_sin_acentos
+El Dorado,12501010104300,El Dorado,BARRIO/PARAJE,original
+el dorado,12501010104300,El Dorado,BARRIO/PARAJE,normalizado_sin_acentos
+El Ensueño,12501010102800,El Ensueño,BARRIO/PARAJE,original
+el ensueno,12501010102800,El Ensueño,BARRIO/PARAJE,normalizado_sin_acentos
+Ensanche Bermúdez,12501010100700,Ensanche Bermúdez,BARRIO/PARAJE,original
+ensanche bermudez,12501010100700,Ensanche Bermúdez,BARRIO/PARAJE,normalizado_sin_acentos
+ens bermudez,12501010100700,Ensanche Bermúdez,BARRIO/PARAJE,ensanche->ens
+ens. bermudez,12501010100700,Ensanche Bermúdez,BARRIO/PARAJE,ensanche->ens.
+Ensanche Bolívar,12501010101800,Ensanche Bolívar,BARRIO/PARAJE,original
+ensanche bolivar,12501010101800,Ensanche Bolívar,BARRIO/PARAJE,normalizado_sin_acentos
+ens bolivar,12501010101800,Ensanche Bolívar,BARRIO/PARAJE,ensanche->ens
+ens. bolivar,12501010101800,Ensanche Bolívar,BARRIO/PARAJE,ensanche->ens.
+Ensanche Libertad,12501010100400,Ensanche Libertad,BARRIO/PARAJE,original
+ensanche libertad,12501010100400,Ensanche Libertad,BARRIO/PARAJE,normalizado_sin_acentos
+ens libertad,12501010100400,Ensanche Libertad,BARRIO/PARAJE,ensanche->ens
+ens. libertad,12501010100400,Ensanche Libertad,BARRIO/PARAJE,ensanche->ens.
+Espaillat,12501010100600,Espaillat,BARRIO/PARAJE,original
+espaillat,12501010100600,Espaillat,BARRIO/PARAJE,normalizado_sin_acentos
+Gregorio Luperón,12501010102300,Gregorio Luperón,BARRIO/PARAJE,original
+gregorio luperon,12501010102300,Gregorio Luperón,BARRIO/PARAJE,normalizado_sin_acentos
+Gurabo,12501010103500,Gurabo,BARRIO/PARAJE,original
+gurabo,12501010103500,Gurabo,BARRIO/PARAJE,normalizado_sin_acentos
+Hato Mayor,12501010104000,Hato Mayor,BARRIO/PARAJE,original
+hato mayor,12501010104000,Hato Mayor,BARRIO/PARAJE,normalizado_sin_acentos
+Hoya del Caimito,12501010103600,Hoya del Caimito,BARRIO/PARAJE,original
+hoya del caimito,12501010103600,Hoya del Caimito,BARRIO/PARAJE,normalizado_sin_acentos
+Jardines del Este,12501010104100,Jardines del Este,BARRIO/PARAJE,original
+jardines del este,12501010104100,Jardines del Este,BARRIO/PARAJE,normalizado_sin_acentos
+La Barranquita,12501010104600,La Barranquita,BARRIO/PARAJE,original
+la barranquita,12501010104600,La Barranquita,BARRIO/PARAJE,normalizado_sin_acentos
+La Fardiquera,12501010104700,La Fardiquera,BARRIO/PARAJE,original
+la fardiquera,12501010104700,La Fardiquera,BARRIO/PARAJE,normalizado_sin_acentos
+La Herradura,12501010104500,La Herradura,BARRIO/PARAJE,original
+la herradura,12501010104500,La Herradura,BARRIO/PARAJE,normalizado_sin_acentos
+La Joya,12501010101000,La Joya,BARRIO/PARAJE,original
+la joya,12501010101000,La Joya,BARRIO/PARAJE,normalizado_sin_acentos
+La Otra Banda,12501010100800,La Otra Banda,BARRIO/PARAJE,original
+la otra banda,12501010100800,La Otra Banda,BARRIO/PARAJE,normalizado_sin_acentos
+La Terraza,12501010105300,La Terraza,BARRIO/PARAJE,original
+la terraza,12501010105300,La Terraza,BARRIO/PARAJE,normalizado_sin_acentos
+La Trinitaria,12501010102600,La Trinitaria,BARRIO/PARAJE,original
+la trinitaria,12501010102600,La Trinitaria,BARRIO/PARAJE,normalizado_sin_acentos
+La Yagüita de Pastor,12501010101300,La Yagüita de Pastor,BARRIO/PARAJE,original
+la yaguita de pastor,12501010101300,La Yagüita de Pastor,BARRIO/PARAJE,normalizado_sin_acentos
+La Zurza,12501010102700,La Zurza,BARRIO/PARAJE,original
+la zurza,12501010102700,La Zurza,BARRIO/PARAJE,normalizado_sin_acentos
+Las Antillas,12501010104900,Las Antillas,BARRIO/PARAJE,original
+las antillas,12501010104900,Las Antillas,BARRIO/PARAJE,normalizado_sin_acentos
+Las Colinas,12501010102000,Las Colinas,BARRIO/PARAJE,original
+las colinas,12501010102000,Las Colinas,BARRIO/PARAJE,normalizado_sin_acentos
+Los Cerros de Gurabo,12501010103300,Los Cerros de Gurabo,BARRIO/PARAJE,original
+los cerros de gurabo,12501010103300,Los Cerros de Gurabo,BARRIO/PARAJE,normalizado_sin_acentos
+Los Ciruelitos,12501010101900,Los Ciruelitos,BARRIO/PARAJE,original
+los ciruelitos,12501010101900,Los Ciruelitos,BARRIO/PARAJE,normalizado_sin_acentos
+Los Jardines Metropolitanos,12501010102500,Los Jardines Metropolitanos,BARRIO/PARAJE,original
+los jardines metropolitanos,12501010102500,Los Jardines Metropolitanos,BARRIO/PARAJE,normalizado_sin_acentos
+Los Jazmines,12501010101400,Los Jazmines,BARRIO/PARAJE,original
+los jazmines,12501010101400,Los Jazmines,BARRIO/PARAJE,normalizado_sin_acentos
+Los Morán,12501010105000,Los Morán,BARRIO/PARAJE,original
+los moran,12501010105000,Los Morán,BARRIO/PARAJE,normalizado_sin_acentos
+Los Rieles,12501010104400,Los Rieles,BARRIO/PARAJE,original
+los rieles,12501010104400,Los Rieles,BARRIO/PARAJE,normalizado_sin_acentos
+Los Salados,12501010100300,Los Salados,BARRIO/PARAJE,original
+los salados,12501010100300,Los Salados,BARRIO/PARAJE,normalizado_sin_acentos
+Los Santos,12501010105500,Los Santos,BARRIO/PARAJE,original
+los santos,12501010105500,Los Santos,BARRIO/PARAJE,normalizado_sin_acentos
+Los Álamos,12501010103800,Los Álamos,BARRIO/PARAJE,original
+los alamos,12501010103800,Los Álamos,BARRIO/PARAJE,normalizado_sin_acentos
+Mejoramiento Social,12501010102400,Mejoramiento Social,BARRIO/PARAJE,original
+mejoramiento social,12501010102400,Mejoramiento Social,BARRIO/PARAJE,normalizado_sin_acentos
+Nibaje,12501010101500,Nibaje,BARRIO/PARAJE,original
+nibaje,12501010101500,Nibaje,BARRIO/PARAJE,normalizado_sin_acentos
+Parque Metropolitano de Santiago,12501010100100,Parque Metropolitano de Santiago,BARRIO/PARAJE,original
+parque metropolitano de santiago,12501010100100,Parque Metropolitano de Santiago,BARRIO/PARAJE,normalizado_sin_acentos
+Pekín,12501010102900,Pekín,BARRIO/PARAJE,original
+pekin,12501010102900,Pekín,BARRIO/PARAJE,normalizado_sin_acentos
+Peralta,12501010101200,Peralta,BARRIO/PARAJE,original
+peralta,12501010101200,Peralta,BARRIO/PARAJE,normalizado_sin_acentos
+Pontezuela al Medio,12501010100200,Pontezuela al Medio,BARRIO/PARAJE,original
+pontezuela al medio,12501010100200,Pontezuela al Medio,BARRIO/PARAJE,normalizado_sin_acentos
+Pueblo Nuevo,12501010101700,Pueblo Nuevo,BARRIO/PARAJE,original
+pueblo nuevo,12501010101700,Pueblo Nuevo,BARRIO/PARAJE,normalizado_sin_acentos
+Reparto Consuelo,12501010103400,Reparto Consuelo,BARRIO/PARAJE,original
+reparto consuelo,12501010103400,Reparto Consuelo,BARRIO/PARAJE,normalizado_sin_acentos
+rep consuelo,12501010103400,Reparto Consuelo,BARRIO/PARAJE,reparto->rep
+rep. consuelo,12501010103400,Reparto Consuelo,BARRIO/PARAJE,reparto->rep.
+Reparto Universitario,12501010103000,Reparto Universitario,BARRIO/PARAJE,original
+reparto universitario,12501010103000,Reparto Universitario,BARRIO/PARAJE,normalizado_sin_acentos
+rep universitario,12501010103000,Reparto Universitario,BARRIO/PARAJE,reparto->rep
+rep. universitario,12501010103000,Reparto Universitario,BARRIO/PARAJE,reparto->rep.
+Reparto del Este,12501010103200,Reparto del Este,BARRIO/PARAJE,original
+reparto del este,12501010103200,Reparto del Este,BARRIO/PARAJE,normalizado_sin_acentos
+rep del este,12501010103200,Reparto del Este,BARRIO/PARAJE,reparto->rep
+rep. del este,12501010103200,Reparto del Este,BARRIO/PARAJE,reparto->rep.
+Rincón Largo,12501010105600,Rincón Largo,BARRIO/PARAJE,original
+rincon largo,12501010105600,Rincón Largo,BARRIO/PARAJE,normalizado_sin_acentos
+Urbanización Henríquez,12501010105400,Urbanización Henríquez,BARRIO/PARAJE,original
+urbanizacion henriquez,12501010105400,Urbanización Henríquez,BARRIO/PARAJE,normalizado_sin_acentos
+urb henriquez,12501010105400,Urbanización Henríquez,BARRIO/PARAJE,urbanizacion->urb
+urb. henriquez,12501010105400,Urbanización Henríquez,BARRIO/PARAJE,urbanizacion->urb.
+Urbanización los Reyes,12501010102100,Urbanización los Reyes,BARRIO/PARAJE,original
+urbanizacion los reyes,12501010102100,Urbanización los Reyes,BARRIO/PARAJE,normalizado_sin_acentos
+urb los reyes,12501010102100,Urbanización los Reyes,BARRIO/PARAJE,urbanizacion->urb
+urb. los reyes,12501010102100,Urbanización los Reyes,BARRIO/PARAJE,urbanizacion->urb.
+Villa Olga,12501010103100,Villa Olga,BARRIO/PARAJE,original
+villa olga,12501010103100,Villa Olga,BARRIO/PARAJE,normalizado_sin_acentos
+5illa olga,12501010103100,Villa Olga,BARRIO/PARAJE,romano->5
+6lla olga,12501010103100,Villa Olga,BARRIO/PARAJE,romano->6
+Villa Olímpica,12501010105700,Villa Olímpica,BARRIO/PARAJE,original
+villa olimpica,12501010105700,Villa Olímpica,BARRIO/PARAJE,normalizado_sin_acentos
+5illa olimpica,12501010105700,Villa Olímpica,BARRIO/PARAJE,romano->5
+6lla olimpica,12501010105700,Villa Olímpica,BARRIO/PARAJE,romano->6
+Zona Industrial,12501010105200,Zona Industrial,BARRIO/PARAJE,original
+zona industrial,12501010105200,Zona Industrial,BARRIO/PARAJE,normalizado_sin_acentos
+zona 1ndustrial,12501010105200,Zona Industrial,BARRIO/PARAJE,romano->1
+Área Monumental,12501010105800,Área Monumental,BARRIO/PARAJE,original
+area monumental,12501010105800,Área Monumental,BARRIO/PARAJE,normalizado_sin_acentos
+El Ingenio Abajo,12501080200600,El Ingenio Abajo,BARRIO/PARAJE,original
+el ingenio abajo,12501080200600,El Ingenio Abajo,BARRIO/PARAJE,normalizado_sin_acentos
+el 1ngenio abajo,12501080200600,El Ingenio Abajo,BARRIO/PARAJE,romano->1
+El Ingenio Arriba,12501080200700,El Ingenio Arriba,BARRIO/PARAJE,original
+el ingenio arriba,12501080200700,El Ingenio Arriba,BARRIO/PARAJE,normalizado_sin_acentos
+el 1ngenio arriba,12501080200700,El Ingenio Arriba,BARRIO/PARAJE,romano->1
+El Progreso (Villa Progreso),12501080200300,El Progreso (Villa Progreso),BARRIO/PARAJE,original
+el progreso villa progreso,12501080200300,El Progreso (Villa Progreso),BARRIO/PARAJE,normalizado_sin_acentos
+el progreso 5illa progreso,12501080200300,El Progreso (Villa Progreso),BARRIO/PARAJE,romano->5
+el progreso 6lla progreso,12501080200300,El Progreso (Villa Progreso),BARRIO/PARAJE,romano->6
+La Cacata,12501080200800,La Cacata,BARRIO/PARAJE,original
+la cacata,12501080200800,La Cacata,BARRIO/PARAJE,normalizado_sin_acentos
+La Emboscada,12501080200400,La Emboscada,BARRIO/PARAJE,original
+la emboscada,12501080200400,La Emboscada,BARRIO/PARAJE,normalizado_sin_acentos
+Mejía,12501080200500,Mejía,BARRIO/PARAJE,original
+mejia,12501080200500,Mejía,BARRIO/PARAJE,normalizado_sin_acentos
+Parada 7,12501080200100,Parada 7,BARRIO/PARAJE,original
+parada 7,12501080200100,Parada 7,BARRIO/PARAJE,normalizado_sin_acentos
+San Miguel,12501080200200,San Miguel,BARRIO/PARAJE,original
+san miguel,12501080200200,San Miguel,BARRIO/PARAJE,normalizado_sin_acentos
+Cienfuegos Central,12501080100100,Cienfuegos Central,BARRIO/PARAJE,original
+cienfuegos central,12501080100100,Cienfuegos Central,BARRIO/PARAJE,normalizado_sin_acentos
+Monte Rico,12501080100200,Monte Rico,BARRIO/PARAJE,original
+monte rico,12501080100200,Monte Rico,BARRIO/PARAJE,normalizado_sin_acentos
+,SD-DN
+,SD-DN
+,SD-SDE
+,SD-SDE
+,SD-SDN
+,SD-SDN
+,SD-SDO
+,SD-SDO
+,SD-BOCA_CHICA
+,SD-HAINA
+,SD-SAN_CRISTOBAL
+,SD-SAN_CRISTOBAL
+,SD-DN

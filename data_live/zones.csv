@@ -1,0 +1,232 @@
+barrio,alias_comunes,zona_operativa,distrito_municipal_nombre,seccion_nombre,es_zona_urbana,codigo_sin_region,codigo_con_region,ciudad
+Barceló,,OESTE,Hato del Yaque (DM),El Flúmer,False,2501070400200,12501070400200,SANTIAGO
+El Flúmer,,OESTE,Hato del Yaque (DM),El Flúmer,False,2501070400100,12501070400100,SANTIAGO
+El Muro,,OESTE,Hato del Yaque (DM),El Flúmer,False,2501070400300,12501070400300,SANTIAGO
+El Salao,,OESTE,Hato del Yaque (DM),Guayacanal,False,2501070500300,12501070500300,SANTIAGO
+Finca de Aciba,,OESTE,Hato del Yaque (DM),Guayacanal,False,2501070500200,12501070500200,SANTIAGO
+Guayacanal,,OESTE,Hato del Yaque (DM),Guayacanal,False,2501070500100,12501070500100,SANTIAGO
+Hato del Yaque Abajo,,OESTE,Hato del Yaque (DM),Hato del Yaque,False,2501070200200,12501070200200,SANTIAGO
+San Antonio,,OESTE,Hato del Yaque (DM),Hato del Yaque,False,2501070200100,12501070200100,SANTIAGO
+Villa Tabacalera,,OESTE,Hato del Yaque (DM),Hato del Yaque,False,2501070200300,12501070200300,SANTIAGO
+El Portón,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070100100,12501070100100,SANTIAGO
+El Tamarindo,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070100200,12501070100200,SANTIAGO
+Ensanche Hermanas Mirabal,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070100300,12501070100300,SANTIAGO
+La Mina,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070100400,12501070100400,SANTIAGO
+La Paz,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070100500,12501070100500,SANTIAGO
+La Rinconada,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070100600,12501070100600,SANTIAGO
+Los Jiménez,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070100700,12501070100700,SANTIAGO
+Mateo Pelón,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070101400,12501070101400,SANTIAGO
+Monseñor Eliseo Pérez,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070100800,12501070100800,SANTIAGO
+Praderas del Yaque,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070100900,12501070100900,SANTIAGO
+San Antonio,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070101000,12501070101000,SANTIAGO
+Urbanización Grullón,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070101100,12501070101100,SANTIAGO
+Villa Fátima,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070101200,12501070101200,SANTIAGO
+Villa Progreso,,OESTE,Hato del Yaque (DM),Hato del Yaque (Zona urbana),True,2501070101300,12501070101300,SANTIAGO
+Villa Bao Abajo,,OESTE,Hato del Yaque (DM),Villa Bao,False,2501070300200,12501070300200,SANTIAGO
+Villa Bao Arriba,,OESTE,Hato del Yaque (DM),Villa Bao,False,2501070300100,12501070300100,SANTIAGO
+Baitoa Clara,,ESTE,La Canela (DM),Hatillo San Lorenzo,False,2501050200200,12501050200200,SANTIAGO
+Capilla,,ESTE,La Canela (DM),Hatillo San Lorenzo,False,2501050200800,12501050200800,SANTIAGO
+El Túnel,,ESTE,La Canela (DM),Hatillo San Lorenzo,False,2501050201000,12501050201000,SANTIAGO
+Hatillo San Lorenzo,,ESTE,La Canela (DM),Hatillo San Lorenzo,False,2501050200100,12501050200100,SANTIAGO
+Los Cerritos,,ESTE,La Canela (DM),Hatillo San Lorenzo,False,2501050200300,12501050200300,SANTIAGO
+Piedra Grande o Gorda,,ESTE,La Canela (DM),Hatillo San Lorenzo,False,2501050200900,12501050200900,SANTIAGO
+Platanal Abajo,,ESTE,La Canela (DM),Hatillo San Lorenzo,False,2501050200600,12501050200600,SANTIAGO
+Platanal Adentro,,ESTE,La Canela (DM),Hatillo San Lorenzo,False,2501050200400,12501050200400,SANTIAGO
+Platanal Afuera o Arriba,,ESTE,La Canela (DM),Hatillo San Lorenzo,False,2501050200500,12501050200500,SANTIAGO
+Platanal La Joya,,ESTE,La Canela (DM),Hatillo San Lorenzo,False,2501050200700,12501050200700,SANTIAGO
+Canela Abajo,,ESTE,La Canela (DM),La Canela (Zona urbana),True,2501050100100,12501050100100,SANTIAGO
+Canela Arriba o Centro del Pueblo,,ESTE,La Canela (DM),La Canela (Zona urbana),True,2501050100300,12501050100300,SANTIAGO
+Nuevo,,ESTE,La Canela (DM),La Canela (Zona urbana),True,2501050100200,12501050100200,SANTIAGO
+Cuesta Arena,,ESTE,La Canela (DM),Sabana Grande de Batey I,False,2501050300200,12501050300200,SANTIAGO
+Los Almácigos,,ESTE,La Canela (DM),Sabana Grande de Batey I,False,2501050300300,12501050300300,SANTIAGO
+Sabana Grande de Batey I,,ESTE,La Canela (DM),Sabana Grande de Batey I,False,2501050300100,12501050300100,SANTIAGO
+Alto Gordo,,NORTE,Pedro García (DM),La Auyama,False,2501020202400,12501020202400,SANTIAGO
+Alto de Cedro,,NORTE,Pedro García (DM),La Auyama,False,2501020203100,12501020203100,SANTIAGO
+Arroyo Ancho,,NORTE,Pedro García (DM),La Auyama,False,2501020201700,12501020201700,SANTIAGO
+Arroyo Prieto,,NORTE,Pedro García (DM),La Auyama,False,2501020201100,12501020201100,SANTIAGO
+Cayas Quemadas,,NORTE,Pedro García (DM),La Auyama,False,2501020200700,12501020200700,SANTIAGO
+El Congo,,NORTE,Pedro García (DM),La Auyama,False,2501020201500,12501020201500,SANTIAGO
+El Coral,,NORTE,Pedro García (DM),La Auyama,False,2501020200600,12501020200600,SANTIAGO
+El Hoyazo,,NORTE,Pedro García (DM),La Auyama,False,2501020200100,12501020200100,SANTIAGO
+El Maizal,,NORTE,Pedro García (DM),La Auyama,False,2501020202800,12501020202800,SANTIAGO
+El Piñón,,NORTE,Pedro García (DM),La Auyama,False,2501020201300,12501020201300,SANTIAGO
+El Puerto,,NORTE,Pedro García (DM),La Auyama,False,2501020200400,12501020200400,SANTIAGO
+El Ribón,,NORTE,Pedro García (DM),La Auyama,False,2501020202300,12501020202300,SANTIAGO
+La Canasta,,NORTE,Pedro García (DM),La Auyama,False,2501020200800,12501020200800,SANTIAGO
+La Catalina,,NORTE,Pedro García (DM),La Auyama,False,2501020201600,12501020201600,SANTIAGO
+La Finca,,NORTE,Pedro García (DM),La Auyama,False,2501020202500,12501020202500,SANTIAGO
+La Guama,,NORTE,Pedro García (DM),La Auyama,False,2501020201800,12501020201800,SANTIAGO
+La Guamita,,NORTE,Pedro García (DM),La Auyama,False,2501020202600,12501020202600,SANTIAGO
+La Guázara,,NORTE,Pedro García (DM),La Auyama,False,2501020202900,12501020202900,SANTIAGO
+La Yallita,,NORTE,Pedro García (DM),La Auyama,False,2501020201900,12501020201900,SANTIAGO
+Las Auyamas,,NORTE,Pedro García (DM),La Auyama,False,2501020202100,12501020202100,SANTIAGO
+Las Caobas,,NORTE,Pedro García (DM),La Auyama,False,2501020201200,12501020201200,SANTIAGO
+Las Cayas,,NORTE,Pedro García (DM),La Auyama,False,2501020202700,12501020202700,SANTIAGO
+Lomas Frías,,NORTE,Pedro García (DM),La Auyama,False,2501020201400,12501020201400,SANTIAGO
+Los Bueyes,,NORTE,Pedro García (DM),La Auyama,False,2501020200200,12501020200200,SANTIAGO
+Los Lirios,,NORTE,Pedro García (DM),La Auyama,False,2501020200500,12501020200500,SANTIAGO
+Los Mates,,NORTE,Pedro García (DM),La Auyama,False,2501020202000,12501020202000,SANTIAGO
+Los Naranjos,,NORTE,Pedro García (DM),La Auyama,False,2501020200900,12501020200900,SANTIAGO
+Los Ramones,,NORTE,Pedro García (DM),La Auyama,False,2501020202200,12501020202200,SANTIAGO
+Los Rincones,,NORTE,Pedro García (DM),La Auyama,False,2501020203000,12501020203000,SANTIAGO
+Piedras Azules Abajo,,NORTE,Pedro García (DM),La Auyama,False,2501020200300,12501020200300,SANTIAGO
+Piedras Azules Arriba,,NORTE,Pedro García (DM),La Auyama,False,2501020201000,12501020201000,SANTIAGO
+Centro del Pueblo,,NORTE,Pedro García (DM),Pedro García (Zona urbana),True,2501020100200,12501020100200,SANTIAGO
+El Play,,NORTE,Pedro García (DM),Pedro García (Zona urbana),True,2501020100100,12501020100100,SANTIAGO
+La Altagracia,,NORTE,Pedro García (DM),Pedro García (Zona urbana),True,2501020100400,12501020100400,SANTIAGO
+Las Mercedes,,NORTE,Pedro García (DM),Pedro García (Zona urbana),True,2501020100300,12501020100300,SANTIAGO
+El Aguacate de Jacagua,,OESTE,San Francisco de Jacagua (DM),El Aguacate,False,2501060700100,12501060700100,SANTIAGO
+La Calabacita,,OESTE,San Francisco de Jacagua (DM),El Aguacate,False,2501060700200,12501060700200,SANTIAGO
+Cuesta de Quinigua,,OESTE,San Francisco de Jacagua (DM),El Ranchito Piche,False,2501060500600,12501060500600,SANTIAGO
+El Ranchito,,OESTE,San Francisco de Jacagua (DM),El Ranchito Piche,False,2501060500400,12501060500400,SANTIAGO
+La Guazumita,,OESTE,San Francisco de Jacagua (DM),El Ranchito Piche,False,2501060500200,12501060500200,SANTIAGO
+La Hondura,,OESTE,San Francisco de Jacagua (DM),El Ranchito Piche,False,2501060500700,12501060500700,SANTIAGO
+Loma de Sabana,,OESTE,San Francisco de Jacagua (DM),El Ranchito Piche,False,2501060500500,12501060500500,SANTIAGO
+Los Manantiales,,OESTE,San Francisco de Jacagua (DM),El Ranchito Piche,False,2501060500300,12501060500300,SANTIAGO
+Piche,,OESTE,San Francisco de Jacagua (DM),El Ranchito Piche,False,2501060500100,12501060500100,SANTIAGO
+Auqueyes,,OESTE,San Francisco de Jacagua (DM),Jacagua Adentro,False,2501060200200,12501060200200,SANTIAGO
+El Buzo,,OESTE,San Francisco de Jacagua (DM),Jacagua Adentro,False,2501060200400,12501060200400,SANTIAGO
+El Níspero,,OESTE,San Francisco de Jacagua (DM),Jacagua Adentro,False,2501060200700,12501060200700,SANTIAGO
+El Play,,OESTE,San Francisco de Jacagua (DM),Jacagua Adentro,False,2501060200600,12501060200600,SANTIAGO
+Jacagua Adentro,,OESTE,San Francisco de Jacagua (DM),Jacagua Adentro,False,2501060200500,12501060200500,SANTIAGO
+La Búcara,,OESTE,San Francisco de Jacagua (DM),Jacagua Adentro,False,2501060200100,12501060200100,SANTIAGO
+La Tinaja,,OESTE,San Francisco de Jacagua (DM),Jacagua Adentro,False,2501060200800,12501060200800,SANTIAGO
+Loma de Agua Honda,,OESTE,San Francisco de Jacagua (DM),Jacagua Adentro,False,2501060200300,12501060200300,SANTIAGO
+Jacagua Abajo,,OESTE,San Francisco de Jacagua (DM),Jacagua al Medio,False,2501060300100,12501060300100,SANTIAGO
+Jacagua al Medio,,OESTE,San Francisco de Jacagua (DM),Jacagua al Medio,False,2501060300200,12501060300200,SANTIAGO
+La Playa,,OESTE,San Francisco de Jacagua (DM),Jacagua al Medio,False,2501060300300,12501060300300,SANTIAGO
+La Ciénaga,,OESTE,San Francisco de Jacagua (DM),La Ciénaga,False,2501060400100,12501060400100,SANTIAGO
+Los Tocones,,OESTE,San Francisco de Jacagua (DM),La Ciénaga,False,2501060400200,12501060400200,SANTIAGO
+La Delgada,,OESTE,San Francisco de Jacagua (DM),La Delgada,False,2501061000100,12501061000100,SANTIAGO
+La Delgada Arriba,,OESTE,San Francisco de Jacagua (DM),La Delgada,False,2501061000200,12501061000200,SANTIAGO
+El Buzo,,OESTE,San Francisco de Jacagua (DM),Las Tres Cruces,False,2501060600600,12501060600600,SANTIAGO
+Jacagua,,OESTE,San Francisco de Jacagua (DM),Las Tres Cruces,False,2501060600200,12501060600200,SANTIAGO
+Jacagua Arriba,,OESTE,San Francisco de Jacagua (DM),Las Tres Cruces,False,2501060600400,12501060600400,SANTIAGO
+La Furnia,,OESTE,San Francisco de Jacagua (DM),Las Tres Cruces,False,2501060600500,12501060600500,SANTIAGO
+Las Tres Cruces,,OESTE,San Francisco de Jacagua (DM),Las Tres Cruces,False,2501060600100,12501060600100,SANTIAGO
+Monte Adentro,,OESTE,San Francisco de Jacagua (DM),Las Tres Cruces,False,2501060600300,12501060600300,SANTIAGO
+Palmarito,,OESTE,San Francisco de Jacagua (DM),Las Tres Cruces,False,2501060600700,12501060600700,SANTIAGO
+Quinigua,,OESTE,San Francisco de Jacagua (DM),Las Tres Cruces,False,2501060600800,12501060600800,SANTIAGO
+Los Guineos,,OESTE,San Francisco de Jacagua (DM),Los Guineos,False,2501060900100,12501060900100,SANTIAGO
+Palmar Arriba,,OESTE,San Francisco de Jacagua (DM),Los Guineos,False,2501060900200,12501060900200,SANTIAGO
+Palo Alto,,OESTE,San Francisco de Jacagua (DM),Palo Alto,False,2501060800100,12501060800100,SANTIAGO
+El Alto del Jamo,,OESTE,San Francisco de Jacagua (DM),Salamanca,False,2501061100100,12501061100100,SANTIAGO
+Los Arroyos de Salamanca,,OESTE,San Francisco de Jacagua (DM),Salamanca,False,2501061100200,12501061100200,SANTIAGO
+Salamanca,,OESTE,San Francisco de Jacagua (DM),Salamanca,False,2501061100300,12501061100300,SANTIAGO
+Los Cocos o San Francisco Abajo,,OESTE,San Francisco de Jacagua (DM),San Francisco de Jacagua (Zona urbana),True,2501060100200,12501060100200,SANTIAGO
+Palmarito,,OESTE,San Francisco de Jacagua (DM),San Francisco de Jacagua (Zona urbana),True,2501060100300,12501060100300,SANTIAGO
+Quinigua,,OESTE,San Francisco de Jacagua (DM),San Francisco de Jacagua (Zona urbana),True,2501060100400,12501060100400,SANTIAGO
+San Francisco Arriba,,OESTE,San Francisco de Jacagua (DM),San Francisco de Jacagua (Zona urbana),True,2501060100100,12501060100100,SANTIAGO
+Callejón de los Sánchez,,OESTE,Santiago,El Ingenio Abajo,False,2501010200200,12501010200200,SANTIAGO
+Los Campeches,,OESTE,Santiago,El Ingenio Abajo,False,2501010200100,12501010200100,SANTIAGO
+El Papayo,,SUR,Santiago,El Papayo,False,2501010300300,12501010300300,SANTIAGO
+La Noriega,,SUR,Santiago,El Papayo,False,2501010300200,12501010300200,SANTIAGO
+Quebrada Honda,,SUR,Santiago,El Papayo,False,2501010300100,12501010300100,SANTIAGO
+La Chichigua,,NORTE,Santiago,Gurabo Abajo,False,2501010400100,12501010400100,SANTIAGO
+La Herradura Abajo,,OESTE,Santiago,La Herradura,False,2501010500100,12501010500100,SANTIAGO
+La Herradura Arriba,,OESTE,Santiago,La Herradura,False,2501010500200,12501010500200,SANTIAGO
+Los Naranjos,,OESTE,Santiago,La Herradura,False,2501010500300,12501010500300,SANTIAGO
+La Cruz,,SUR,Santiago,Las Charcas,False,2501010600100,12501010600100,SANTIAGO
+Las Charcas,,SUR,Santiago,Las Charcas,False,2501010600200,12501010600200,SANTIAGO
+Las Charcas Abajo,,SUR,Santiago,Las Charcas,False,2501010600300,12501010600300,SANTIAGO
+Don Pedro Abajo,,ESTE,Santiago,Monte Adentro Abajo,False,2501010700300,12501010700300,SANTIAGO
+Don Pedro Arriba (Monte Peña),,ESTE,Santiago,Monte Adentro Abajo,False,2501010700800,12501010700800,SANTIAGO
+Kilómetro 4 1/2 (Antiguo Kilómetro 6),,NORTE,Santiago,Monte Adentro Abajo,False,2501010700400,12501010700400,SANTIAGO
+Kilómetro 5 1/2 (Antiguo Kilómetro 6 1/2),,NORTE,Santiago,Monte Adentro Abajo,False,2501010700500,12501010700500,SANTIAGO
+Kilómetro 6 1/2 (Antiguo Kilómetro 7),,NORTE,Santiago,Monte Adentro Abajo,False,2501010700600,12501010700600,SANTIAGO
+Los Cirises,,NORTE,Santiago,Monte Adentro Abajo,False,2501010700700,12501010700700,SANTIAGO
+Monte Adentro Abajo o Las Aromas,,NORTE,Santiago,Monte Adentro Abajo,False,2501010700200,12501010700200,SANTIAGO
+Pontezuela Abajo,,ESTE,Santiago,Monte Adentro Abajo,False,2501010700100,12501010700100,SANTIAGO
+Bellaco,,NORTE,Santiago,Palo Quemado,False,2501010801200,12501010801200,SANTIAGO
+Cuesta de Piedra,,NORTE,Santiago,Palo Quemado,False,2501010801400,12501010801400,SANTIAGO
+El Arroyo,,NORTE,Santiago,Palo Quemado,False,2501010801600,12501010801600,SANTIAGO
+El Arroyo Arriba,,NORTE,Santiago,Palo Quemado,False,2501010800900,12501010800900,SANTIAGO
+El Caimito,,NORTE,Santiago,Palo Quemado,False,2501010801700,12501010801700,SANTIAGO
+El Meso,,NORTE,Santiago,Palo Quemado,False,2501010801100,12501010801100,SANTIAGO
+Kilómetro 11,,NORTE,Santiago,Palo Quemado,False,2501010801000,12501010801000,SANTIAGO
+La Cumbre,,NORTE,Santiago,Palo Quemado,False,2501010800200,12501010800200,SANTIAGO
+La Guama,,NORTE,Santiago,Palo Quemado,False,2501010800100,12501010800100,SANTIAGO
+La Jabilla,,NORTE,Santiago,Palo Quemado,False,2501010800500,12501010800500,SANTIAGO
+Los Higos,,NORTE,Santiago,Palo Quemado,False,2501010800800,12501010800800,SANTIAGO
+Palma Limpia,,NORTE,Santiago,Palo Quemado,False,2501010800400,12501010800400,SANTIAGO
+Palo Quemado,,NORTE,Santiago,Palo Quemado,False,2501010801300,12501010801300,SANTIAGO
+Puerto Rico,,NORTE,Santiago,Palo Quemado,False,2501010800700,12501010800700,SANTIAGO
+Pulido,,NORTE,Santiago,Palo Quemado,False,2501010800300,12501010800300,SANTIAGO
+Rancho Viejo,,NORTE,Santiago,Palo Quemado,False,2501010801500,12501010801500,SANTIAGO
+Río Arriba,,NORTE,Santiago,Palo Quemado,False,2501010800600,12501010800600,SANTIAGO
+Pontezuela Arriba,,ESTE,Santiago,Pontezuela al Medio,False,2501010900100,12501010900100,SANTIAGO
+Altos de Rafey,,NORTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010105100,12501010105100,SANTIAGO
+Altos de Vireya,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010100500,12501010100500,SANTIAGO
+Arboleda,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010104200,12501010104200,SANTIAGO
+Arroyo Hondo Abajo,,SUR,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010103700,12501010103700,SANTIAGO
+Arroyo Hondo Arriba,,SUR,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010103900,12501010103900,SANTIAGO
+Baracoa,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010100900,12501010100900,SANTIAGO
+Bella Vista,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010101100,12501010101100,SANTIAGO
+Buena Vista,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010104800,12501010104800,SANTIAGO
+Buenos Aires,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010102200,12501010102200,SANTIAGO
+Centro de la Ciudad,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010101600,12501010101600,SANTIAGO
+El Dorado,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010104300,12501010104300,SANTIAGO
+El Ensueño,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010102800,12501010102800,SANTIAGO
+Ensanche Bermúdez,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010100700,12501010100700,SANTIAGO
+Ensanche Bolívar,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010101800,12501010101800,SANTIAGO
+Ensanche Libertad,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010100400,12501010100400,SANTIAGO
+Espaillat,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010100600,12501010100600,SANTIAGO
+Gregorio Luperón,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010102300,12501010102300,SANTIAGO
+Gurabo,,NORTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010103500,12501010103500,SANTIAGO
+Hato Mayor,,SUR,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010104000,12501010104000,SANTIAGO
+Hoya del Caimito,,NORTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010103600,12501010103600,SANTIAGO
+Jardines del Este,,NORTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010104100,12501010104100,SANTIAGO
+La Barranquita,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010104600,12501010104600,SANTIAGO
+La Fardiquera,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010104700,12501010104700,SANTIAGO
+La Herradura,,OESTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010104500,12501010104500,SANTIAGO
+La Joya,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010101000,12501010101000,SANTIAGO
+La Otra Banda,,ESTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010100800,12501010100800,SANTIAGO
+La Terraza,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010105300,12501010105300,SANTIAGO
+La Trinitaria,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010102600,12501010102600,SANTIAGO
+La Yagüita de Pastor,,OESTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010101300,12501010101300,SANTIAGO
+La Zurza,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010102700,12501010102700,SANTIAGO
+Las Antillas,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010104900,12501010104900,SANTIAGO
+Las Colinas,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010102000,12501010102000,SANTIAGO
+Los Cerros de Gurabo,,NORTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010103300,12501010103300,SANTIAGO
+Los Ciruelitos,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010101900,12501010101900,SANTIAGO
+Los Jardines Metropolitanos,,NORTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010102500,12501010102500,SANTIAGO
+Los Jazmines,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010101400,12501010101400,SANTIAGO
+Los Morán,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010105000,12501010105000,SANTIAGO
+Los Rieles,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010104400,12501010104400,SANTIAGO
+Los Salados,,OESTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010100300,12501010100300,SANTIAGO
+Los Santos,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010105500,12501010105500,SANTIAGO
+Los Álamos,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010103800,12501010103800,SANTIAGO
+Mejoramiento Social,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010102400,12501010102400,SANTIAGO
+Nibaje,,ESTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010101500,12501010101500,SANTIAGO
+Parque Metropolitano de Santiago,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010100100,12501010100100,SANTIAGO
+Pekín,,SUR,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010102900,12501010102900,SANTIAGO
+Peralta,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010101200,12501010101200,SANTIAGO
+Pontezuela al Medio,,ESTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010100200,12501010100200,SANTIAGO
+Pueblo Nuevo,,SUR,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010101700,12501010101700,SANTIAGO
+Reparto Consuelo,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010103400,12501010103400,SANTIAGO
+Reparto Universitario,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010103000,12501010103000,SANTIAGO
+Reparto del Este,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010103200,12501010103200,SANTIAGO
+Rincón Largo,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010105600,12501010105600,SANTIAGO
+Urbanización Henríquez,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010105400,12501010105400,SANTIAGO
+Urbanización los Reyes,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010102100,12501010102100,SANTIAGO
+Villa Olga,,NORTE,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010103100,12501010103100,SANTIAGO
+Villa Olímpica,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010105700,12501010105700,SANTIAGO
+Zona Industrial,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010105200,12501010105200,SANTIAGO
+Área Monumental,,CENTRO,Santiago,Santiago de los Caballeros (Zona urbana),True,2501010105800,12501010105800,SANTIAGO
+El Ingenio Abajo,,OESTE,Santiago Oeste (DM),Parada 7,False,2501080200600,12501080200600,SANTIAGO
+El Ingenio Arriba,,OESTE,Santiago Oeste (DM),Parada 7,False,2501080200700,12501080200700,SANTIAGO
+El Progreso (Villa Progreso),,OESTE,Santiago Oeste (DM),Parada 7,False,2501080200300,12501080200300,SANTIAGO
+La Cacata,,OESTE,Santiago Oeste (DM),Parada 7,False,2501080200800,12501080200800,SANTIAGO
+La Emboscada,,OESTE,Santiago Oeste (DM),Parada 7,False,2501080200400,12501080200400,SANTIAGO
+Mejía,,OESTE,Santiago Oeste (DM),Parada 7,False,2501080200500,12501080200500,SANTIAGO
+Parada 7,,OESTE,Santiago Oeste (DM),Parada 7,False,2501080200100,12501080200100,SANTIAGO
+San Miguel,,OESTE,Santiago Oeste (DM),Parada 7,False,2501080200200,12501080200200,SANTIAGO
+Cienfuegos Central,,OESTE,Santiago Oeste (DM),Santiago Oeste (Zona urbana),True,2501080100100,12501080100100,SANTIAGO
+Monte Rico,,OESTE,Santiago Oeste (DM),Santiago Oeste (Zona urbana),True,2501080100200,12501080100200,SANTIAGO
+Distrito Nacional,,CORE,Distrito Nacional,,True,SD-DN,SD-DN,SANTO DOMINGO
+Santo Domingo Este,,CORE,Santo Domingo Este,,True,SD-SDE,SD-SDE,SANTO DOMINGO
+Santo Domingo Norte,,MIXTA,Santo Domingo Norte,,True,SD-SDN,SD-SDN,SANTO DOMINGO
+Santo Domingo Oeste,,MIXTA,Santo Domingo Oeste,,True,SD-SDO,SD-SDO,SANTO DOMINGO
+Boca Chica,,ESPECIAL,Boca Chica,,True,SD-BOCA_CHICA,SD-BOCA_CHICA,SANTO DOMINGO
+Haina,,ESPECIAL,Haina,,True,SD-HAINA,SD-HAINA,SANTO DOMINGO
+San Cristóbal,,ESPECIAL,San Cristóbal,,True,SD-SAN_CRISTOBAL,SD-SAN_CRISTOBAL,SANTO DOMINGO

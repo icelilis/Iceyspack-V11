@@ -1,0 +1,688 @@
+{
+  "business": {
+    "company_name": "IceysPack",
+    "agent_name": "IceysPack",
+    "contact_email": "operaciones@iceyspack.com",
+    "support_whatsapp": "+18090000000",
+    "phone": "+18090000000",
+    "address": "Completar dirección comercial",
+    "rnc": "Completar RNC",
+    "legal_company_name": "IBL EIRL"
+  },
+  "defaults": {
+    "city": "SANTIAGO",
+    "fallback_price": 150
+  },
+  "pricing": {
+    "fee_plataforma_pct": 20.0
+  },
+  "channels": {
+    "website_enabled": true,
+    "whatsapp_meta_enabled": true,
+    "instagram_enabled": false
+  },
+  "public": {
+    "tracking_enabled": true,
+    "coverage_api_enabled": true,
+    "public_quote_enabled": false,
+    "website_source_name": "website",
+    "structured_address_required": true,
+    "sector_validation_enabled": true,
+    "hub_qr_tracking_enabled": true,
+    "hub_storage_enabled": true,
+    "storage_enabled": true,
+    "storage_quote_enabled": false,
+    "public_status_code_enabled": true,
+    "public_progress_enabled": true,
+    "mobile_tracking_enabled": true,
+    "partner_app_enabled": true,
+    "customer_app_enabled": true,
+    "public_bootstrap_config_enabled": true,
+    "mobile_bootstrap_enabled": true,
+    "proof_of_delivery_status_enabled": true,
+    "map_tracking_enabled": true
+  },
+  "app": {
+    "app_mvp_enabled": true,
+    "customer_app_enabled": true,
+    "partner_app_enabled": true,
+    "push_fcm_enabled": true,
+    "public_tracking_enabled": true,
+    "customer_rating_visible": true,
+    "courier_rating_visible": true,
+    "admin_audit_enabled": true,
+    "system_error_log_enabled": true,
+    "media_transcription_enabled": true,
+    "media_ocr_enabled": true,
+    "proof_of_delivery_required": true,
+    "partner_live_location_enabled": true,
+    "customer_live_tracking_enabled": true,
+    "in_app_support_enabled": true,
+    "otp_login_enabled": true,
+    "role_portals_enabled": true,
+    "push_notifications_enabled": true,
+    "map_tracking_enabled": true
+  },
+  "operations": {
+    "workbook_name": "IceysPack_Operaciones_Santiago_PRO.xlsx"
+  },
+  "network": {
+    "mode": "private",
+    "commercial_model": "platform_logistics",
+    "primary_corridor": "Santiago ↔ Santo Domingo",
+    "active_hubs": [
+      "Santiago",
+      "Santo Domingo"
+    ],
+    "available_channels": [
+      "website",
+      "whatsapp",
+      "app"
+    ],
+    "dispatch_enabled": true,
+    "delivery_enabled": true,
+    "ecommerce_enabled": true
+  },
+  "launch": {
+    "stage": "FASE_1",
+    "phases": [
+      {
+        "code": "FASE_1",
+        "name": "Red privada inicial",
+        "active": true,
+        "focus": [
+          "Dispatch",
+          "Delivery",
+          "Storage",
+          "Fulfillment"
+        ],
+        "coverage": [
+          "Santiago",
+          "Santo Domingo"
+        ],
+        "corridor": "Santiago ↔ Santo Domingo"
+      },
+      {
+        "code": "FASE_2",
+        "name": "Expansión ecommerce y portales",
+        "active": false,
+        "focus": [
+          "Portal cliente",
+          "Portal repartidor",
+          "Tracking ampliado"
+        ],
+        "coverage": [
+          "Santiago",
+          "Santo Domingo"
+        ],
+        "corridor": "Santiago ↔ Santo Domingo"
+      },
+      {
+        "code": "FASE_3",
+        "name": "Red ampliada por invitación",
+        "active": false,
+        "focus": [
+          "Nuevos hubs",
+          "Nuevos carriers",
+          "Marketplace semiprivado"
+        ],
+        "coverage": [
+          "Expansión nacional"
+        ],
+        "corridor": "Multicorredor"
+      }
+    ],
+    "intake": {
+      "funnel": {
+        "enabled": true,
+        "mode": "controlled_launch",
+        "campaigns": [
+          {
+            "target_page": "negocios.html#cotizar-transporte",
+            "audience": "negocios, importadores, suplidores, carga comercial",
+            "hero_title": "Carga comercial y rutas especiales por red privada",
+            "hero_subtitle": "Ideal para traslados entre Santiago y Santo Domingo con validación, clasificación y seguimiento controlado.",
+            "problem": "Necesitas mover mercancía entre ciudades sin depender de una coordinación manual improvisada.",
+            "features": [
+              "camiones filtrados",
+              "cotización controlada",
+              "seguimiento del caso"
+            ],
+            "code": "DISPATCH_SCL_STI",
+            "label": "Dispatch Santiago ↔ Santo Domingo",
+            "service": "dispatch",
+            "entrypoint": "transport_request",
+            "active": true,
+            "cta": "Solicitar cotización de carga",
+            "activation_rules": {
+              "allowed_verticals": [
+                "importacion",
+                "retail",
+                "generic"
+              ],
+              "allowed_client_tiers": [
+                "pyme",
+                "cuenta_clave",
+                "enterprise"
+              ],
+              "allowed_channels": [
+                "website",
+                "whatsapp",
+                "app"
+              ],
+              "preferred_cities": [
+                "Santiago",
+                "Santo Domingo"
+              ],
+              "min_monthly_volume": 8
+            }
+          },
+          {
+            "target_page": "solicitar.html",
+            "audience": "clientes, tiendas y negocios con entregas urbanas",
+            "hero_title": "Entrega urbana conectada al mismo core operativo",
+            "hero_subtitle": "Solicitud rápida, tracking y soporte desde el primer contacto.",
+            "problem": "Necesitas salir a repartir sin perder control de estado, COD y seguimiento.",
+            "features": [
+              "tarifa estimada",
+              "tracking",
+              "flujo rápido"
+            ],
+            "code": "DELIVERY_ULTIMA_MILLA",
+            "label": "Delivery / última milla",
+            "service": "delivery",
+            "entrypoint": "order_quote",
+            "active": true,
+            "cta": "Cotizar y crear solicitud",
+            "activation_rules": {
+              "allowed_verticals": [
+                "ecommerce",
+                "retail",
+                "generic"
+              ],
+              "allowed_client_tiers": [
+                "prospect",
+                "pyme",
+                "cuenta_clave",
+                "enterprise"
+              ],
+              "allowed_channels": [
+                "website",
+                "whatsapp",
+                "app"
+              ]
+            }
+          },
+          {
+            "target_page": "negocios.html#propuesta-operativa",
+            "audience": "negocios con inventario pequeño o mediano",
+            "hero_title": "Set, estación, rack y hub: storage que sí se entiende",
+            "hero_subtitle": "Inventario ordenado, visibilidad y salida rápida sin alquilar un almacén tradicional.",
+            "problem": "Tienes inventario desordenado o sin sistema de preparación y despacho.",
+            "features": [
+              "set/estación/rack",
+              "movimientos",
+              "hubs aliados"
+            ],
+            "code": "STORAGE_HUBS",
+            "label": "Storage modular / hubs",
+            "service": "storage",
+            "entrypoint": "commercial_callback",
+            "active": true,
+            "cta": "Solicitar diagnóstico operativo",
+            "activation_rules": {
+              "allowed_verticals": [
+                "ecommerce",
+                "retail",
+                "importacion",
+                "generic"
+              ],
+              "allowed_client_tiers": [
+                "pyme",
+                "cuenta_clave",
+                "enterprise"
+              ],
+              "allowed_channels": [
+                "website",
+                "whatsapp",
+                "app"
+              ],
+              "min_monthly_volume": 10
+            }
+          },
+          {
+            "target_page": "negocios.html#propuesta-operativa",
+            "audience": "ecommerce, importadores y negocios con pedidos recurrentes",
+            "hero_title": "Fulfillment y preparación de pedidos por fases",
+            "hero_subtitle": "Recibimos, organizamos, preparamos y despachamos sobre la misma plataforma logística.",
+            "problem": "Tus pedidos crecen y el negocio ya no puede sostener la operación manual.",
+            "features": [
+              "picking",
+              "despacho",
+              "última milla"
+            ],
+            "code": "FULFILLMENT_ECOM",
+            "label": "Fulfillment ecommerce",
+            "service": "fulfillment",
+            "entrypoint": "commercial_callback",
+            "active": true,
+            "cta": "Solicitar propuesta",
+            "activation_rules": {
+              "allowed_verticals": [
+                "ecommerce"
+              ],
+              "allowed_client_tiers": [
+                "pyme",
+                "cuenta_clave",
+                "enterprise"
+              ],
+              "allowed_channels": [
+                "website",
+                "whatsapp",
+                "app"
+              ],
+              "min_monthly_volume": 40
+            }
+          }
+        ],
+        "default_campaign": "DELIVERY_ULTIMA_MILLA",
+        "verticals": [
+          {
+            "key": "ecommerce",
+            "label": "Ecommerce",
+            "headline": "Pedidos, picking y despacho en la misma base",
+            "services": [
+              "fulfillment",
+              "delivery",
+              "storage"
+            ],
+            "recommended_campaign": "FULFILLMENT_ECOM"
+          },
+          {
+            "key": "retail",
+            "label": "Retail / tienda",
+            "headline": "Inventario ordenado y entregas urbanas sin estructura pesada",
+            "services": [
+              "storage",
+              "delivery"
+            ],
+            "recommended_campaign": "DELIVERY_ULTIMA_MILLA"
+          },
+          {
+            "key": "importacion",
+            "label": "Importación / suplidos",
+            "headline": "Carga, staging y hub para mover mercancía entre ciudades",
+            "services": [
+              "dispatch",
+              "storage",
+              "hub_network"
+            ],
+            "recommended_campaign": "DISPATCH_SCL_STI"
+          }
+        ]
+      },
+      "capacity": {
+        "delivery_daily_soft_cap": 50,
+        "dispatch_daily_soft_cap": 12,
+        "storage_new_clients_weekly_cap": 5,
+        "fulfillment_new_clients_weekly_cap": 4,
+        "commercial_callbacks_daily_cap": 10
+      },
+      "controls": {
+        "active_shift": "standard",
+        "shifts": {
+          "standard": {
+            "label": "Turno estándar",
+            "service_multipliers": {
+              "delivery": 1.0,
+              "dispatch": 1.0,
+              "storage": 1.0,
+              "fulfillment": 1.0,
+              "callbacks": 1.0,
+              "network_onboarding": 1.0
+            }
+          },
+          "peak": {
+            "label": "Turno reforzado",
+            "service_multipliers": {
+              "delivery": 1.3,
+              "dispatch": 1.25,
+              "storage": 1.1,
+              "fulfillment": 1.15,
+              "callbacks": 1.0,
+              "network_onboarding": 1.0
+            }
+          },
+          "conservative": {
+            "label": "Turno conservador",
+            "service_multipliers": {
+              "delivery": 0.7,
+              "dispatch": 0.75,
+              "storage": 0.8,
+              "fulfillment": 0.8,
+              "callbacks": 0.7,
+              "network_onboarding": 1.0
+            }
+          }
+        },
+        "service_overrides": {
+          "delivery": {
+            "enabled": true
+          },
+          "dispatch": {
+            "enabled": true
+          },
+          "storage": {
+            "enabled": true
+          },
+          "fulfillment": {
+            "enabled": true
+          },
+          "callbacks": {
+            "enabled": true
+          }
+        },
+        "campaign_overrides": {
+          "DELIVERY_ULTIMA_MILLA": {
+            "active": true
+          },
+          "DISPATCH_SCL_STI": {
+            "active": true
+          },
+          "STORAGE_HUBS": {
+            "active": true
+          },
+          "FULFILLMENT_ECOM": {
+            "active": true
+          }
+        }
+      },
+      "corridors": [
+        {
+          "code": "PRIMARY",
+          "label": "Santiago ↔ Santo Domingo",
+          "cities": [
+            "Santiago",
+            "Santo Domingo"
+          ],
+          "active": true,
+          "services": [
+            "dispatch",
+            "delivery"
+          ]
+        },
+        {
+          "code": "LOCAL_SANTIAGO",
+          "label": "Santiago urbano",
+          "cities": [
+            "Santiago"
+          ],
+          "active": true,
+          "services": [
+            "delivery",
+            "storage",
+            "fulfillment"
+          ]
+        },
+        {
+          "code": "LOCAL_SANTO_DOMINGO",
+          "label": "Santo Domingo urbano",
+          "cities": [
+            "Santo Domingo"
+          ],
+          "active": true,
+          "services": [
+            "delivery",
+            "storage",
+            "fulfillment"
+          ]
+        }
+      ],
+      "hubs": [
+        {
+          "code": "HUB-SCL-01",
+          "label": "Hub Principal Santiago",
+          "city": "Santiago",
+          "active": true
+        },
+        {
+          "code": "HUB-STO-01",
+          "label": "Hub Principal Santo Domingo",
+          "city": "Santo Domingo",
+          "active": true
+        }
+      ],
+      "qualification": {
+        "priority_thresholds": {
+          "baja": 0,
+          "media": 30,
+          "alta": 60,
+          "urgente": 90
+        },
+        "vertical_profiles": {
+          "generic": {
+            "label": "General",
+            "weight": 0,
+            "priority_boost_services": {}
+          },
+          "retail": {
+            "label": "Retail / tienda",
+            "weight": 12,
+            "priority_boost_services": {
+              "delivery": 6,
+              "storage": 6
+            }
+          },
+          "ecommerce": {
+            "label": "Ecommerce",
+            "weight": 22,
+            "priority_boost_services": {
+              "fulfillment": 14,
+              "delivery": 10,
+              "storage": 6
+            }
+          },
+          "importacion": {
+            "label": "Importación / suplidos",
+            "weight": 18,
+            "priority_boost_services": {
+              "dispatch": 12,
+              "storage": 8
+            }
+          }
+        },
+        "client_tiers": {
+          "prospect": {
+            "label": "Prospecto",
+            "weight": 0,
+            "min_monthly_volume": 0
+          },
+          "pyme": {
+            "label": "PYME operativa",
+            "weight": 10,
+            "min_monthly_volume": 20
+          },
+          "cuenta_clave": {
+            "label": "Cuenta clave",
+            "weight": 22,
+            "min_monthly_volume": 80
+          },
+          "enterprise": {
+            "label": "Enterprise",
+            "weight": 34,
+            "min_monthly_volume": 200
+          }
+        },
+        "service_slots": {
+          "delivery": [
+            {
+              "code": "delivery_express",
+              "label": "Express hoy",
+              "priority_levels": [
+                "urgente"
+              ],
+              "sla_hours": 1,
+              "window_label": "Hoy · express"
+            },
+            {
+              "code": "delivery_same_day",
+              "label": "Mismo día",
+              "priority_levels": [
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 2,
+              "window_label": "Hoy"
+            },
+            {
+              "code": "delivery_next_window",
+              "label": "Próxima ventana",
+              "priority_levels": [
+                "media",
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 6,
+              "window_label": "Próxima ventana"
+            },
+            {
+              "code": "delivery_backlog",
+              "label": "Lista de espera",
+              "priority_levels": [
+                "baja",
+                "media",
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 12,
+              "window_label": "Lista de espera"
+            }
+          ],
+          "dispatch": [
+            {
+              "code": "dispatch_priority",
+              "label": "Ruta prioritaria",
+              "priority_levels": [
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 4,
+              "window_label": "Hoy / prioritaria"
+            },
+            {
+              "code": "dispatch_review",
+              "label": "Revisión operativa",
+              "priority_levels": [
+                "media",
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 8,
+              "window_label": "Revisión de hoy"
+            },
+            {
+              "code": "dispatch_waitlist",
+              "label": "Lista de espera",
+              "priority_levels": [
+                "baja",
+                "media",
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 24,
+              "window_label": "Lista de espera"
+            }
+          ],
+          "storage": [
+            {
+              "code": "storage_diagnostic",
+              "label": "Diagnóstico operativo",
+              "priority_levels": [
+                "media",
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 6,
+              "window_label": "Diagnóstico hoy"
+            },
+            {
+              "code": "storage_followup",
+              "label": "Seguimiento comercial",
+              "priority_levels": [
+                "baja",
+                "media",
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 24,
+              "window_label": "Seguimiento"
+            }
+          ],
+          "fulfillment": [
+            {
+              "code": "fulfillment_priority",
+              "label": "Arquitectura prioritaria",
+              "priority_levels": [
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 6,
+              "window_label": "Diagnóstico prioritario"
+            },
+            {
+              "code": "fulfillment_diagnostic",
+              "label": "Diagnóstico operativo",
+              "priority_levels": [
+                "media",
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 12,
+              "window_label": "Diagnóstico hoy"
+            },
+            {
+              "code": "fulfillment_followup",
+              "label": "Seguimiento comercial",
+              "priority_levels": [
+                "baja",
+                "media",
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 24,
+              "window_label": "Seguimiento"
+            }
+          ],
+          "callbacks": [
+            {
+              "code": "callback_standard",
+              "label": "Callback comercial",
+              "priority_levels": [
+                "baja",
+                "media",
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 8,
+              "window_label": "Hoy"
+            }
+          ],
+          "network_onboarding": [
+            {
+              "code": "network_validation",
+              "label": "Validación de red",
+              "priority_levels": [
+                "baja",
+                "media",
+                "alta",
+                "urgente"
+              ],
+              "sla_hours": 24,
+              "window_label": "En validación"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

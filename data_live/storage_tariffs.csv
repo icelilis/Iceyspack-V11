@@ -1,0 +1,8 @@
+plan_id,modelo_cobro,descripcion,tarifa_m3_mensual_RD$,tarifa_rack_mensual_RD$,volumen_incluido_m3,minimo_mensual_RD$,tarifa_exceso_m3_RD$,fee_recepcion_RD$,fee_pick_base_RD$,fee_item_extra_RD$,activo,notas,tarifa_unidad_mensual_RD$,unidad_tipo,unidades_incluidas
+SET_2_ORG,unidad,Set Iceys de 2 organizadores,,,,199.99,,20,15,2,SI,Entrada mínima modular para inventario pequeño.,199.99,SET_2_ORG,1
+EST_4_ORG,unidad,Estación Iceys de 4 organizadores,,,,349.99,,20,15,2,SI,Producto base recomendado para negocio pequeño.,349.99,EST_4_ORG,1
+EST_8_ORG,unidad,Estación Iceys de 8 organizadores,,,,599.99,,25,18,2,SI,Escala ligera para e-commerce y categorías medianas.,599.99,EST_8_ORG,1
+EST_12_ORG,unidad,Estación Iceys de 12 organizadores,,,,799.99,,30,20,2,SI,Escala intermedia con mayor densidad modular.,799.99,EST_12_ORG,1
+EST_16_ORG,unidad,Estación Iceys de 16 organizadores,,,,999.99,,35,25,3,SI,Escala alta para operación modular de mayor rotación.,999.99,EST_16_ORG,1
+RACK_ICELILIS,rack,"Rack Icelilis para cajas, staging y stock visible",,449.99,0.2,449.99,749.99,25,18,2,SI,"Útil para cajas medianas, staging y mercancía de rotación.",,RACK_ICELILIS,1
+VOLUMEN_BASE_1M3,m3,Volumen base para cajas y bultos (mínimo 1 m³),749.99,,1,749.99,749.99,30,20,3,SI,Respaldo para carga fuera de módulos con mínimo claro.,,VOLUMEN_BASE_1M3,1

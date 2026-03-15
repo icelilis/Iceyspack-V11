@@ -1,0 +1,576 @@
+{
+  "ok": true,
+  "summary": {
+    "total_routes": 93,
+    "public_routes": 27,
+    "mobile_routes": 20,
+    "auth_routes": 4,
+    "admin_routes": 34
+  },
+  "routes": [
+    {
+      "path": "/api/admin/audit-log",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/courier-command",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/dispatch/{order_id}",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/hubs/capacity",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/invoices",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/invoices/{invoice_id}",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/operations-workbook",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/orders",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/orders/{order_id}/proforma",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/orders/{order_id}/status",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/packages/move",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/qr/lookup",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/reload-data",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/reports/daily",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/reputation/couriers",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/reputation/couriers/{courier_id}",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/reputation/customers",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/reputation/customers/{phone}",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/storage/billing",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/storage/billing/rebuild",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/storage/inventory",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/storage/inventory/upsert",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/storage/movements",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/storage/movements",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/sync-operations",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/sync-operations-google",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/transport/catalog",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/transport/movements",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/transport/movements",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/transport/orders",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/transport/orders",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/transport/quotes",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/transport/quotes",
+      "method": "POST",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/admin/transport/requests",
+      "method": "GET",
+      "router": "router",
+      "file": "admin.py"
+    },
+    {
+      "path": "/api/auth/logout",
+      "method": "POST",
+      "router": "router",
+      "file": "auth.py"
+    },
+    {
+      "path": "/api/auth/me",
+      "method": "GET",
+      "router": "router",
+      "file": "auth.py"
+    },
+    {
+      "path": "/api/auth/request-otp",
+      "method": "POST",
+      "router": "router",
+      "file": "auth.py"
+    },
+    {
+      "path": "/api/auth/verify-otp",
+      "method": "POST",
+      "router": "router",
+      "file": "auth.py"
+    },
+    {
+      "path": "/api/customer/addresses",
+      "method": "GET",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/customer/addresses",
+      "method": "POST",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/customer/addresses/{address_id}",
+      "method": "DELETE",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/customer/addresses/{address_id}",
+      "method": "PATCH",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/customer/orders",
+      "method": "GET",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/customer/orders/{order_id}",
+      "method": "GET",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/customer/profile",
+      "method": "GET",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/customer/profile",
+      "method": "PATCH",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/driver/assignments",
+      "method": "GET",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/driver/assignments/{assignment_id}",
+      "method": "GET",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/driver/assignments/{assignment_id}/accept",
+      "method": "POST",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/driver/assignments/{assignment_id}/evidence",
+      "method": "POST",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/driver/assignments/{assignment_id}/incident",
+      "method": "POST",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/driver/assignments/{assignment_id}/location",
+      "method": "POST",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/driver/assignments/{assignment_id}/status",
+      "method": "POST",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/driver/availability",
+      "method": "POST",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/driver/profile",
+      "method": "GET",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/driver/profile",
+      "method": "PATCH",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/messages/inbound",
+      "method": "POST",
+      "router": "api_router",
+      "file": "webhook.py"
+    },
+    {
+      "path": "/api/mobile/push-token",
+      "method": "DELETE",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/mobile/push-token",
+      "method": "POST",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/public/address/catalog",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/app-config",
+      "method": "GET",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/public/config",
+      "method": "GET",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/public/intake/audit",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/intake/board",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/intake/board/action",
+      "method": "POST",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/intake/catalog",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/intake/checklist",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/intake/playbooks",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/intake/request",
+      "method": "POST",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/intake/status",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/leads",
+      "method": "POST",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/orders",
+      "method": "POST",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/orders/{order_id}",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/orders/{order_id}/proforma",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/proformas/{invoice_id}",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/quote",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/quote",
+      "method": "POST",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/release/audit",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/release/diff",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/release/manifest",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/system-map",
+      "method": "GET",
+      "router": "router",
+      "file": "mobile.py"
+    },
+    {
+      "path": "/api/public/transport/catalog",
+      "method": "GET",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/transport/orders",
+      "method": "POST",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/transport/quote",
+      "method": "POST",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/public/transport/requests",
+      "method": "POST",
+      "router": "router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/request",
+      "method": "POST",
+      "router": "legacy_router",
+      "file": "public.py"
+    },
+    {
+      "path": "/api/track/{order_id}",
+      "method": "GET",
+      "router": "router",
+      "file": "tracking.py"
+    },
+    {
+      "path": "/api/tracking/{order_id}",
+      "method": "GET",
+      "router": "router",
+      "file": "tracking.py"
+    },
+    {
+      "path": "/estado",
+      "method": "GET",
+      "router": "router",
+      "file": "tracking.py"
+    },
+    {
+      "path": "/health",
+      "method": "GET",
+      "router": "router",
+      "file": "health.py"
+    },
+    {
+      "path": "/health/ready",
+      "method": "GET",
+      "router": "router",
+      "file": "health.py"
+    },
+    {
+      "path": "/webhook/meta/whatsapp",
+      "method": "GET",
+      "router": "router",
+      "file": "webhook.py"
+    },
+    {
+      "path": "/webhook/meta/whatsapp",
+      "method": "POST",
+      "router": "router",
+      "file": "webhook.py"
+    }
+  ],
+  "files": {
+    "python_files": 84,
+    "js_files": 5,
+    "html_files": 14,
+    "test_files": 19
+  }
+}

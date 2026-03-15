@@ -1,0 +1,3 @@
+transportista_id,nombre,tipo,whatsapp,ciudad_base,cobertura,prioridad,activo,notas
+T-OWN-001,Iceys Pack Propio,PROPIO,,SANTIAGO,LOCAL SANTIAGO,1,SI,Ruta propia prioritaria para el piloto.
+T-ALLY-001,Aliado Externo (template),ALIADO,,SANTIAGO,APOYO / SOBRECARGA,9,NO,Activar cuando haga falta respaldo o sobrecapacidad.

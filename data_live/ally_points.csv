@@ -1,0 +1,4 @@
+punto_id,nombre_negocio,whatsapp_contacto,barrio_oficial_ONE,codigo_con_region,zona_operativa,direccion_referencia,beneficio_tipo,beneficio_valor,horario,activo
+PA-001,,,,,,,SALTO_-1,,,SI
+PA-002,,,,,,,DESCUENTO_RD$,,,SI
+PA-003,,,,,,,N/A,,,NO

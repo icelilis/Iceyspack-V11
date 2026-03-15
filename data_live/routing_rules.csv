@@ -1,0 +1,3 @@
+rule_id,ciudad_origen,zona_origen,ciudad_destino,zona_destino,transportista_id,prioridad,servicio,activo,observaciones
+RR-001,SANTIAGO,*,SANTIAGO,*,T-OWN-001,1,LOCAL,SI,Regla por defecto para entregas locales dentro de Santiago.
+RR-002,SANTIAGO,PERIFERIA,SANTIAGO,*,T-ALLY-001,5,SOBRECARGA,NO,Activar cuando la periferia requiera apoyo aliado.

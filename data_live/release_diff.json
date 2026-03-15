@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "baseline": {
+    "total_routes": 81,
+    "public_routes": 15,
+    "mobile_routes": 20,
+    "auth_routes": 4,
+    "admin_routes": 34
+  },
+  "current": {
+    "total_routes": 93,
+    "public_routes": 27,
+    "mobile_routes": 20,
+    "auth_routes": 4,
+    "admin_routes": 34
+  },
+  "summary": {
+    "routes_added_count": 12,
+    "routes_removed_count": 0,
+    "routes_retained_count": 81,
+    "baseline_routes_count": 81,
+    "current_routes_count": 93,
+    "route_retention_pct": 100.0,
+    "files_current": {
+      "python_files": 84,
+      "js_files": 5,
+      "html_files": 14,
+      "test_files": 19
+    },
+    "files_baseline": {
+      "python_files": 69,
+      "js_files": 5,
+      "html_files": 13,
+      "test_files": 10
+    }
+  },
+  "routes_added": [
+    {
+      "method": "GET",
+      "path": "/api/public/intake/audit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/intake/board"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/intake/catalog"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/intake/checklist"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/intake/playbooks"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/intake/status"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/release/audit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/release/diff"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/release/manifest"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/system-map"
+    },
+    {
+      "method": "POST",
+      "path": "/api/public/intake/board/action"
+    },
+    {
+      "method": "POST",
+      "path": "/api/public/intake/request"
+    }
+  ],
+  "routes_removed": []
+}
