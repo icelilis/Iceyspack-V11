@@ -1,0 +1,56 @@
+[
+  {
+    "invoice_id": "FAC-20260313-590400",
+    "factura_id": "FAC-20260313-590400",
+    "document_type": "PROFORMA",
+    "status": "BORRADOR",
+    "estado": "BORRADOR",
+    "order_id": "IP-20260313-5644",
+    "pedido_id": "IP-20260313-5644",
+    "tracking_code": "IP-20260313-5644",
+    "tenant_id": "PARTICULAR",
+    "cliente_nombre": "Cliente Integrado",
+    "customer_phone": "8094440004",
+    "rnc_cliente": "",
+    "ncf": "",
+    "subtotal_RD$": 220.0,
+    "subtotal": 220.0,
+    "itbis_RD$": 0.0,
+    "itbis": 0.0,
+    "total_RD$": 220.0,
+    "total": 220.0,
+    "shipping_cost_RD$": 220.0,
+    "cod_total_RD$": 0.0,
+    "fecha": "2026-03-13T23:51:35.984064+00:00",
+    "created_at": "2026-03-13T23:51:35.984064+00:00",
+    "updated_at": "2026-03-13T23:51:35.984180+00:00",
+    "pdf_url": "",
+    "notes": "Proforma generada automáticamente desde el pedido.",
+    "business": {
+      "company_name": "IceysPack",
+      "agent_name": "IceysPack",
+      "contact_email": "operaciones@iceyspack.com",
+      "support_whatsapp": "+18090000000",
+      "phone": "+18090000000",
+      "address": "Completar dirección comercial",
+      "rnc": "Completar RNC",
+      "itbis_pct": 0.0,
+      "tracking_enabled": true
+    },
+    "line_items": [
+      {
+        "descripcion": "Servicio de envío NORTE → ESTE",
+        "cantidad": 1,
+        "monto_unitario_RD$": 220.0,
+        "total_linea_RD$": 220.0
+      }
+    ],
+    "preview_html": "<html><body style='font-family:Arial,sans-serif;color:#222'><h2>Proforma FAC-20260313-590400</h2><p><strong>IceysPack</strong><br>RNC: Completar RNC<br>Dirección: Completar dirección comercial<br>Tel: +18090000000 · Email: operaciones@iceyspack.com</p><p><strong>Cliente:</strong> Cliente Integrado<br><strong>Pedido:</strong> IP-20260313-5644<br><strong>Fecha:</strong> 2026-03-13T23:51:35.984064+00:00</p><table style='border-collapse:collapse;width:100%'><thead><tr><th style='padding:6px 8px;border:1px solid #ddd;text-align:left'>Descripción</th><th style='padding:6px 8px;border:1px solid #ddd;text-align:right'>Cant.</th><th style='padding:6px 8px;border:1px solid #ddd;text-align:right'>Unitario</th><th style='padding:6px 8px;border:1px solid #ddd;text-align:right'>Total</th></tr></thead><tbody><tr><td style='padding:6px 8px;border:1px solid #ddd'>Servicio de envío NORTE → ESTE</td><td style='padding:6px 8px;border:1px solid #ddd;text-align:right'>1</td><td style='padding:6px 8px;border:1px solid #ddd;text-align:right'>RD$ 220.00</td><td style='padding:6px 8px;border:1px solid #ddd;text-align:right'>RD$ 220.00</td></tr></tbody></table><p style='margin-top:16px'><strong>Subtotal:</strong> RD$ 220.00<br><strong>ITBIS:</strong> RD$ 0.00<br><strong>Total:</strong> RD$ 220.00</p><p><strong>Notas:</strong> Proforma generada automáticamente desde el pedido.</p></body></html>",
+    "v2__invoice_id": "FAC-20260313-590400",
+    "v2__order_id": "IP-20260313-5644",
+    "v2__created_at": "2026-03-13T23:51:35.984064+00:00",
+    "v2__amount": 220.0,
+    "v2__status": "BORRADOR",
+    "v2__notes": "Proforma generada automáticamente desde el pedido."
+  }
+]

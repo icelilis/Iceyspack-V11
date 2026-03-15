@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: iceyspack-core
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+
+    envVars:
+      - key: PUBLIC_BASE_URL
+        value: https://iceyspack-core.onrender.com
+      - key: ALLOWED_ORIGINS
+        value: https://iceyspack.com,https://www.iceyspack.com,https://iceyspack-core.onrender.com

@@ -1,0 +1,50 @@
+[
+  {
+    "billing_id": "BILL-2026-03-CLIENTE-DEMO",
+    "periodo": "2026-03",
+    "cliente_id": "CLIENTE-DEMO",
+    "modelo_cobro": "unidad",
+    "volumen_facturable_m3": 0.0,
+    "racks_contratados": 0.0,
+    "recepciones_mes": 0,
+    "items_pickeados_mes": 0,
+    "monto_storage_base_RD$": 349.99,
+    "monto_storage_exceso_RD$": 0.0,
+    "monto_servicios_RD$": 0.0,
+    "total_factura_RD$": 349.99,
+    "estado_facturacion": "BORRADOR",
+    "notas": ""
+  },
+  {
+    "billing_id": "BILL-2026-03-CLIENTE-DEMO-M3",
+    "periodo": "2026-03",
+    "cliente_id": "CLIENTE-DEMO-M3",
+    "modelo_cobro": "m3",
+    "volumen_facturable_m3": 0.0,
+    "racks_contratados": 0.0,
+    "recepciones_mes": 0,
+    "items_pickeados_mes": 0,
+    "monto_storage_base_RD$": 749.99,
+    "monto_storage_exceso_RD$": 0.0,
+    "monto_servicios_RD$": 0.0,
+    "total_factura_RD$": 749.99,
+    "estado_facturacion": "BORRADOR",
+    "notas": ""
+  },
+  {
+    "billing_id": "BILL-2026-03-CLIENTE-DEMO-RACK",
+    "periodo": "2026-03",
+    "cliente_id": "CLIENTE-DEMO-RACK",
+    "modelo_cobro": "rack",
+    "volumen_facturable_m3": 0.0,
+    "racks_contratados": 1.0,
+    "recepciones_mes": 0,
+    "items_pickeados_mes": 0,
+    "monto_storage_base_RD$": 449.99,
+    "monto_storage_exceso_RD$": 0.0,
+    "monto_servicios_RD$": 0.0,
+    "total_factura_RD$": 449.99,
+    "estado_facturacion": "BORRADOR",
+    "notas": ""
+  }
+]

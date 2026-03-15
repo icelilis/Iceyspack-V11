@@ -1,0 +1,60 @@
+IceysPack Core v4.1 Full - Reporte de validación
+===============================================
+
+Base usada:
+- Código: v4 endurecido
+- Runtime operativo: restaurado desde v3
+- Workbooks: actualizados con los XLSX más recientes subidos por el usuario
+
+Pruebas automatizadas ejecutadas
+--------------------------------
+1) tests/test_import_pro_alignment.py -> PASS
+2) tests/test_transport_core.py -> PASS
+3) tests/test_storage_core.py -> PASS
+4) tests/test_operations_autosync.py -> PASS
+5) tests/test_core_hardening.py -> PASS
+6) tests/test_media_and_admin_hardening.py -> PASS
+7) tests/test_google_sheets_mode.py -> PASS
+8) tests/test_reputation_core.py -> PASS
+9) tests/test_smoke_import.py -> PASS (ejecutada dentro de lotes de validación)
+
+Validación funcional manual
+---------------------------
+- GET /health -> ok=true
+- GET /health/ready -> ok=true
+- GET /api/public/quote (Villa Olga -> Pekin, Santiago) -> ok=true, price=220
+- POST /api/public/orders -> crea order_id y proforma
+- GET /api/tracking/{order_id} -> estado CREATED
+- GET /api/public/orders/{order_id}/proforma -> devuelve proforma asociada
+
+Alineación con workbooks
+------------------------
+- Workbook MASTER interno actualizado: 53 hojas
+- Workbook OPERACIONES interno actualizado: 51 hojas
+- Importador del MASTER confirma exportación de transporte/routing y ahora también APP_CONFIG.
+- Autosync a OPERACIONES validado por tests.
+- Sync de FACTURAS validado por tests.
+
+Compatibilidad con sitio web actual
+-----------------------------------
+Se verificó que el sitio usa estos endpoints, todos presentes en el core:
+- /api/public/address/catalog
+- /api/public/leads
+- /api/public/orders
+- /api/public/quote
+- /api/public/transport/catalog
+- /api/public/transport/orders
+- /api/public/transport/quote
+- /api/public/transport/requests
+- /api/tracking/
+
+Warnings actuales detectados por /health/ready
+---------------------------------------------
+Persisten warnings de configuración/datos, no de código:
+- ADMIN_TOKEN por defecto
+- campos comerciales vacíos para proforma (según config actual)
+- tarifas de carga maestras con montos demo/vacíos
+
+Conclusión
+----------
+La v4.1 Full queda más alineada que la v4 liviana porque recupera estado operativo, integra los workbooks más recientes y conserva las mejoras de endurecimiento. Es una mejor base para seguir con Sheets, sitio web y luego la app.

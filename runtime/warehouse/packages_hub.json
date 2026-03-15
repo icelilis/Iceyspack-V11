@@ -1,0 +1,16 @@
+[
+  {
+    "package_id": "PKG-20260313-5644",
+    "pedido_id": "IP-20260313-5644",
+    "tenant_id": "PARTICULAR",
+    "hub_id": "HUB-SCL-01",
+    "location_id": "",
+    "estado": "CREADO",
+    "qr_value": "PKG|PKG-20260313-5644|PED|IP-20260313-5644",
+    "sello_seguridad": "",
+    "fecha_ingreso": "2026-03-13T23:51:27.607672+00:00",
+    "fecha_ultimo_movimiento": "2026-03-13T23:51:27.607672+00:00",
+    "usuario_ultimo_movimiento": "8094440004",
+    "observacion": ""
+  }
+]

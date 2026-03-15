@@ -1,0 +1,29 @@
+[
+  {
+    "fecha": "2026-03-13T23:51:48.949734+00:00",
+    "solicitud_id": "SOL-20260313-4202",
+    "cliente_nombre": "Cliente Carga",
+    "telefono": "8095554444",
+    "origen_ciudad": "Santiago",
+    "origen_sector": "Reparto Imperial",
+    "origen_subsector": "",
+    "destino_ciudad": "Santo Domingo",
+    "destino_sector": "Los Prados",
+    "destino_subsector": "",
+    "tipo_servicio": "mudanza",
+    "tipo_carga": "muebles",
+    "peso_estimado_kg": 0,
+    "volumen_estimado_m3": 0,
+    "tipo_camion_sugerido": "camion_cerrado",
+    "ayudantes_requeridos": 1,
+    "piso_origen": 0,
+    "piso_destino": 0,
+    "horas_espera": 0,
+    "descripcion": "Flujo integrado",
+    "estado_solicitud": "NUEVA",
+    "canal": "web",
+    "notas": "",
+    "origen_direccion": "",
+    "destino_direccion": ""
+  }
+]

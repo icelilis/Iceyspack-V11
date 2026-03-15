@@ -1,0 +1,20 @@
+IceysPack Core v4 - Validation Report
+=====================================
+
+Manual validations completed successfully:
+- Public order creation still works and generates proforma.
+- Explicit workbook sync still writes FACTURAS rows correctly.
+- Transport request -> quote flow still works.
+- Mudanza quote in Santiago->Santiago returned RD$ 4030 with pricing_source=fallback_defaults.
+- Admin audit log endpoint returns mutations such as reload_data and transport_quote_create.
+- Health readiness endpoint returns warnings/stats without breaking health.
+- Media normalization verified:
+  * audio + transcript routes as text
+  * image without useful text triggers follow-up request instead of incoherent processing
+
+Automated checks completed:
+- Python compileall passed for app/ and tests/.
+- Focused tests added for media normalization and admin audit.
+
+Note:
+- In this environment, parts of pytest around workbook-heavy flows can stall intermittently, so workbook and transport validations were also executed directly via TestClient scripts.

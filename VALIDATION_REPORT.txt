@@ -1,0 +1,24 @@
+VALIDATION REPORT
+=================
+
+1) Pedido + proforma + sync FACTURAS
+- POST /api/public/orders => 200
+- Se generó proforma automática con invoice_id FAC-...
+- Verificación manual de workbook FACTURAS => match=True
+- Ejemplo observado: subtotal/total = RD$ 220.00, estado=BORRADOR
+
+2) COD por lista de ciudades
+- cod_allowed_for_city('Santiago') => True
+- cod_allowed_for_city('Moca') => True
+- Para ciudades fuera de la lista sigue devolviendo False
+
+3) Transporte/mudanza con tarifas maestras vacías
+- POST /api/admin/transport/quotes => 200
+- tipo_servicio conservado desde solicitud: mudanza
+- pricing_source => fallback_defaults
+- needs_review => True
+- total_estimado_RD$ observado => 4030.00
+- estado_cotizacion => ESTIMADA_CON_DEFAULTS
+
+4) Consulta pública de proforma
+- GET /api/public/orders/{order_id}/proforma => 200

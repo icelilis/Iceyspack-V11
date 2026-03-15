@@ -1,0 +1,31 @@
+[
+  {
+    "fecha": "2026-03-13T23:51:53.212142+00:00",
+    "cotizacion_id": "COT-20260313-7708",
+    "solicitud_id": "SOL-20260313-4202",
+    "ok": false,
+    "message": "No encontré una tarifa activa para esta combinación. Queda para revisión manual.",
+    "estado_cotizacion": "REVISION_MANUAL",
+    "tarifa_id": "",
+    "tipo_servicio": "mudanza",
+    "tipo_camion": "camion_cerrado",
+    "origen_ciudad": "Santiago",
+    "destino_ciudad": "Santo Domingo",
+    "km_estimados": 150.0,
+    "ayudantes": 1,
+    "base_RD$": 0,
+    "tarifa_km_RD$": 0,
+    "subtotal_km_RD$": 0,
+    "piso_origen": 0,
+    "piso_destino": 0,
+    "fee_pisos_RD$": 0,
+    "horas_espera": 0.0,
+    "fee_espera_RD$": 0,
+    "fee_ayudantes_RD$": 0,
+    "minimo_RD$": 0,
+    "total_estimado_RD$": 0,
+    "pricing_source": "missing_tariff",
+    "needs_review": true,
+    "observacion": ""
+  }
+]
